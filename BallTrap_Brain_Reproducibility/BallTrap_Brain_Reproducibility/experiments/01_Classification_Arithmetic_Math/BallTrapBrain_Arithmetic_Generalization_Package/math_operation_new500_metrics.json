@@ -1,0 +1,8 @@
+{
+  "real_500_test": {
+    "hybrid_correct": 20,
+    "operation_correct": 1,
+    "previous_correct": 20
+  },
+  "test_total": 500
+}

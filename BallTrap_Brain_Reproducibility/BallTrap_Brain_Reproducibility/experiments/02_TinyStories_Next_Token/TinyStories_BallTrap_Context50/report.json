@@ -1,0 +1,240 @@
+{
+  "dataset": "roneneldan/TinyStories",
+  "split": "train",
+  "stories": 2119719,
+  "targets": 473992236,
+  "vocabulary": 4096,
+  "context_window": 50,
+  "hash_radius": 50,
+  "banks": [
+    {
+      "context": 1,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 473992236,
+      "retained_contexts": 4096,
+      "candidate_deflectors": 159106,
+      "seconds": 5.32199
+    },
+    {
+      "context": 2,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 449606756,
+      "retained_contexts": 254853,
+      "candidate_deflectors": 3597985,
+      "seconds": 24.9735
+    },
+    {
+      "context": 3,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 331917744,
+      "retained_contexts": 249071,
+      "candidate_deflectors": 3299301,
+      "seconds": 27.6124
+    },
+    {
+      "context": 4,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 202571752,
+      "retained_contexts": 227103,
+      "candidate_deflectors": 2169597,
+      "seconds": 26.4242
+    },
+    {
+      "context": 6,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 72281586,
+      "retained_contexts": 155751,
+      "candidate_deflectors": 987680,
+      "seconds": 22.7431
+    },
+    {
+      "context": 9,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 29123123,
+      "retained_contexts": 69767,
+      "candidate_deflectors": 284085,
+      "seconds": 18.6922
+    },
+    {
+      "context": 12,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 23425983,
+      "retained_contexts": 32003,
+      "candidate_deflectors": 98332,
+      "seconds": 17.7606
+    },
+    {
+      "context": 16,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 22496724,
+      "retained_contexts": 61712,
+      "candidate_deflectors": 97552,
+      "seconds": 18.9388
+    },
+    {
+      "context": 24,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 22253835,
+      "retained_contexts": 55292,
+      "candidate_deflectors": 77715,
+      "seconds": 19.9409
+    },
+    {
+      "context": 32,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 22226837,
+      "retained_contexts": 54483,
+      "candidate_deflectors": 76393,
+      "seconds": 18.0621
+    },
+    {
+      "context": 40,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 22210153,
+      "retained_contexts": 54371,
+      "candidate_deflectors": 76144,
+      "seconds": 17.912
+    },
+    {
+      "context": 50,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 22192304,
+      "retained_contexts": 53986,
+      "candidate_deflectors": 75743,
+      "seconds": 18.2571
+    }
+  ],
+  "fit_wall_seconds": 240.3861880149998,
+  "topic_fit_seconds": 5.864009993998479,
+  "names_with_training_support": 171,
+  "validation": {
+    "stories": 21990,
+    "targets": 4765918,
+    "top1_correct": 1949090,
+    "unknown_targets": 58514,
+    "top1_accuracy": 0.4089642331236081,
+    "longest_context_used": {
+      "1": 194073,
+      "2": 1143220,
+      "3": 1361887,
+      "4": 1320192,
+      "6": 431998,
+      "9": 58099,
+      "12": 10624,
+      "16": 3646,
+      "24": 2522,
+      "32": 3370,
+      "40": 5983,
+      "50": 230304
+    },
+    "targets_matched_beyond_12": 245825,
+    "correct_on_beyond_12": 189798,
+    "short_control_correct_on_beyond_12": 189304,
+    "targets_with_full_window": 3666450,
+    "matches_with_full_window": 0,
+    "edge_of_radius_check": false,
+    "lagged_context_50_matches": 1267721,
+    "lagged_radius_edge_check": true,
+    "seconds": 4.385747673999504
+  },
+  "validation_12_token_control": {
+    "stories": 21990,
+    "targets": 4765918,
+    "top1_correct": 1948596,
+    "unknown_targets": 58514,
+    "top1_accuracy": 0.4088605804799831,
+    "longest_context_used": {
+      "1": 194100,
+      "2": 1143543,
+      "3": 1362828,
+      "4": 1322786,
+      "6": 436281,
+      "9": 64346,
+      "12": 242034
+    },
+    "targets_matched_beyond_12": 0,
+    "correct_on_beyond_12": 0,
+    "short_control_correct_on_beyond_12": 0,
+    "targets_with_full_window": 4502038,
+    "matches_with_full_window": 46854,
+    "edge_of_radius_check": false,
+    "lagged_context_50_matches": 0,
+    "lagged_radius_edge_check": false,
+    "seconds": 1.6237290760000178
+  },
+  "generation": {
+    "prompts": 10,
+    "model_ended": 10,
+    "first_draft_ended": 9,
+    "matches_by_context": {
+      "3": 364,
+      "4": 792,
+      "2": 134,
+      "6": 412,
+      "9": 70,
+      "12": 15,
+      "1": 10,
+      "16": 7
+    },
+    "lagged_hash_matches": 644,
+    "samples_with_lagged_match": 10,
+    "control_model_ended": 10,
+    "control_first_draft_ended": 8,
+    "different_selected_stories": 10,
+    "drafts_per_prompt": 12,
+    "minimum_new_tokens": 80,
+    "maximum_new_tokens": 360
+  },
+  "artifact_sha256": {
+    "story_brain.npz": "dfe45e9a49b1ae3334421a02a7c3d776d4fb75e546f1f6a263ca3da05be276ed",
+    "guidance.npz": "27de083dfb389b1e63c9a5bd65a39dbf63dd3856554fb6af303da0fe909f1c6f",
+    "lag50.npz": "a4cd5baea53a5da8346dd30271426179358c847664ddc65d3db20fe27ee9def2"
+  },
+  "verified_official_parquet_sha256": {
+    "train-0000.parquet": {
+      "bytes": 248731111,
+      "sha256": "77cf780cebe52b6e83e3a2ac84bc56d8059363113e41d17a023f1d8b2ed0fc0b"
+    },
+    "train-0001.parquet": {
+      "bytes": 248171980,
+      "sha256": "e2f173a6dcc2b5895183e8ad376e115bd5c06764eb0cfc01ce1add156b2d017f"
+    },
+    "train-0002.parquet": {
+      "bytes": 245894874,
+      "sha256": "cac73cd1a0973a7fccde022a5a5c78f8ba58ea6849541835c58e7c5fc747f2ef"
+    },
+    "train-0003.parquet": {
+      "bytes": 247988350,
+      "sha256": "862514ae75723ddd339337f1ef7617b88f82290dcddd57445e1d38d257ca7891"
+    },
+    "validation-0000.parquet": {
+      "bytes": 9989127,
+      "sha256": "33406a6206554cfc279c29c11f4df51528af487aa1a602b075566fc83c49dcab"
+    }
+  },
+  "lag_50_bank": {
+    "lags": [
+      1,
+      2,
+      50
+    ],
+    "stories": 2119719,
+    "targets_processed": 473992236,
+    "retained_context_targets": 128279444,
+    "retained_contexts": 214763,
+    "candidate_deflectors": 2746654,
+    "seconds": 41.584858879999956
+  }
+}

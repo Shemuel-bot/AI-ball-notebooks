@@ -1,0 +1,32 @@
+{
+  "game": "custom grid Breakout with 40 destructible bricks, paddle, walls, and three lives",
+  "training_policy": "move toward predicted ball intercept, or track the ball while it travels upward",
+  "episodes": 160,
+  "train_states": 61200,
+  "validation_states": 15600,
+  "test_states": 19200,
+  "radius": 15,
+  "local_D": 4096,
+  "best_step": 10,
+  "action_accuracy": 0.9307291666666667,
+  "teacher_mean_bricks": 15.0,
+  "model_mean_bricks": 3.25,
+  "random_mean_bricks": 4.23,
+  "teacher_win_rate": 0.0,
+  "model_win_rate": 0.0,
+  "random_win_rate": 0.0,
+  "model_mean_lives": 0.0,
+  "model_invalid_action_rate": 0.7698179682912507,
+  "invalid_action_examples": [
+    "''",
+    "''",
+    "''",
+    "''",
+    "''",
+    "''",
+    "''",
+    "''",
+    "''",
+    "''"
+  ]
+}

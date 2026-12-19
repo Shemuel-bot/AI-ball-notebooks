@@ -1,0 +1,89 @@
+{
+  "context_tokens": 5,
+  "stored_emitting_deflectors": 50000,
+  "emitting_deflectors_by_depth": {
+    "1": 2048,
+    "2": 18000,
+    "3": 16000,
+    "4": 9000,
+    "5": 4952
+  },
+  "depth_allocation_trials": [
+    {
+      "allocation": [
+        20000,
+        20000,
+        5000,
+        2952
+      ],
+      "dev_targets": 109901,
+      "correct": 38185
+    },
+    {
+      "allocation": [
+        18000,
+        16000,
+        9000,
+        4952
+      ],
+      "dev_targets": 109901,
+      "correct": 38344
+    },
+    {
+      "allocation": [
+        15000,
+        12000,
+        12000,
+        8952
+      ],
+      "dev_targets": 109901,
+      "correct": 38225
+    },
+    {
+      "allocation": [
+        12000,
+        10000,
+        14000,
+        11952
+      ],
+      "dev_targets": 109901,
+      "correct": 38123
+    },
+    {
+      "allocation": [
+        14000,
+        16000,
+        14000,
+        3952
+      ],
+      "dev_targets": 109901,
+      "correct": 38227
+    },
+    {
+      "allocation": [
+        14000,
+        23000,
+        8000,
+        2952
+      ],
+      "dev_targets": 109901,
+      "correct": 38231
+    }
+  ],
+  "training_seconds": 0.7364871639997546,
+  "fit_compile_reload_seconds": 0.7845175129998552,
+  "allocation_search_seconds": 3.665146534999849,
+  "scoring_seconds": 2.9664535540000543,
+  "train_targets": 1067129,
+  "train_correct": 456520,
+  "validation_targets": 15332,
+  "validation_correct": 4750,
+  "heldout_depth_usage": {
+    "1": 6105,
+    "2": 5147,
+    "3": 2839,
+    "4": 939,
+    "5": 302
+  },
+  "checkpoint_bytes": 192767
+}

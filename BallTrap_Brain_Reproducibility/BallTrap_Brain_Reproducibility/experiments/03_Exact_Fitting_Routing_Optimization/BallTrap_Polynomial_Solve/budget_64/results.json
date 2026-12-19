@@ -1,0 +1,72 @@
+{
+  "random_seed": 784301,
+  "frozen_root_entries": 2048,
+  "optional_emitter_budget": 64,
+  "training_targets": 5000,
+  "training_stories_sampled": 4867,
+  "training_known": 4542,
+  "heldout_targets": 15332,
+  "setup_seconds": 0.2867955140000049,
+  "optimizer_states": 82020,
+  "optimum": 1348,
+  "count": {
+    "fit_seconds": 0.004166122000242467,
+    "optional_emitters": 64,
+    "training_correct": 1348,
+    "heldout_correct": 3310,
+    "emitters_by_depth": {
+      "1": 2048,
+      "2": 64,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "8": 0,
+      "10": 0,
+      "15": 0,
+      "20": 0,
+      "25": 0,
+      "30": 0
+    }
+  },
+  "greedy": {
+    "fit_seconds": 0.42912136999984796,
+    "optional_emitters": 64,
+    "training_correct": 1348,
+    "heldout_correct": 3310,
+    "emitters_by_depth": {
+      "1": 2048,
+      "2": 64,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "8": 0,
+      "10": 0,
+      "15": 0,
+      "20": 0,
+      "25": 0,
+      "30": 0
+    }
+  },
+  "exact": {
+    "fit_seconds": 4.057338930999322,
+    "optional_emitters": 64,
+    "training_correct": 1348,
+    "heldout_correct": 3309,
+    "emitters_by_depth": {
+      "1": 2048,
+      "2": 49,
+      "3": 11,
+      "4": 4,
+      "5": 0,
+      "6": 0,
+      "8": 0,
+      "10": 0,
+      "15": 0,
+      "20": 0,
+      "25": 0,
+      "30": 0
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "seed": 784301,
+  "training_stories": 10000,
+  "training_targets": 2066482,
+  "unknown_training_targets": 177166,
+  "exact_address_correct": 1858565,
+  "known_conflict_misses": 30751,
+  "exact_window_correct": 1864602,
+  "exact_window_distinct_known": 1780446,
+  "known_exact_context_conflict_misses": 24714,
+  "extra_misses_from_address_collisions": 6037,
+  "heldout_targets": 15332,
+  "heldout_correct": 3194,
+  "native_training_probes": 1024,
+  "root_emitting_deflectors": 2048,
+  "most_common_first_tokens": {
+    "once": 6868,
+    "one": 587,
+    "lily": 525,
+    "tom": 295,
+    "anna": 178
+  },
+  "setup_seconds": 1.161113010999543,
+  "fit_seconds": 0.860380479000014,
+  "optimum": 1858565,
+  "distinct_known_addresses": 1766119,
+  "conflicting_known_addresses": 6732,
+  "tied_majority_is_lowest_token_id": true,
+  "extra_emitting_deflectors": 1351791,
+  "known_training_targets": 1889316
+}

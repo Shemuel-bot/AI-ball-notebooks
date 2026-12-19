@@ -1,0 +1,18 @@
+[animal: dog]
+[theme: loyal dogs]
+[style: folk]
+[title: The Long Way Home]
+[verse]
+You found me in a season when I thought the road was over,
+You waited while I learned to trust the open door.
+Now every bowl and blanket is a promise kept between us,
+And every step says you are safe once more.
+[chorus]
+Four eager paws go wander through the summer sun toward home
+With muddy paws they wander beside me at dawn
+[chorus]
+Three little dogs, one open road, and skies of blue
+Side by side, they bring the morning into view
+Little dogs, bright hearts, dance through the day
+Wherever good dogs wander, love is waiting there
+[end]

@@ -1,0 +1,93 @@
+{
+  "summary": {
+    "n_prompts": 8,
+    "tokens_per_prompt": 50,
+    "mean_repeated_4gram_fraction_baseline": 0.625,
+    "mean_repeated_4gram_fraction_specialist": 0.625,
+    "mean_repeated_4gram_fraction_with_guard": 0.0797872340425532,
+    "guard_selected_alternatives_total": 32,
+    "caution": "Repeated 4-gram rate is only a simple repetition proxy, not an independent evaluation of narrative coherence."
+  },
+  "examples": [
+    {
+      "prompt": "Once upon a time there was an old man named Gary.",
+      "baseline_continuation": "he was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named",
+      "specialist_continuation": "he was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named",
+      "repetition_guard_continuation": "he was so happy and proud. the little girl named lily. she was so happy and said,\" i want to play with her friends. they were very happy and proud of herself. she was a little girl named lily. he was so happy",
+      "4gram_repetition_baseline": 0.7021276595744681,
+      "4gram_repetition_specialist": 0.7021276595744681,
+      "4gram_repetition_guard": 0.08510638297872342,
+      "guard_alternative_choices": 4
+    },
+    {
+      "prompt": "One day a little rabbit named Max was walking in the forest.",
+      "baseline_continuation": "the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and",
+      "specialist_continuation": "the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and",
+      "repetition_guard_continuation": "the little girl named lily. she was so happy and proud. the little girl named lily. he was so happy and said,\" i want to play with her friends. they were very happy and proud of herself. she was a little girl named",
+      "4gram_repetition_baseline": 0.7234042553191489,
+      "4gram_repetition_specialist": 0.7234042553191489,
+      "4gram_repetition_guard": 0.08510638297872342,
+      "guard_alternative_choices": 4
+    },
+    {
+      "prompt": "The old king had a big secret that nobody knew.",
+      "baseline_continuation": "he was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named",
+      "specialist_continuation": "he was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named",
+      "repetition_guard_continuation": "he was so happy and proud. the little girl named lily. she was so happy and said,\" i want to play with her friends. they were very happy and proud of herself. she was a little girl named lily. he was so happy",
+      "4gram_repetition_baseline": 0.7021276595744681,
+      "4gram_repetition_specialist": 0.7021276595744681,
+      "4gram_repetition_guard": 0.08510638297872342,
+      "guard_alternative_choices": 4
+    },
+    {
+      "prompt": "A boy named Ben went to the park to find his dog.",
+      "baseline_continuation": "\" lily said,\" i want to play with his friends. they were very happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named",
+      "specialist_continuation": "\" lily said,\" i want to play with her friends. they were very happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named",
+      "repetition_guard_continuation": "\" lily said,\" i want to play with her friends. they were very happy and proud. the little girl named lily. she was so happy and proud of herself. she was a little girl named lily. he was so happy and said,",
+      "4gram_repetition_baseline": 0.3829787234042553,
+      "4gram_repetition_specialist": 0.3829787234042553,
+      "4gram_repetition_guard": 0.06382978723404253,
+      "guard_alternative_choices": 4
+    },
+    {
+      "prompt": "Once upon a time there was a girl who loved animals.",
+      "baseline_continuation": "he was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named",
+      "specialist_continuation": "he was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named",
+      "repetition_guard_continuation": "he was so happy and proud. the little girl named lily. she was so happy and said,\" i want to play with her friends. they were very happy and proud of herself. she was a little girl named lily. he was so happy",
+      "4gram_repetition_baseline": 0.7021276595744681,
+      "4gram_repetition_specialist": 0.7021276595744681,
+      "4gram_repetition_guard": 0.08510638297872342,
+      "guard_alternative_choices": 4
+    },
+    {
+      "prompt": "One morning a farmer found a tiny bird outside.",
+      "baseline_continuation": "he was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named",
+      "specialist_continuation": "he was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named",
+      "repetition_guard_continuation": "he was so happy and proud. the little girl named lily. she was so happy and said,\" i want to play with her friends. they were very happy and proud of herself. she was a little girl named lily. he was so happy",
+      "4gram_repetition_baseline": 0.7021276595744681,
+      "4gram_repetition_specialist": 0.7021276595744681,
+      "4gram_repetition_guard": 0.08510638297872342,
+      "guard_alternative_choices": 4
+    },
+    {
+      "prompt": "On a cold day a family went to the mountains.",
+      "baseline_continuation": "he was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named",
+      "specialist_continuation": "he was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named",
+      "repetition_guard_continuation": "he was so happy and proud. the little girl named lily. she was so happy and said,\" i want to play with her friends. they were very happy and proud of herself. she was a little girl named lily. he was so happy",
+      "4gram_repetition_baseline": 0.7021276595744681,
+      "4gram_repetition_specialist": 0.7021276595744681,
+      "4gram_repetition_guard": 0.08510638297872342,
+      "guard_alternative_choices": 4
+    },
+    {
+      "prompt": "The teacher opened the classroom door and saw something strange.",
+      "baseline_continuation": "\" lily said,\" i want to play with his friends. they were very happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named",
+      "specialist_continuation": "\" lily said,\" i want to play with her friends. they were very happy and proud. the little girl named lily. she was so happy and proud. the little girl named lily. she was so happy and proud. the little girl named",
+      "repetition_guard_continuation": "\" lily said,\" i want to play with her friends. they were very happy and proud. the little girl named lily. she was so happy and proud of herself. she was a little girl named lily. he was so happy and said,",
+      "4gram_repetition_baseline": 0.3829787234042553,
+      "4gram_repetition_specialist": 0.3829787234042553,
+      "4gram_repetition_guard": 0.06382978723404253,
+      "guard_alternative_choices": 4
+    }
+  ]
+}

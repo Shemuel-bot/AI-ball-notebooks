@@ -89,6 +89,32 @@ patches.
 - `balltrapbrain_snapshot.ipynb` is an implementation snapshot retained for
   experiments or reproducibility.
 
+## Reproducibility Collection
+
+[`BallTrap_Brain_Reproducibility/`](BallTrap_Brain_Reproducibility/) contains a
+larger, archived collection of Ball Trap Brain experiments, including source files,
+notebooks, reports, small fixtures, and machine-readable inventory metadata.
+
+The collection is organized by experiment area under
+[`BallTrap_Brain_Reproducibility/experiments/`](BallTrap_Brain_Reproducibility/experiments/).
+Start with its root [`README`](BallTrap_Brain_Reproducibility/BallTrap_Brain_Reproducibility/README.md),
+which describes what is preserved, what is omitted, and how to verify the package.
+The [`experiment catalogue`](BallTrap_Brain_Reproducibility/BallTrap_Brain_Reproducibility/EXPERIMENT_CATALOGUE.md)
+summarizes the recorded results and makes clear when a score is training fit,
+memorization, or held-out performance.
+
+Large datasets and binary checkpoints are not embedded. See
+[`DATASETS.md`](BallTrap_Brain_Reproducibility/BallTrap_Brain_Reproducibility/DATASETS.md)
+and [`MANIFEST.json`](BallTrap_Brain_Reproducibility/BallTrap_Brain_Reproducibility/MANIFEST.json)
+for public data sources, omitted artifacts, original source links, and exact
+file hashes. The collection includes helper scripts for downloading public data,
+restoring omitted artifacts, and verifying retained files.
+
+> [!NOTE]
+> The archived collection preserves historical experiments but does not guarantee
+> that every program is runnable in a fresh environment. It also does not verify
+> that all omitted datasets or checkpoints are available or reproducible.
+
 ## Getting Started
 
 ### Open in Google Colab
@@ -155,8 +181,8 @@ self-contained implementation if you need a standalone experiment.
 - A held-out test is a much stronger indication of generalization than success on
   the training set, particularly for constructive trainers that behave as lookup
   tables.
-- No license is currently specified in this repository. Review that before copying
-  substantial parts of the work into another project.
+- The repository is licensed under the MIT License. See
+  [`LICENSE`](LICENSE) for the terms.
 
 ## Contributing
 

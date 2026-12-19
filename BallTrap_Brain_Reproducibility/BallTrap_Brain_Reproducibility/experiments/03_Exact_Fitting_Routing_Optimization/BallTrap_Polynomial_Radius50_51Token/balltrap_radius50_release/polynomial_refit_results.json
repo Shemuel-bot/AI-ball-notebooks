@@ -1,0 +1,66 @@
+{
+  "best": {
+    "epoch": 3,
+    "stories": 139126,
+    "correct": 8447259,
+    "all_targets": 21955238,
+    "known_targets": 19988866,
+    "end_targets": 139126,
+    "correct_end_targets": 75277,
+    "training_accuracy": 0.3837522469631619,
+    "fit_target_accuracy": 0.4225982104237429,
+    "elapsed_seconds": 355.3432099419997
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "stories": 139126,
+      "correct": 7287550,
+      "all_targets": 21955238,
+      "known_targets": 19988866,
+      "end_targets": 139126,
+      "correct_end_targets": 78371,
+      "training_accuracy": 0.3304520530514328,
+      "fit_target_accuracy": 0.36458046194316374,
+      "elapsed_seconds": 85.35124458599967
+    },
+    {
+      "epoch": 1,
+      "stories": 139126,
+      "correct": 8227013,
+      "all_targets": 21955238,
+      "known_targets": 19988866,
+      "end_targets": 139126,
+      "correct_end_targets": 75727,
+      "training_accuracy": 0.3736360539403171,
+      "fit_target_accuracy": 0.41157977646155613,
+      "elapsed_seconds": 175.3908426909993
+    },
+    {
+      "epoch": 2,
+      "stories": 139126,
+      "correct": 8409888,
+      "all_targets": 21955238,
+      "known_targets": 19988866,
+      "end_targets": 139126,
+      "correct_end_targets": 75480,
+      "training_accuracy": 0.3820299419071556,
+      "fit_target_accuracy": 0.4207286196225439,
+      "elapsed_seconds": 268.8536923439997
+    },
+    {
+      "epoch": 3,
+      "stories": 139126,
+      "correct": 8447259,
+      "all_targets": 21955238,
+      "known_targets": 19988866,
+      "end_targets": 139126,
+      "correct_end_targets": 75277,
+      "training_accuracy": 0.3837522469631619,
+      "fit_target_accuracy": 0.4225982104237429,
+      "elapsed_seconds": 355.3432099419997
+    }
+  ],
+  "learned_position_deflectors": 52173,
+  "learned_phrase_deflectors": 159088
+}

@@ -1,0 +1,253 @@
+split,context,expected,prediction,correct
+manual,the cat eats,fish,fish,True
+manual,the cat eats fish,.,.,True
+manual,the cat eats fish .,<EOS>,<EOS>,True
+manual,the cat likes,milk,milk,True
+manual,the cat likes milk,.,.,True
+manual,the cat likes milk .,<EOS>,<EOS>,True
+manual,the cat drinks,water,water,True
+manual,the cat drinks water,.,.,True
+manual,the cat drinks water .,<EOS>,<EOS>,True
+manual,the dog eats,bones,bones,True
+manual,the dog eats bones,.,.,True
+manual,the dog eats bones .,<EOS>,<EOS>,True
+manual,the dog likes,bones,bones,True
+manual,the dog likes bones,.,.,True
+manual,the dog likes bones .,<EOS>,<EOS>,True
+manual,the dog drinks,water,water,True
+manual,the dog drinks water,.,.,True
+manual,the dog drinks water .,<EOS>,<EOS>,True
+manual,the boy eats,apples,apples,True
+manual,the boy eats apples,.,.,True
+manual,the boy eats apples .,<EOS>,<EOS>,True
+manual,the boy likes,fish,fish,True
+manual,the boy likes fish,.,.,True
+manual,the boy likes fish .,<EOS>,<EOS>,True
+manual,the boy drinks,milk,milk,True
+manual,the boy drinks milk,.,.,True
+manual,the boy drinks milk .,<EOS>,<EOS>,True
+manual,the girl eats,pears,pears,True
+manual,the girl eats pears,.,.,True
+manual,the girl eats pears .,<EOS>,<EOS>,True
+manual,the girl likes,apples,apples,True
+manual,the girl likes apples,.,.,True
+manual,the girl likes apples .,<EOS>,<EOS>,True
+manual,the girl drinks,juice,juice,True
+manual,the girl drinks juice,.,.,True
+manual,the girl drinks juice .,<EOS>,<EOS>,True
+held_out,a cat eats,fish,fish,True
+held_out,a cat eats fish,.,.,True
+held_out,a cat eats fish .,<EOS>,<EOS>,True
+held_out,a cat likes,milk,milk,True
+held_out,a cat likes milk,.,.,True
+held_out,a cat likes milk .,<EOS>,<EOS>,True
+held_out,a cat drinks,water,water,True
+held_out,a cat drinks water,.,.,True
+held_out,a cat drinks water .,<EOS>,<EOS>,True
+held_out,a dog eats,bones,bones,True
+held_out,a dog eats bones,.,.,True
+held_out,a dog eats bones .,<EOS>,<EOS>,True
+held_out,a dog likes,bones,bones,True
+held_out,a dog likes bones,.,.,True
+held_out,a dog likes bones .,<EOS>,<EOS>,True
+held_out,a dog drinks,water,water,True
+held_out,a dog drinks water,.,.,True
+held_out,a dog drinks water .,<EOS>,<EOS>,True
+held_out,a boy eats,apples,apples,True
+held_out,a boy eats apples,.,.,True
+held_out,a boy eats apples .,<EOS>,<EOS>,True
+held_out,a boy likes,fish,fish,True
+held_out,a boy likes fish,.,.,True
+held_out,a boy likes fish .,<EOS>,<EOS>,True
+held_out,a boy drinks,milk,milk,True
+held_out,a boy drinks milk,.,.,True
+held_out,a boy drinks milk .,<EOS>,<EOS>,True
+held_out,a girl eats,pears,pears,True
+held_out,a girl eats pears,.,.,True
+held_out,a girl eats pears .,<EOS>,<EOS>,True
+held_out,a girl likes,apples,apples,True
+held_out,a girl likes apples,.,.,True
+held_out,a girl likes apples .,<EOS>,<EOS>,True
+held_out,a girl drinks,juice,juice,True
+held_out,a girl drinks juice,.,.,True
+held_out,a girl drinks juice .,<EOS>,<EOS>,True
+held_out,today the cat eats,fish,fish,True
+held_out,today the cat eats fish,.,.,True
+held_out,today the cat eats fish .,<EOS>,<EOS>,True
+held_out,today the cat likes,milk,milk,True
+held_out,today the cat likes milk,.,.,True
+held_out,today the cat likes milk .,<EOS>,<EOS>,True
+held_out,today the cat drinks,water,water,True
+held_out,today the cat drinks water,.,.,True
+held_out,today the cat drinks water .,<EOS>,<EOS>,True
+held_out,today the dog eats,bones,bones,True
+held_out,today the dog eats bones,.,.,True
+held_out,today the dog eats bones .,<EOS>,<EOS>,True
+held_out,today the dog likes,bones,bones,True
+held_out,today the dog likes bones,.,.,True
+held_out,today the dog likes bones .,<EOS>,<EOS>,True
+held_out,today the dog drinks,water,water,True
+held_out,today the dog drinks water,.,.,True
+held_out,today the dog drinks water .,<EOS>,<EOS>,True
+held_out,today the boy eats,apples,apples,True
+held_out,today the boy eats apples,.,.,True
+held_out,today the boy eats apples .,<EOS>,<EOS>,True
+held_out,today the boy likes,fish,fish,True
+held_out,today the boy likes fish,.,.,True
+held_out,today the boy likes fish .,<EOS>,<EOS>,True
+held_out,today the boy drinks,milk,milk,True
+held_out,today the boy drinks milk,.,.,True
+held_out,today the boy drinks milk .,<EOS>,<EOS>,True
+held_out,today the girl eats,pears,pears,True
+held_out,today the girl eats pears,.,.,True
+held_out,today the girl eats pears .,<EOS>,<EOS>,True
+held_out,today the girl likes,apples,apples,True
+held_out,today the girl likes apples,.,.,True
+held_out,today the girl likes apples .,<EOS>,<EOS>,True
+held_out,today the girl drinks,juice,juice,True
+held_out,today the girl drinks juice,.,.,True
+held_out,today the girl drinks juice .,<EOS>,<EOS>,True
+held_out,yesterday a cat eats,fish,fish,True
+held_out,yesterday a cat eats fish,.,.,True
+held_out,yesterday a cat eats fish .,<EOS>,<EOS>,True
+held_out,yesterday a cat likes,milk,milk,True
+held_out,yesterday a cat likes milk,.,.,True
+held_out,yesterday a cat likes milk .,<EOS>,<EOS>,True
+held_out,yesterday a cat drinks,water,water,True
+held_out,yesterday a cat drinks water,.,.,True
+held_out,yesterday a cat drinks water .,<EOS>,<EOS>,True
+held_out,yesterday a dog eats,bones,bones,True
+held_out,yesterday a dog eats bones,.,.,True
+held_out,yesterday a dog eats bones .,<EOS>,<EOS>,True
+held_out,yesterday a dog likes,bones,bones,True
+held_out,yesterday a dog likes bones,.,.,True
+held_out,yesterday a dog likes bones .,<EOS>,<EOS>,True
+held_out,yesterday a dog drinks,water,water,True
+held_out,yesterday a dog drinks water,.,.,True
+held_out,yesterday a dog drinks water .,<EOS>,<EOS>,True
+held_out,yesterday a boy eats,apples,apples,True
+held_out,yesterday a boy eats apples,.,.,True
+held_out,yesterday a boy eats apples .,<EOS>,<EOS>,True
+held_out,yesterday a boy likes,fish,fish,True
+held_out,yesterday a boy likes fish,.,.,True
+held_out,yesterday a boy likes fish .,<EOS>,<EOS>,True
+held_out,yesterday a boy drinks,milk,milk,True
+held_out,yesterday a boy drinks milk,.,.,True
+held_out,yesterday a boy drinks milk .,<EOS>,<EOS>,True
+held_out,yesterday a girl eats,pears,pears,True
+held_out,yesterday a girl eats pears,.,.,True
+held_out,yesterday a girl eats pears .,<EOS>,<EOS>,True
+held_out,yesterday a girl likes,apples,apples,True
+held_out,yesterday a girl likes apples,.,.,True
+held_out,yesterday a girl likes apples .,<EOS>,<EOS>,True
+held_out,yesterday a girl drinks,juice,juice,True
+held_out,yesterday a girl drinks juice,.,.,True
+held_out,yesterday a girl drinks juice .,<EOS>,<EOS>,True
+held_out,nearby the cat eats,fish,fish,True
+held_out,nearby the cat eats fish,.,.,True
+held_out,nearby the cat eats fish .,<EOS>,<EOS>,True
+held_out,nearby the cat likes,milk,milk,True
+held_out,nearby the cat likes milk,.,.,True
+held_out,nearby the cat likes milk .,<EOS>,<EOS>,True
+held_out,nearby the cat drinks,water,water,True
+held_out,nearby the cat drinks water,.,.,True
+held_out,nearby the cat drinks water .,<EOS>,<EOS>,True
+held_out,nearby the dog eats,bones,bones,True
+held_out,nearby the dog eats bones,.,.,True
+held_out,nearby the dog eats bones .,<EOS>,<EOS>,True
+held_out,nearby the dog likes,bones,bones,True
+held_out,nearby the dog likes bones,.,.,True
+held_out,nearby the dog likes bones .,<EOS>,<EOS>,True
+held_out,nearby the dog drinks,water,water,True
+held_out,nearby the dog drinks water,.,.,True
+held_out,nearby the dog drinks water .,<EOS>,<EOS>,True
+held_out,nearby the boy eats,apples,apples,True
+held_out,nearby the boy eats apples,.,.,True
+held_out,nearby the boy eats apples .,<EOS>,<EOS>,True
+held_out,nearby the boy likes,fish,fish,True
+held_out,nearby the boy likes fish,.,.,True
+held_out,nearby the boy likes fish .,<EOS>,<EOS>,True
+held_out,nearby the boy drinks,milk,milk,True
+held_out,nearby the boy drinks milk,.,.,True
+held_out,nearby the boy drinks milk .,<EOS>,<EOS>,True
+held_out,nearby the girl eats,pears,pears,True
+held_out,nearby the girl eats pears,.,.,True
+held_out,nearby the girl eats pears .,<EOS>,<EOS>,True
+held_out,nearby the girl likes,apples,apples,True
+held_out,nearby the girl likes apples,.,.,True
+held_out,nearby the girl likes apples .,<EOS>,<EOS>,True
+held_out,nearby the girl drinks,juice,juice,True
+held_out,nearby the girl drinks juice,.,.,True
+held_out,nearby the girl drinks juice .,<EOS>,<EOS>,True
+held_out,quietly a cat eats,fish,fish,True
+held_out,quietly a cat eats fish,.,.,True
+held_out,quietly a cat eats fish .,<EOS>,<EOS>,True
+held_out,quietly a cat likes,milk,milk,True
+held_out,quietly a cat likes milk,.,.,True
+held_out,quietly a cat likes milk .,<EOS>,<EOS>,True
+held_out,quietly a cat drinks,water,water,True
+held_out,quietly a cat drinks water,.,.,True
+held_out,quietly a cat drinks water .,<EOS>,<EOS>,True
+held_out,quietly a dog eats,bones,bones,True
+held_out,quietly a dog eats bones,.,.,True
+held_out,quietly a dog eats bones .,<EOS>,<EOS>,True
+held_out,quietly a dog likes,bones,bones,True
+held_out,quietly a dog likes bones,.,.,True
+held_out,quietly a dog likes bones .,<EOS>,<EOS>,True
+held_out,quietly a dog drinks,water,water,True
+held_out,quietly a dog drinks water,.,.,True
+held_out,quietly a dog drinks water .,<EOS>,<EOS>,True
+held_out,quietly a boy eats,apples,apples,True
+held_out,quietly a boy eats apples,.,.,True
+held_out,quietly a boy eats apples .,<EOS>,<EOS>,True
+held_out,quietly a boy likes,fish,fish,True
+held_out,quietly a boy likes fish,.,.,True
+held_out,quietly a boy likes fish .,<EOS>,<EOS>,True
+held_out,quietly a boy drinks,milk,milk,True
+held_out,quietly a boy drinks milk,.,.,True
+held_out,quietly a boy drinks milk .,<EOS>,<EOS>,True
+held_out,quietly a girl eats,pears,pears,True
+held_out,quietly a girl eats pears,.,.,True
+held_out,quietly a girl eats pears .,<EOS>,<EOS>,True
+held_out,quietly a girl likes,apples,apples,True
+held_out,quietly a girl likes apples,.,.,True
+held_out,quietly a girl likes apples .,<EOS>,<EOS>,True
+held_out,quietly a girl drinks,juice,juice,True
+held_out,quietly a girl drinks juice,.,.,True
+held_out,quietly a girl drinks juice .,<EOS>,<EOS>,True
+held_out,today quietly the cat eats,fish,fish,True
+held_out,today quietly the cat eats fish,.,.,True
+held_out,today quietly the cat eats fish .,<EOS>,<EOS>,True
+held_out,today quietly the cat likes,milk,milk,True
+held_out,today quietly the cat likes milk,.,.,True
+held_out,today quietly the cat likes milk .,<EOS>,<EOS>,True
+held_out,today quietly the cat drinks,water,water,True
+held_out,today quietly the cat drinks water,.,.,True
+held_out,today quietly the cat drinks water .,<EOS>,<EOS>,True
+held_out,today quietly the dog eats,bones,bones,True
+held_out,today quietly the dog eats bones,.,.,True
+held_out,today quietly the dog eats bones .,<EOS>,<EOS>,True
+held_out,today quietly the dog likes,bones,bones,True
+held_out,today quietly the dog likes bones,.,.,True
+held_out,today quietly the dog likes bones .,<EOS>,<EOS>,True
+held_out,today quietly the dog drinks,water,water,True
+held_out,today quietly the dog drinks water,.,.,True
+held_out,today quietly the dog drinks water .,<EOS>,<EOS>,True
+held_out,today quietly the boy eats,apples,apples,True
+held_out,today quietly the boy eats apples,.,.,True
+held_out,today quietly the boy eats apples .,<EOS>,<EOS>,True
+held_out,today quietly the boy likes,fish,fish,True
+held_out,today quietly the boy likes fish,.,.,True
+held_out,today quietly the boy likes fish .,<EOS>,<EOS>,True
+held_out,today quietly the boy drinks,milk,milk,True
+held_out,today quietly the boy drinks milk,.,.,True
+held_out,today quietly the boy drinks milk .,<EOS>,<EOS>,True
+held_out,today quietly the girl eats,pears,pears,True
+held_out,today quietly the girl eats pears,.,.,True
+held_out,today quietly the girl eats pears .,<EOS>,<EOS>,True
+held_out,today quietly the girl likes,apples,apples,True
+held_out,today quietly the girl likes apples,.,.,True
+held_out,today quietly the girl likes apples .,<EOS>,<EOS>,True
+held_out,today quietly the girl drinks,juice,juice,True
+held_out,today quietly the girl drinks juice,.,.,True
+held_out,today quietly the girl drinks juice .,<EOS>,<EOS>,True

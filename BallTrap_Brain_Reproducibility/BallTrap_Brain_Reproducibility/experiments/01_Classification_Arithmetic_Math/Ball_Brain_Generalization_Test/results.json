@@ -1,0 +1,90 @@
+{
+  "model_sha256": "451cdcb392e2ffa1fd6fc9037c9493229cbf31fbda4760788ffcb5dd843e1297",
+  "original_model_unchanged": true,
+  "trainer_used": false,
+  "novel_prefix_count": 123,
+  "results": {
+    "frozen_new_prefix_object": {
+      "correct": 1476,
+      "total": 1476,
+      "accuracy": 1.0
+    },
+    "frozen_new_prefix_period": {
+      "correct": 1476,
+      "total": 1476,
+      "accuracy": 1.0
+    },
+    "frozen_new_prefix_end": {
+      "correct": 1476,
+      "total": 1476,
+      "accuracy": 1.0
+    },
+    "frozen_capacity_boundary": {
+      "correct": 12,
+      "total": 12,
+      "accuracy": 1.0
+    },
+    "omitted_rule_control_retained": {
+      "correct": 8,
+      "total": 8,
+      "accuracy": 1.0
+    },
+    "omitted_rule_control_withheld": {
+      "correct": 0,
+      "total": 4,
+      "accuracy": 0.0
+    },
+    "leave_one_rule_out": {
+      "correct": 0,
+      "total": 12,
+      "accuracy": 0.0
+    },
+    "stress_insert_adverb": {
+      "correct": 0,
+      "total": 12,
+      "accuracy": 0.0
+    }
+  },
+  "exact_autoregressive_continuations": 1476,
+  "reversed_word_order_silent": 12,
+  "reversed_word_order_total": 12,
+  "coverage": {
+    "unknown_word": {
+      "rejected": 12,
+      "total": 12
+    },
+    "over_capacity": {
+      "rejected": 12,
+      "total": 12
+    }
+  },
+  "withheld_rules": [
+    {
+      "subject": "boy",
+      "verb": "likes",
+      "expected": "fish"
+    },
+    {
+      "subject": "cat",
+      "verb": "drinks",
+      "expected": "water"
+    },
+    {
+      "subject": "dog",
+      "verb": "likes",
+      "expected": "bones"
+    },
+    {
+      "subject": "girl",
+      "verb": "likes",
+      "expected": "apples"
+    }
+  ],
+  "limitations": [
+    "The original model already contains every object mapping; new prefixes test reuse only.",
+    "Omitted-rule controls change only separate copies; they are not results for the frozen original.",
+    "The arbitrary object preferences do not uniquely determine withheld labels from retained examples.",
+    "Failure of this hand parameterization does not establish a limit of all BallTrapBrain configurations.",
+    "Prefix permutations are formal synthetic probes, not a natural-language benchmark."
+  ]
+}

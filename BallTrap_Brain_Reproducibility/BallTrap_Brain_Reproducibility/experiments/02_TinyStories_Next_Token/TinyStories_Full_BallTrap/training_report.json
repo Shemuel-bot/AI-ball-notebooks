@@ -1,0 +1,159 @@
+{
+  "dataset": "roneneldan/TinyStories",
+  "train_stories": 2119719,
+  "train_targets": 473992236,
+  "source_shards": [
+    {
+      "dataset": "roneneldan/TinyStories",
+      "config": "default",
+      "split": "train",
+      "url": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/refs%2Fconvert%2Fparquet/default/train/0000.parquet",
+      "filename": "0000.parquet",
+      "size": 248731111,
+      "file": "train-0000.parquet"
+    },
+    {
+      "dataset": "roneneldan/TinyStories",
+      "config": "default",
+      "split": "train",
+      "url": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/refs%2Fconvert%2Fparquet/default/train/0001.parquet",
+      "filename": "0001.parquet",
+      "size": 248171980,
+      "file": "train-0001.parquet"
+    },
+    {
+      "dataset": "roneneldan/TinyStories",
+      "config": "default",
+      "split": "train",
+      "url": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/refs%2Fconvert%2Fparquet/default/train/0002.parquet",
+      "filename": "0002.parquet",
+      "size": 245894874,
+      "file": "train-0002.parquet"
+    },
+    {
+      "dataset": "roneneldan/TinyStories",
+      "config": "default",
+      "split": "train",
+      "url": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/refs%2Fconvert%2Fparquet/default/train/0003.parquet",
+      "filename": "0003.parquet",
+      "size": 247988350,
+      "file": "train-0003.parquet"
+    },
+    {
+      "dataset": "roneneldan/TinyStories",
+      "config": "default",
+      "split": "validation",
+      "url": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/refs%2Fconvert%2Fparquet/default/validation/0000.parquet",
+      "filename": "0000.parquet",
+      "size": 9989127,
+      "file": "validation-0000.parquet"
+    }
+  ],
+  "stages": [
+    {
+      "context_tokens": 1,
+      "targets": 473992236,
+      "stories": 2119719,
+      "emitting_deflectors": 2046,
+      "seconds": 2.160169987999325
+    },
+    {
+      "context_tokens": 2,
+      "targets": 473992236,
+      "stories": 2119719,
+      "emitting_deflectors": 261720,
+      "seconds": 14.2788099469999
+    },
+    {
+      "context_tokens": 3,
+      "targets": 473992236,
+      "stories": 2119719,
+      "emitting_deflectors": 425764,
+      "seconds": 18.316099309000492
+    }
+  ],
+  "tokenization_pipeline_wall_seconds": 374.9758083529996,
+  "per_shard_tokenization": [
+    {
+      "file": "train-0000.u16",
+      "stories": 529930,
+      "tokens": 119054677,
+      "seconds": 38.74037836500065
+    },
+    {
+      "file": "train-0001.u16",
+      "stories": 529930,
+      "tokens": 118850797,
+      "seconds": 38.63916491300006
+    },
+    {
+      "file": "train-0002.u16",
+      "stories": 529930,
+      "tokens": 117639718,
+      "seconds": 36.31293795300007
+    },
+    {
+      "file": "train-0003.u16",
+      "stories": 529929,
+      "tokens": 118447044,
+      "seconds": 38.36299435799992
+    },
+    {
+      "file": "validation-0000.u16",
+      "stories": 21990,
+      "tokens": 4765918,
+      "seconds": 1.6472397559991805
+    }
+  ],
+  "fit_wall_seconds": 34.75507924399972,
+  "compile_seconds": 0.017964613000003737,
+  "deflectors": 1051138,
+  "emitting_deflectors": 689530,
+  "vocabulary": 2048,
+  "ordinary_gpt2_tokens_in_vocabulary": 2046,
+  "hash_buckets_per_last_token": 256,
+  "minimum_bucket_support": [
+    1,
+    4,
+    12
+  ],
+  "train_labels_outside_vocabulary": 21548498,
+  "sha256": "79779ef2fd94654ed45002c93f4cc8b1277d414fd44ed2a8c4ca489703e32f1f",
+  "validation": {
+    "stories": 21990,
+    "targets": 4765918,
+    "correct": 1610347,
+    "top1_accuracy": 0.337888104663152,
+    "known_token_accuracy": 0.3539843453931721,
+    "out_of_vocabulary": 216714,
+    "context_bank_chosen": {
+      "1": 1209,
+      "2": 5133,
+      "3": 4759576
+    },
+    "one_token_only_accuracy": 0.26125669807999213,
+    "evaluation_seconds": 0.8068602229996031
+  },
+  "verified_official_parquet_sha256": {
+    "train-0000.parquet": {
+      "bytes": 248731111,
+      "sha256": "77cf780cebe52b6e83e3a2ac84bc56d8059363113e41d17a023f1d8b2ed0fc0b"
+    },
+    "train-0001.parquet": {
+      "bytes": 248171980,
+      "sha256": "e2f173a6dcc2b5895183e8ad376e115bd5c06764eb0cfc01ce1add156b2d017f"
+    },
+    "train-0002.parquet": {
+      "bytes": 245894874,
+      "sha256": "cac73cd1a0973a7fccde022a5a5c78f8ba58ea6849541835c58e7c5fc747f2ef"
+    },
+    "train-0003.parquet": {
+      "bytes": 247988350,
+      "sha256": "862514ae75723ddd339337f1ef7617b88f82290dcddd57445e1d38d257ca7891"
+    },
+    "validation-0000.parquet": {
+      "bytes": 9989127,
+      "sha256": "33406a6206554cfc279c29c11f4df51528af487aa1a602b075566fc83c49dcab"
+    }
+  }
+}

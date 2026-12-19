@@ -1,0 +1,259 @@
+{
+  "source": "train-00000-of-00001.parquet",
+  "train_examples": 7499,
+  "test_examples": 4501,
+  "output_tokens": "individual characters per deflector hop",
+  "input_tokens": "characters",
+  "architecture": "Unchanged BallTrapBrain hash/start_nodes/walk; identical virtual deflector network in sparse table storage",
+  "objective": "whole input -> whole answer, not next token prediction",
+  "learning_method": "direct supervised deflector assignments using position/local-context unique hash addresses",
+  "note": "Fitting via unique per-training-example features is memorization, not evidence of mathematical reasoning or generalization.",
+  "virtual_deflector_nodes": 35299328,
+  "nondefault_deflectors": 47592,
+  "max_hash_radius": 32,
+  "local_D": 8192,
+  "max_cap": 160,
+  "train_correct": 7499,
+  "train_total": 7499,
+  "train_exact_match": 1.0,
+  "train_sample_failures": [],
+  "train_sample_predictions": [
+    {
+      "id": "train/algebra/0.json",
+      "expected": "0",
+      "predicted": "0"
+    },
+    {
+      "id": "train/geometry/218.json",
+      "expected": "36",
+      "predicted": "36"
+    },
+    {
+      "id": "train/prealgebra/1915.json",
+      "expected": "6",
+      "predicted": "6"
+    },
+    {
+      "id": "train/counting_and_probability/24.json",
+      "expected": "37",
+      "predicted": "37"
+    },
+    {
+      "id": "train/number_theory/544.json",
+      "expected": "71",
+      "predicted": "71"
+    },
+    {
+      "id": "train/algebra/23952.json",
+      "expected": "40",
+      "predicted": "40"
+    },
+    {
+      "id": "train/intermediate_algebra/32.json",
+      "expected": "1 + \\sqrt{2}, 1 - \\sqrt{2}",
+      "predicted": "1 + \\sqrt{2}, 1 - \\sqrt{2}"
+    },
+    {
+      "id": "train/algebra/1015.json",
+      "expected": "2 \\text{ euros}",
+      "predicted": "2 \\text{ euros}"
+    },
+    {
+      "id": "train/geometry/695.json",
+      "expected": "4",
+      "predicted": "4"
+    },
+    {
+      "id": "train/prealgebra/686.json",
+      "expected": "\\frac{3}{8}",
+      "predicted": "\\frac{3}{8}"
+    },
+    {
+      "id": "train/counting_and_probability/873.json",
+      "expected": "\\frac{336}{625}",
+      "predicted": "\\frac{336}{625}"
+    },
+    {
+      "id": "train/number_theory/93.json",
+      "expected": "5",
+      "predicted": "5"
+    }
+  ],
+  "train_simulator_spot_checked": 160,
+  "train_simulator_spot_check_mismatches": [],
+  "test_correct": 6,
+  "test_total": 4501,
+  "test_exact_match": 0.0013330371028660297,
+  "test_sample_failures": [
+    {
+      "id": "test/algebra/1.json",
+      "expected": "2",
+      "predicted": "6"
+    },
+    {
+      "id": "test/prealgebra/2002.json",
+      "expected": "18",
+      "predicted": "9x^5(7x^6-2)17}{10}\\sqrt{2}+2\\sqrt{3}"
+    },
+    {
+      "id": "test/counting_and_probability/967.json",
+      "expected": "\\dfrac{7}{20}",
+      "predicted": ""
+    },
+    {
+      "id": "test/prealgebra/2017.json",
+      "expected": "1.36",
+      "predicted": "3}{2}200{\\sqrt{13} - 1}{4}ps}19 + b + c90eft( \\frac{25}{13}, 10 \\right)54up [8,9)"
+    },
+    {
+      "id": "test/counting_and_probability/990.json",
+      "expected": "28",
+      "predicted": "{35}infty,-27)\\cup(-27,\\infty)294 1 \\\\ -2 \\end{pmatrix}2+y^2+z^2}trix} 4 \\\\ -3 \\end{pmatrix}"
+    },
+    {
+      "id": "test/precalculus/396.json",
+      "expected": "\\frac{2 \\sqrt{149}}{3}",
+      "predicted": "23a+39b{49}^{\\circ}-10x^2+37x-523x^2+12x-8"
+    },
+    {
+      "id": "test/geometry/505.json",
+      "expected": "3\\sqrt{3}",
+      "predicted": "1pi{4}ight)"
+    },
+    {
+      "id": "test/prealgebra/1210.json",
+      "expected": "10\\sqrt{2}",
+      "predicted": "rac{1}{3}, H}ac{189}{2}\\sqrt{3}"
+    },
+    {
+      "id": "test/algebra/184.json",
+      "expected": "3\\sqrt{2}",
+      "predicted": "722320circ"
+    },
+    {
+      "id": "test/algebra/2359.json",
+      "expected": "\\text{June 20}",
+      "predicted": "{3}{5}495}1t{2}} \\\\ -\\frac{1}{\\sqrt{2}} \\end{pmatrix}H, E}"
+    },
+    {
+      "id": "test/algebra/392.json",
+      "expected": "32736",
+      "predicted": "{11}-80 [-8, -1] + 51b)"
+    },
+    {
+      "id": "test/prealgebra/1645.json",
+      "expected": "735",
+      "predicted": "^4-5x^3+2x^2+x-19ght)}{2}\\sqrt{2}, \\frac{19 \\pi}{44} \\right)}ay}"
+    },
+    {
+      "id": "test/number_theory/227.json",
+      "expected": "5",
+      "predicted": "\\frac{\\sqrt{21}}{14}11}{2} (-8,-2)\\cup (-2,\\infty)-\\frac{4}{3}\\right)63}d{pmatrix}^\\circ}in{pmatrix}6\\\\3\\end{pmatrix}frac{1}{3} \\end{pmatrix}404rac{8 \\pi}{7}, \\frac{7 \\pi}{9} \\right)qrt{3}"
+    },
+    {
+      "id": "test/number_theory/81.json",
+      "expected": "2",
+      "predicted": ""
+    },
+    {
+      "id": "test/number_theory/1103.json",
+      "expected": "5",
+      "predicted": " -11}x}"
+    },
+    {
+      "id": "test/intermediate_algebra/3.json",
+      "expected": "\\frac{416}{27}",
+      "predicted": "6_2"
+    },
+    {
+      "id": "test/algebra/2457.json",
+      "expected": "19",
+      "predicted": ""
+    },
+    {
+      "id": "test/prealgebra/1715.json",
+      "expected": "27",
+      "predicted": "i}{4}atrix} 2 & 4 \\\\ 1 & 2 \\end{pmatrix}\\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}}{51}pmatrix}2}\\begin{pmatrix} \\frac{3}{5} & \\frac{1}{5} \\\\ \\frac{3}{5} & \\frac{1}{5} \\end{pmatrix}"
+    },
+    {
+      "id": "test/intermediate_algebra/334.json",
+      "expected": "50",
+      "predicted": "5x^4-2)0,95116i"
+    },
+    {
+      "id": "test/intermediate_algebra/1230.json",
+      "expected": "\\text{even}",
+      "predicted": "} \\right){1}{2}1}"
+    }
+  ],
+  "test_sample_predictions": [
+    {
+      "id": "test/algebra/1.json",
+      "expected": "2",
+      "predicted": "6"
+    },
+    {
+      "id": "test/prealgebra/2002.json",
+      "expected": "18",
+      "predicted": "9x^5(7x^6-2)17}{10}\\sqrt{2}+2\\sqrt{3}"
+    },
+    {
+      "id": "test/counting_and_probability/967.json",
+      "expected": "\\dfrac{7}{20}",
+      "predicted": ""
+    },
+    {
+      "id": "test/prealgebra/2017.json",
+      "expected": "1.36",
+      "predicted": "3}{2}200{\\sqrt{13} - 1}{4}ps}19 + b + c90eft( \\frac{25}{13}, 10 \\right)54up [8,9)"
+    },
+    {
+      "id": "test/counting_and_probability/990.json",
+      "expected": "28",
+      "predicted": "{35}infty,-27)\\cup(-27,\\infty)294 1 \\\\ -2 \\end{pmatrix}2+y^2+z^2}trix} 4 \\\\ -3 \\end{pmatrix}"
+    },
+    {
+      "id": "test/precalculus/396.json",
+      "expected": "\\frac{2 \\sqrt{149}}{3}",
+      "predicted": "23a+39b{49}^{\\circ}-10x^2+37x-523x^2+12x-8"
+    },
+    {
+      "id": "test/geometry/505.json",
+      "expected": "3\\sqrt{3}",
+      "predicted": "1pi{4}ight)"
+    },
+    {
+      "id": "test/prealgebra/1210.json",
+      "expected": "10\\sqrt{2}",
+      "predicted": "rac{1}{3}, H}ac{189}{2}\\sqrt{3}"
+    },
+    {
+      "id": "test/algebra/184.json",
+      "expected": "3\\sqrt{2}",
+      "predicted": "722320circ"
+    },
+    {
+      "id": "test/algebra/2359.json",
+      "expected": "\\text{June 20}",
+      "predicted": "{3}{5}495}1t{2}} \\\\ -\\frac{1}{\\sqrt{2}} \\end{pmatrix}H, E}"
+    },
+    {
+      "id": "test/algebra/392.json",
+      "expected": "32736",
+      "predicted": "{11}-80 [-8, -1] + 51b)"
+    },
+    {
+      "id": "test/prealgebra/1645.json",
+      "expected": "735",
+      "predicted": "^4-5x^3+2x^2+x-19ght)}{2}\\sqrt{2}, \\frac{19 \\pi}{44} \\right)}ay}"
+    }
+  ],
+  "test_simulator_spot_checked": 160,
+  "test_simulator_spot_check_mismatches": [],
+  "seconds": 4.31,
+  "validation_notes": "Every record was verified through the unchanged BallTrapBrain.compute_input (in disjoint batches), as well as equivalent vectorized hashes and original physical walks.",
+  "original_compute_input_train_verified": 7499,
+  "original_compute_input_train_correct": 7499,
+  "original_compute_input_test_verified": 4501,
+  "original_compute_input_test_correct": 6
+}

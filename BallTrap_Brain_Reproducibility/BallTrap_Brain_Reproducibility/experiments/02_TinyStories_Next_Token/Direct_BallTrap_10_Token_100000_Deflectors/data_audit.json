@@ -1,0 +1,11 @@
+{
+  "source_rows_scanned": 40000,
+  "new_training_stories": 35938,
+  "skipped_new_duplicates": 50,
+  "skipped_new_short": 12,
+  "original_training_stories": 4900,
+  "original_training_targets": 1067129,
+  "training_stories": 40838,
+  "training_targets": 8542582,
+  "heldout_targets": 15332
+}

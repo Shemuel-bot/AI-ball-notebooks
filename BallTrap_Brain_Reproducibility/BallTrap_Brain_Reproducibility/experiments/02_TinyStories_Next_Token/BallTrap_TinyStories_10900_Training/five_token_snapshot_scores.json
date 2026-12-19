@@ -1,0 +1,21 @@
+{
+  "train_score": {
+    "correct": 1220111,
+    "total": 2270384,
+    "accuracy": 0.5374029239106689
+  },
+  "test_score": {
+    "correct": 4870,
+    "total": 15332,
+    "accuracy": 0.3176363162014088
+  },
+  "paired_5900_to_10900": {
+    "fraction_change": 0.010827028437255415,
+    "story_bootstrap_95": [
+      0.006744482189249966,
+      0.015226125079045376
+    ],
+    "tokens_gained": 558,
+    "tokens_lost": 392
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "test_stories": 500,
+  "lexical_targets": 93960,
+  "native_probes": 1024,
+  "token_only": {
+    "lexical_correct": 29083,
+    "first_correct": 163,
+    "eos_correct": 259,
+    "exact": 0,
+    "mean_rouge_l": 0.11496413340797187,
+    "ended": 323,
+    "loops": 177,
+    "mean_tokens": 148.446,
+    "gary_output": "he was very excited and he wanted to explore the world . he was so excited that he couldn't wait to show his friends .",
+    "gary_ended": true,
+    "gary_loop": false
+  },
+  "token_and_pair": {
+    "lexical_correct": 35257,
+    "first_correct": 199,
+    "eos_correct": 216,
+    "exact": 0,
+    "mean_rouge_l": 0.16041512675608885,
+    "ended": 401,
+    "loops": 99,
+    "mean_tokens": 129.126,
+    "gary_output": "\" hello , little girl , \" said the old man . he said , \" you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are",
+    "gary_ended": false,
+    "gary_loop": true
+  },
+  "token_pair_and_trigram": {
+    "lexical_correct": 35257,
+    "first_correct": 199,
+    "eos_correct": 216,
+    "exact": 0,
+    "mean_rouge_l": 0.16041512675608885,
+    "ended": 401,
+    "loops": 99,
+    "mean_tokens": 129.126,
+    "gary_output": "\" hello , little girl , \" said the old man . he said , \" you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are a good friend . \" they smiled and said , \" thank you , lily . you are",
+    "gary_ended": false,
+    "gary_loop": true
+  },
+  "baselines": {
+    "whole_story_mean_rouge_l": 0.20243790712129914,
+    "address_mean_rouge_l": 0.16093716054311863
+  }
+}

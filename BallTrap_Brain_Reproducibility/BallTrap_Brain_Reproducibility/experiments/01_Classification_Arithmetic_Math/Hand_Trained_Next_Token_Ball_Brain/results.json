@@ -1,0 +1,38 @@
+{
+  "manual_cases": {
+    "correct": 36,
+    "total": 36
+  },
+  "held_out_prefixes": {
+    "correct": 216,
+    "total": 216
+  },
+  "generation_checks": 24,
+  "ablations": {
+    "remove_previous_two": {
+      "correct": 0,
+      "total": 12
+    },
+    "remove_previous_one": {
+      "correct": 0,
+      "total": 12
+    }
+  },
+  "subject_only_maximum": {
+    "correct": 5,
+    "total": 12
+  },
+  "verb_only_maximum": {
+    "correct": 4,
+    "total": 12
+  },
+  "logical_rules": 30,
+  "local_D": 1152,
+  "slots": 12,
+  "total_deflectors": 13824,
+  "emitting_deflectors": 360,
+  "hash_trainer_used": false,
+  "caveat": "Held-out prefixes reuse explicitly programmed suffix rules; no unseen-rule learning is claimed.",
+  "source_notebook_sha256": "8e980fac889d1697e50ffc24afae2ee808b116fd99e26fcb6f1f403b7eccd465",
+  "original_inference_definitions_verbatim": true
+}

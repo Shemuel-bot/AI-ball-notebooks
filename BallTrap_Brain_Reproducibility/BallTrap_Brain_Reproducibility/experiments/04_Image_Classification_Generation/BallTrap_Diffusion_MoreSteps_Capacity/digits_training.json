@@ -1,0 +1,16 @@
+{
+  "kind": "digits",
+  "total_test_queries": 16000,
+  "hard_accuracy": 0.81925,
+  "hard_initial_accuracy": 0.81475,
+  "prob_accuracy": 0.86325,
+  "prior_accuracy": 0.8633125,
+  "noisy_accuracy": 0.668125,
+  "foreground_recall": 0.6227778863059191,
+  "checkpoint": 110,
+  "train_images": 1225,
+  "val_images": 262,
+  "test_images": 263,
+  "train_queries": 160000,
+  "digit_shift_augmentation": true
+}

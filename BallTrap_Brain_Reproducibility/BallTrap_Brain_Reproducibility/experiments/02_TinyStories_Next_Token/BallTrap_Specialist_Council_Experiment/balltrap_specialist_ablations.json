@@ -1,0 +1,26 @@
+{
+  "3 short context peers": {
+    "accuracy": 0.2927296858870373,
+    "n_correct": 7940,
+    "difference_vs_3_peers_pp": 0.0,
+    "changed_predictions_vs_full": 202
+  },
+  "+ skip syntax specialist": {
+    "accuracy": 0.2937988497271789,
+    "n_correct": 7969,
+    "difference_vs_3_peers_pp": 0.1069163840141607,
+    "changed_predictions_vs_full": 24
+  },
+  "+ 15-token specialist": {
+    "accuracy": 0.2926190827311606,
+    "n_correct": 7937,
+    "difference_vs_3_peers_pp": -0.011060315587668734,
+    "changed_predictions_vs_full": 178
+  },
+  "+ both specialists": {
+    "accuracy": 0.29368824657130216,
+    "n_correct": 7966,
+    "difference_vs_3_peers_pp": 0.09585606842648642,
+    "changed_predictions_vs_full": 0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "training_stories": 100000,
+  "heldout_stories": 100,
+  "opening_tokens": 30,
+  "training_exact": 96405,
+  "heldout_exact": 0,
+  "heldout_nonempty": 100,
+  "minimum_emitting_deflectors": 96405,
+  "raw_distinct_training_openings": 98249,
+  "encoded_distinct_training_openings": 98103,
+  "occupied_full_depth_addresses": 96405,
+  "multiply_occupied_addresses": 1866,
+  "distinct_target_continuations": 100000,
+  "setup_seconds": 29.142394477000153,
+  "fit_seconds": 0.289409206000073,
+  "heldout_mean_matching_prefix": 0.37,
+  "heldout_generated_tokens_median": 145.5,
+  "native_training_probes": 512,
+  "checkpoint_bytes": 24037914,
+  "sample_prompt": "Once upon a time there was an old man named Gary.",
+  "sample_continuation": " Bluey loved to fly high and splash in the water.\n\nOne sunny day, Bluey saw a big fish in the water. The fish looked fun to play with. Bluey flew down fast to splash with the fish. The fish swam away, but Bluey kept trying to splash it.\n\nBluey did not see the big wave coming. The wave hit Bluey and the cliff. Bluey got very wet and could not fly. The big wave took Bluey away. Bluey was sad and scared. The end."
+}

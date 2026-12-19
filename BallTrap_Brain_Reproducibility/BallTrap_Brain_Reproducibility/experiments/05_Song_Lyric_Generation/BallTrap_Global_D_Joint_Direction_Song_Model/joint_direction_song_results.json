@@ -1,0 +1,52 @@
+{
+  "architecture": "joint recurrent songwriter with relaxed Ball Trap routing",
+  "generation": "word-by-word with rounded learned routing; no phrase lookup",
+  "corpus": "2,400 cat/dog songs; 1,200 per species",
+  "train_songs": 1920,
+  "validation_songs": 240,
+  "test_songs": 240,
+  "context_tokens": 11,
+  "hash_radius": 10,
+  "direction_range": 1,
+  "global_D": 5632,
+  "hidden_size": 64,
+  "vocabulary_size": 583,
+  "epochs": 4,
+  "test_soft_next_word_accuracy": 0.9012994597751497,
+  "test_soft_loss": 0.23589207862384715,
+  "test_discrete_next_word_accuracy": 0.8824020190643055,
+  "test_discrete_loss": 0.3166091649342021,
+  "training_seconds": 828.1820111870001,
+  "learned_direction_coefficients_changed": 1053,
+  "learned_start_positions_changed": 139,
+  "epoch_log": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6181019353185653,
+      "validation_soft_accuracy": 0.8984114409606404,
+      "validation_discrete_accuracy": 0.8934497998665777,
+      "validation_loss": 0.25657812320312395
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2443826121178205,
+      "validation_soft_accuracy": 0.89770263509006,
+      "validation_discrete_accuracy": 0.8907605070046698,
+      "validation_loss": 0.24607164595214479
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.23974594583583084,
+      "validation_soft_accuracy": 0.8958055370246831,
+      "validation_discrete_accuracy": 0.8860281854569713,
+      "validation_loss": 0.24916016034159302
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.23780318012714663,
+      "validation_soft_accuracy": 0.8965143428952635,
+      "validation_discrete_accuracy": 0.8769596397598399,
+      "validation_loss": 0.2463573918482433
+    }
+  ]
+}

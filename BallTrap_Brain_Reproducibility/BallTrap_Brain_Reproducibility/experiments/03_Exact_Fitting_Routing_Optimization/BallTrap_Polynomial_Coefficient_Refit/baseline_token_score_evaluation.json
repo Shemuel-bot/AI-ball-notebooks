@@ -1,0 +1,35 @@
+{
+  "test_stories": 500,
+  "lexical_targets": 93960,
+  "native_probes": 1024,
+  "token_only": {
+    "lexical_correct": 29083,
+    "first_correct": 163,
+    "eos_correct": 259,
+    "exact": 0,
+    "mean_rouge_l": 0.11496413340797187,
+    "ended": 323,
+    "loops": 177,
+    "mean_tokens": 148.446,
+    "gary_output": "he was very excited and he wanted to explore the world . he was so excited that he couldn't wait to show his friends .",
+    "gary_ended": true,
+    "gary_loop": false
+  },
+  "token_and_pair": {
+    "lexical_correct": 30126,
+    "first_correct": 167,
+    "eos_correct": 269,
+    "exact": 0,
+    "mean_rouge_l": 0.10140519625846471,
+    "ended": 273,
+    "loops": 227,
+    "mean_tokens": 177.074,
+    "gary_output": "he was very excited and he couldn't believe how much he loved his new toy car . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could",
+    "gary_ended": false,
+    "gary_loop": true
+  },
+  "baselines": {
+    "whole_story_mean_rouge_l": 0.20243790712129914,
+    "address_mean_rouge_l": 0.16093716054311863
+  }
+}

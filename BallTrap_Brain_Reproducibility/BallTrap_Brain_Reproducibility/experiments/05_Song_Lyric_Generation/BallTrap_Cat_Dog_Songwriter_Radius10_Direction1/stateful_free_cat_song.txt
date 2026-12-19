@@ -1,0 +1,25 @@
+[animal: cat]
+[theme: small cats]
+[style: folk]
+[title: Small Paws at Dawn]
+[verse]
+Little paws go tiptoe over maps of folded blankets,
+A paper ball rolls by and every worry waits.
+You study one sunbeam like a secret invitation,
+Then nap across my notebook as the afternoon turns late.
+[chorus]
+Run, little shadow, chase the ribbon round the room,
+Rest, little heartbeat, let the afternoon be kind.
+A purring cat can make a wide and ordinary house
+Feel like the safest place a wandering heart can find.
+[verse]
+Little paws go tiptoe over maps of folded blankets,
+A paper ball rolls by and every worry waits.
+You study one sunbeam like a secret invitation,
+Then nap across my notebook as the afternoon turns late.
+[chorus]
+Small cats, soft stars, padding through the night,
+Making every corner feel a little more alive.
+One purr can put a hush around the hardest day,
+Small cats, small cats, and the house is home again.
+[end]

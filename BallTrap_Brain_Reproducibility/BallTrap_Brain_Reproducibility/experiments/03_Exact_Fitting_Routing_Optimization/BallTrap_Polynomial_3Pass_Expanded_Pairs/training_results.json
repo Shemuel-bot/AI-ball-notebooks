@@ -1,0 +1,48 @@
+{
+  "best": {
+    "epoch": 1,
+    "stories": 139126,
+    "correct": 11928711,
+    "all_targets": 24876884,
+    "known_targets": 22654702,
+    "end_targets": 139126,
+    "correct_end_targets": 70263,
+    "training_accuracy": 0.4793663192921525,
+    "fit_target_accuracy": 0.5265445998804134,
+    "elapsed_seconds": 459.754214994
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "stories": 139126,
+      "correct": 11857561,
+      "all_targets": 24876884,
+      "known_targets": 22654702,
+      "end_targets": 139126,
+      "correct_end_targets": 69701,
+      "training_accuracy": 0.47651286749591454,
+      "fit_target_accuracy": 0.5234039715022515,
+      "elapsed_seconds": 110.3061541549996
+    },
+    {
+      "epoch": 1,
+      "stories": 139126,
+      "correct": 11928711,
+      "all_targets": 24876884,
+      "known_targets": 22654702,
+      "end_targets": 139126,
+      "correct_end_targets": 70263,
+      "training_accuracy": 0.4793663192921525,
+      "fit_target_accuracy": 0.5265445998804134,
+      "elapsed_seconds": 459.754214994
+    }
+  ],
+  "learned_position_deflectors": 30690,
+  "learned_pair_deflectors": 1518816,
+  "pair_lags": [
+    1,
+    2,
+    3,
+    5
+  ]
+}

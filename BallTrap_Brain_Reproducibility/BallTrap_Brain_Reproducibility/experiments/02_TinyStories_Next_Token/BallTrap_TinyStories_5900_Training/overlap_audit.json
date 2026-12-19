@@ -1,0 +1,5 @@
+{
+  "max_jaccard": 0.09482758620689655,
+  "significant_pairs": [],
+  "metric": "8-token shingle Jaccard"
+}

@@ -1,0 +1,142 @@
+{
+  "training_targets": 720,
+  "heldout_targets": 15332,
+  "focused_heldout_targets": 194,
+  "fixed_root_emitters": 2048,
+  "triples": 12,
+  "window_width": 5,
+  "fixed": {
+    "status": "OPTIMAL",
+    "seconds": 0.912994235000042,
+    "training_correct": 494,
+    "additional_emitters": 8,
+    "allowed_direction_variables": 0,
+    "candidate_deflectors": 69,
+    "objective": 34572.0,
+    "objective_bound": 34572.0,
+    "minimum_correct": null,
+    "changed_directions": [],
+    "heldout_correct": 3239,
+    "focused_heldout_correct": 46
+  },
+  "joint": {
+    "status": "OPTIMAL",
+    "seconds": 2.6382165119999854,
+    "training_correct": 497,
+    "additional_emitters": 11,
+    "allowed_direction_variables": 12,
+    "candidate_deflectors": 78,
+    "objective": 39252.0,
+    "objective_bound": 39252.0,
+    "minimum_correct": null,
+    "changed_directions": [
+      {
+        "lag": 3,
+        "token": "time",
+        "old": 0,
+        "new": 2147483648
+      },
+      {
+        "lag": 3,
+        "token": "once",
+        "old": 0,
+        "new": 2147483648
+      },
+      {
+        "lag": 3,
+        "token": "upon",
+        "old": 2147483648,
+        "new": 0
+      },
+      {
+        "lag": 3,
+        "token": ".",
+        "old": 0,
+        "new": 2147483648
+      },
+      {
+        "lag": 4,
+        "token": "a",
+        "old": 0,
+        "new": 4294967296
+      },
+      {
+        "lag": 4,
+        "token": "once",
+        "old": 4294967296,
+        "new": 0
+      },
+      {
+        "lag": 4,
+        "token": ".",
+        "old": 4294967296,
+        "new": 0
+      },
+      {
+        "lag": 4,
+        "token": "the",
+        "old": 4294967296,
+        "new": 0
+      },
+      {
+        "lag": 4,
+        "token": "to",
+        "old": 4294967296,
+        "new": 0
+      }
+    ],
+    "heldout_correct": 3208,
+    "focused_heldout_correct": 40
+  },
+  "joint_at_fixed_score": {
+    "status": "FEASIBLE",
+    "seconds": 25.050350023999954,
+    "training_correct": 494,
+    "additional_emitters": 8,
+    "allowed_direction_variables": 12,
+    "candidate_deflectors": 78,
+    "objective": 8.0,
+    "objective_bound": 4.0,
+    "minimum_correct": 494,
+    "changed_directions": [
+      {
+        "lag": 3,
+        "token": "upon",
+        "old": 2147483648,
+        "new": 0
+      },
+      {
+        "lag": 3,
+        "token": ",",
+        "old": 2147483648,
+        "new": 0
+      },
+      {
+        "lag": 4,
+        "token": "a",
+        "old": 0,
+        "new": 4294967296
+      },
+      {
+        "lag": 4,
+        "token": "once",
+        "old": 4294967296,
+        "new": 0
+      },
+      {
+        "lag": 4,
+        "token": ".",
+        "old": 4294967296,
+        "new": 0
+      },
+      {
+        "lag": 4,
+        "token": "the",
+        "old": 4294967296,
+        "new": 0
+      }
+    ],
+    "heldout_correct": 3240,
+    "focused_heldout_correct": 46
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "sources": [
+    {
+      "source": "tiny_stories_next_100k.csv",
+      "rows_scanned": 100000,
+      "extra_stories": 59045
+    },
+    {
+      "source": "tiny_stories_next_40k.csv",
+      "rows_scanned": 117,
+      "extra_stories": 117
+    }
+  ],
+  "new_training_stories": 59162,
+  "skipped_new": {
+    "duplicates": 950,
+    "short": 5
+  },
+  "original_training_stories": 40838,
+  "original_training_targets": 8542582,
+  "training_stories": 100000,
+  "training_targets": 20706000,
+  "heldout_targets": 15332
+}

@@ -1,0 +1,316 @@
+{
+  "fresh_mlp": {
+    "method": "mlp",
+    "seed": 11,
+    "fit_seconds": 46.159260297999936,
+    "token_eval_seconds": 0.1406663240013586,
+    "generation_seconds": 0.10759865200088825,
+    "next_token": {
+      "n": 15332,
+      "correct": 3958,
+      "top1": 0.2581528828593791,
+      "top5": 0.5010435690060006,
+      "nll": 3.4438105036502296,
+      "perplexity": 31.306022890460884,
+      "known_perplexity": 34.46866859650638,
+      "unknown_guess": 0.17864596921471432
+    },
+    "completion": {
+      "stories": 100,
+      "exact": 0,
+      "first32_accuracy": 0.040188383045525904,
+      "first32_overlap": 0.26547794117647056,
+      "eos": 7,
+      "cycle": 93,
+      "cap": 0,
+      "median_finished_tokens": 13.0
+    },
+    "details": {
+      "best_epoch": 4,
+      "epochs": [
+        {
+          "epoch": 1,
+          "fit_seconds": 6.012526114998764,
+          "dev_nll": 4.020319854966634
+        },
+        {
+          "epoch": 2,
+          "fit_seconds": 12.70993944699876,
+          "dev_nll": 3.6270287235318475
+        },
+        {
+          "epoch": 3,
+          "fit_seconds": 20.89079305499763,
+          "dev_nll": 3.523992766984201
+        },
+        {
+          "epoch": 4,
+          "fit_seconds": 27.828367529999014,
+          "dev_nll": 3.5203670761844936
+        },
+        {
+          "epoch": 5,
+          "fit_seconds": 33.88510920899898,
+          "dev_nll": 3.5693854368332762
+        },
+        {
+          "epoch": 6,
+          "fit_seconds": 39.98683646099926,
+          "dev_nll": 3.65272733772659
+        },
+        {
+          "epoch": 7,
+          "fit_seconds": 46.159260297999936,
+          "dev_nll": 3.761062877184122
+        }
+      ]
+    }
+  },
+  "previous_trained_hash": [
+    {
+      "method": "searched_hash",
+      "seed": 11,
+      "fit_seconds": 44.098699800997565,
+      "token_eval_seconds": 0.3467700180008251,
+      "generation_seconds": 0.8013866809997126,
+      "next_token": {
+        "n": 15332,
+        "correct": 567,
+        "top1": 0.036981476650143494,
+        "top5": 0.1684059483433342,
+        "nll": 7.205339281993568,
+        "perplexity": 1346.601489182047,
+        "known_perplexity": 1970.4975454487817,
+        "unknown_guess": 0.29950430472214973
+      },
+      "completion": {
+        "stories": 100,
+        "exact": 0,
+        "first32_accuracy": 0.03767660910518053,
+        "first32_overlap": 0.23259191176470587,
+        "eos": 0,
+        "cycle": 0,
+        "cap": 100,
+        "median_finished_tokens": null
+      },
+      "details": {
+        "deflectors": 2850,
+        "best_nonzero_sweep": 1,
+        "sweeps": [
+          {
+            "sweep": 0,
+            "seconds": 0.19955366199974378,
+            "train_bin_ce": 566445.297883263,
+            "dev_nll": 6.885399033350711
+          },
+          {
+            "sweep": 1,
+            "seconds": 22.986603985998954,
+            "train_bin_ce": 528858.6239828314,
+            "dev_nll": 7.192525284262011
+          },
+          {
+            "sweep": 2,
+            "seconds": 44.09234674699837,
+            "train_bin_ce": 522290.0146826507,
+            "dev_nll": 7.271829289281669
+          }
+        ]
+      }
+    },
+    {
+      "method": "searched_hash",
+      "seed": 29,
+      "fit_seconds": 42.880319277001036,
+      "token_eval_seconds": 0.32891766400098277,
+      "generation_seconds": 0.8805120959987107,
+      "next_token": {
+        "n": 15332,
+        "correct": 678,
+        "top1": 0.04422123662927211,
+        "top5": 0.17010174797808505,
+        "nll": 7.233198820545036,
+        "perplexity": 1384.6446572562643,
+        "known_perplexity": 2032.203470412612,
+        "unknown_guess": 0.3036133576832768
+      },
+      "completion": {
+        "stories": 100,
+        "exact": 0,
+        "first32_accuracy": 0.03924646781789639,
+        "first32_overlap": 0.22419117647058823,
+        "eos": 0,
+        "cycle": 2,
+        "cap": 98,
+        "median_finished_tokens": null
+      },
+      "details": {
+        "deflectors": 2850,
+        "best_nonzero_sweep": 1,
+        "sweeps": [
+          {
+            "sweep": 0,
+            "seconds": 0.1856340430003911,
+            "train_bin_ce": 564917.6483638058,
+            "dev_nll": 6.89467288586495
+          },
+          {
+            "sweep": 1,
+            "seconds": 22.242123435000394,
+            "train_bin_ce": 528646.2372724406,
+            "dev_nll": 7.202693890135057
+          },
+          {
+            "sweep": 2,
+            "seconds": 42.87332923500071,
+            "train_bin_ce": 521598.8622239836,
+            "dev_nll": 7.272211890931335
+          }
+        ]
+      }
+    },
+    {
+      "method": "searched_hash",
+      "seed": 47,
+      "fit_seconds": 44.85114868599885,
+      "token_eval_seconds": 0.36397948899866606,
+      "generation_seconds": 0.8132927699989523,
+      "next_token": {
+        "n": 15332,
+        "correct": 627,
+        "top1": 0.040894860422645445,
+        "top5": 0.16944951734933472,
+        "nll": 7.199681231779869,
+        "perplexity": 1339.0038644783413,
+        "known_perplexity": 1950.142037355743,
+        "unknown_guess": 0.30837464127315417
+      },
+      "completion": {
+        "stories": 100,
+        "exact": 0,
+        "first32_accuracy": 0.04740973312401884,
+        "first32_overlap": 0.22137867647058823,
+        "eos": 0,
+        "cycle": 8,
+        "cap": 92,
+        "median_finished_tokens": null
+      },
+      "details": {
+        "deflectors": 2850,
+        "best_nonzero_sweep": 1,
+        "sweeps": [
+          {
+            "sweep": 0,
+            "seconds": 0.18644435700116446,
+            "train_bin_ce": 565087.2672994484,
+            "dev_nll": 6.860618226551796
+          },
+          {
+            "sweep": 1,
+            "seconds": 23.174185429999852,
+            "train_bin_ce": 528492.6151733522,
+            "dev_nll": 7.208573551779073
+          },
+          {
+            "sweep": 2,
+            "seconds": 44.844804863998434,
+            "train_bin_ce": 521729.4414386145,
+            "dev_nll": 7.270083415520814
+          }
+        ]
+      }
+    }
+  ],
+  "previous_frozen_hash": [
+    {
+      "method": "frozen_hash",
+      "seed": 11,
+      "fit_seconds": 0.025069239000004018,
+      "token_eval_seconds": 0.3770081279999431,
+      "generation_seconds": 0.8639356600015162,
+      "next_token": {
+        "n": 15332,
+        "correct": 640,
+        "top1": 0.04174276024002087,
+        "top5": 0.1882337594573441,
+        "nll": 6.925535666754884,
+        "perplexity": 1017.9393999018063,
+        "known_perplexity": 1466.8192061082627,
+        "unknown_guess": 0.40268719019045135
+      },
+      "completion": {
+        "stories": 100,
+        "exact": 0,
+        "first32_accuracy": 0.03704866562009419,
+        "first32_overlap": 0.13332720588235294,
+        "eos": 0,
+        "cycle": 53,
+        "cap": 47,
+        "median_finished_tokens": null
+      },
+      "details": {
+        "deflectors": 2850
+      }
+    },
+    {
+      "method": "frozen_hash",
+      "seed": 29,
+      "fit_seconds": 0.022695301999192452,
+      "token_eval_seconds": 0.4646054130007542,
+      "generation_seconds": 0.46486010999979044,
+      "next_token": {
+        "n": 15332,
+        "correct": 691,
+        "top1": 0.045069136446647534,
+        "top5": 0.19025567440647012,
+        "nll": 6.9150355109867565,
+        "perplexity": 1007.3067973217336,
+        "known_perplexity": 1452.6483610788362,
+        "unknown_guess": 0.3828593790764414
+      },
+      "completion": {
+        "stories": 100,
+        "exact": 0,
+        "first32_accuracy": 0.03799058084772371,
+        "first32_overlap": 0.15766544117647058,
+        "eos": 0,
+        "cycle": 100,
+        "cap": 0,
+        "median_finished_tokens": null
+      },
+      "details": {
+        "deflectors": 2850
+      }
+    },
+    {
+      "method": "frozen_hash",
+      "seed": 47,
+      "fit_seconds": 0.02652757699979702,
+      "token_eval_seconds": 0.4115955039997061,
+      "generation_seconds": 0.7340606350007874,
+      "next_token": {
+        "n": 15332,
+        "correct": 613,
+        "top1": 0.03998173754239499,
+        "top5": 0.19045134359509522,
+        "nll": 6.919640215675129,
+        "perplexity": 1011.9558431810306,
+        "known_perplexity": 1458.4290007403129,
+        "unknown_guess": 0.4127315418732064
+      },
+      "completion": {
+        "stories": 100,
+        "exact": 0,
+        "first32_accuracy": 0.038618524332810045,
+        "first32_overlap": 0.16016544117647058,
+        "eos": 0,
+        "cycle": 87,
+        "cap": 13,
+        "median_finished_tokens": null
+      },
+      "details": {
+        "deflectors": 3135
+      }
+    }
+  ]
+}

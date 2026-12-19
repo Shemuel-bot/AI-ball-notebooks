@@ -1,0 +1,9 @@
+{"mid_support": 2, "deep_support": 2, "dev_targets": 109901, "correct": 34509, "five_token_correct": 35512, "learned_full_context": 2, "dev_full_context_used": 0}
+{"mid_support": 3, "deep_support": 3, "dev_targets": 109901, "correct": 35147, "five_token_correct": 35512, "learned_full_context": 0, "dev_full_context_used": 0}
+{"mid_support": 4, "deep_support": 4, "dev_targets": 109901, "correct": 35338, "five_token_correct": 35512, "learned_full_context": 0, "dev_full_context_used": 0}
+{"mid_support": 6, "deep_support": 6, "dev_targets": 109901, "correct": 35425, "five_token_correct": 35512, "learned_full_context": 0, "dev_full_context_used": 0}
+{"mid_support": 8, "deep_support": 8, "dev_targets": 109901, "correct": 35476, "five_token_correct": 35512, "learned_full_context": 0, "dev_full_context_used": 0}
+{"mid_support": 8, "deep_support": 1, "dev_targets": 109901, "correct": 35587, "five_token_correct": 35512, "learned_full_context": 2264, "dev_full_context_used": 2}
+{"mid_support": 8, "deep_support": 2, "dev_targets": 109901, "correct": 35565, "five_token_correct": 35512, "learned_full_context": 2, "dev_full_context_used": 0}
+{"mid_support": 8, "deep_support": 3, "dev_targets": 109901, "correct": 35519, "five_token_correct": 35512, "learned_full_context": 0, "dev_full_context_used": 0}
+{"mid_support": 8, "deep_support": 4, "dev_targets": 109901, "correct": 35504, "five_token_correct": 35512, "learned_full_context": 0, "dev_full_context_used": 0}

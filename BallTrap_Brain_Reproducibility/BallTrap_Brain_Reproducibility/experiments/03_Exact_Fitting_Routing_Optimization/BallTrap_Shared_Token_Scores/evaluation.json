@@ -1,0 +1,45 @@
+{
+  "training_story_count": 100000,
+  "previous_holdout_excluded": 100,
+  "fresh_eligible_stories": 39626,
+  "seed": 16721,
+  "test_stories": 500,
+  "lexical_targets": 93960,
+  "unknown_lexical_targets": 8219,
+  "lexical_correct": 28914,
+  "eos_correct": 148,
+  "first_token_correct": 171,
+  "used_depths": {
+    "1": 18314,
+    "2": 14207,
+    "3": 14633,
+    "4": 3818,
+    "5": 3938,
+    "6": 4831,
+    "8": 9163,
+    "10": 12201,
+    "15": 11493,
+    "20": 1825,
+    "25": 33,
+    "30": 4
+  },
+  "whole_story": {
+    "exact": 0,
+    "mean_rouge_l": 0.20243790712129914
+  },
+  "greedy_next_token": {
+    "exact": 0,
+    "mean_rouge_l": 0.16093716054311863,
+    "ended_with_eos": 485,
+    "repeated_context": 0,
+    "mean_tokens": 107.986
+  },
+  "rollout_limit": 360,
+  "gary": {
+    "prompt": "Once upon a time there was an old man named Gary.",
+    "predicted": "\" tom and lily , why are you sad , little bird , \" can you help me open this heavy box ? \" the bear said , \" i will help you . \" the doctor put a heavy bag on her mom's face , but tom is scared . he wanted to play with it . she walked to the park , but not too much . they play with the dog ? \" lily asked tom . \" yes , that's my doll , give it back ! \" the boy smiled and he hugged it and said , \" have a nice day .",
+    "ended_with_eos": true,
+    "repeated_context": false
+  },
+  "native_teacher_forced_probes": 1024
+}

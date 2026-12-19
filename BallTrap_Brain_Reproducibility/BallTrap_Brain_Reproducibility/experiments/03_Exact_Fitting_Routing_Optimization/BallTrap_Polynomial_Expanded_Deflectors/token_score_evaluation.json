@@ -1,0 +1,48 @@
+{
+  "test_stories": 500,
+  "lexical_targets": 93960,
+  "native_probes": 1024,
+  "token_only": {
+    "lexical_correct": 29083,
+    "first_correct": 163,
+    "eos_correct": 259,
+    "exact": 0,
+    "mean_rouge_l": 0.11496413340797187,
+    "ended": 323,
+    "loops": 177,
+    "mean_tokens": 148.446,
+    "gary_output": "he was very excited and he wanted to explore the world . he was so excited that he couldn't wait to show his friends .",
+    "gary_ended": true,
+    "gary_loop": false
+  },
+  "token_and_pair": {
+    "lexical_correct": 33774,
+    "first_correct": 194,
+    "eos_correct": 236,
+    "exact": 0,
+    "mean_rouge_l": 0.13685544364631214,
+    "ended": 295,
+    "loops": 205,
+    "mean_tokens": 171.586,
+    "gary_output": "he was very happy and thanked the old man . he said goodbye to the park , he saw a big tree with a big smile on his face . he was so happy and thanked the man for his help . he was so happy that he could help someone in need .",
+    "gary_ended": true,
+    "gary_loop": false
+  },
+  "token_pair_and_trigram": {
+    "lexical_correct": 31155,
+    "first_correct": 176,
+    "eos_correct": 235,
+    "exact": 0,
+    "mean_rouge_l": 0.13456513561856706,
+    "ended": 290,
+    "loops": 210,
+    "mean_tokens": 177.936,
+    "gary_output": "he was very excited because he had never seen anything like it before . he wanted to explore the world around him . one day , timmy's mom told him that he needed to be careful with the sink . he was very excited and he couldn't wait to tell his friends about his adventure .",
+    "gary_ended": true,
+    "gary_loop": false
+  },
+  "baselines": {
+    "whole_story_mean_rouge_l": 0.20243790712129914,
+    "address_mean_rouge_l": 0.16093716054311863
+  }
+}

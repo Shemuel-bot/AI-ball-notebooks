@@ -1,0 +1,29 @@
+{
+  "dataset_examples": 20000,
+  "unique_prompts": 20000,
+  "character_alphabet_size": 96,
+  "character_output_size": 96,
+  "max_input_length": 197,
+  "max_target_length": 345,
+  "architecture": "single-stage slot-conditioned local hash, one lookup per input ball, character-emitting deflector walk",
+  "sparse_table_explicit_deflectors": 197711,
+  "whole_sequence_training_exact_matches": 20000,
+  "whole_sequence_training_exact_accuracy": 1.0,
+  "heldout_benchmark": {
+    "train_size": 18000,
+    "test_size": 2000,
+    "train_exact_matches": 18000,
+    "unseen_exact_matches": 0,
+    "unseen_exact_accuracy": 0.0,
+    "seed": 20261105
+  },
+  "limitations": "High-capacity associative fit; no learned compositional mechanism established. Generalization is separately measured on held-out inputs.",
+  "inference_token_api": "compute_tokens(prompt) -> list of single-character strings",
+  "decode_api": "decode_tokens(tokens) -> printable text, separate from model inference",
+  "emitting_deflectors": 177499,
+  "emitting_deflectors_with_multi_character_tokens": 0,
+  "training_examples_with_multiple_output_tokens": 20000,
+  "training_example_total_output_tokens": 177499,
+  "strict_character_token_inference_matches": 20000,
+  "strict_character_token_inference_total": 20000
+}

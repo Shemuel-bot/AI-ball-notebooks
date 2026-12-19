@@ -1,0 +1,847 @@
+{
+  "per_task": [
+    {
+      "seed": 0,
+      "task": "copy",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 0,
+      "task": "reverse",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 0,
+      "task": "duplicate",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 0,
+      "task": "prev_b_cap_second",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 0,
+      "task": "first_c_upper",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 0,
+      "task": "count_a",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 0,
+      "task": "count_b",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 0,
+      "task": "copy_then_reverse",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 0,
+      "task": "run_length_encode",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 1,
+      "task": "copy",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 1,
+      "task": "reverse",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 1,
+      "task": "duplicate",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 1,
+      "task": "prev_b_cap_second",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 1,
+      "task": "first_c_upper",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 1,
+      "task": "count_a",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 1,
+      "task": "count_b",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 1,
+      "task": "copy_then_reverse",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 1,
+      "task": "run_length_encode",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 2,
+      "task": "copy",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 2,
+      "task": "reverse",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 2,
+      "task": "duplicate",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 2,
+      "task": "prev_b_cap_second",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 2,
+      "task": "first_c_upper",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 2,
+      "task": "count_a",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 2,
+      "task": "count_b",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 2,
+      "task": "copy_then_reverse",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    },
+    {
+      "seed": 2,
+      "task": "run_length_encode",
+      "train_examples": 24,
+      "test_examples": 120,
+      "test_exact": 1.0
+    }
+  ],
+  "routing": [
+    {
+      "seed": 0,
+      "label": "copy",
+      "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+      "nodes": 6
+    },
+    {
+      "seed": 0,
+      "label": "double",
+      "program": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]",
+      "nodes": 7
+    },
+    {
+      "seed": 0,
+      "label": "encode runs",
+      "program": "rle[character_count]",
+      "nodes": 11
+    },
+    {
+      "seed": 0,
+      "label": "reverse",
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "nodes": 6
+    },
+    {
+      "seed": 0,
+      "label": "count a",
+      "program": "count[a]",
+      "nodes": 8
+    },
+    {
+      "seed": 0,
+      "label": "mark after b",
+      "program": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]",
+      "nodes": 9
+    },
+    {
+      "seed": 0,
+      "label": "count b",
+      "program": "count[b]",
+      "nodes": 8
+    },
+    {
+      "seed": 0,
+      "label": "mirror",
+      "program": "stack[copy_and_reverse]",
+      "nodes": 10
+    },
+    {
+      "seed": 0,
+      "label": "upper if first c",
+      "program": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]",
+      "nodes": 8
+    },
+    {
+      "seed": 1,
+      "label": "copy",
+      "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+      "nodes": 6
+    },
+    {
+      "seed": 1,
+      "label": "count b",
+      "program": "count[b]",
+      "nodes": 8
+    },
+    {
+      "seed": 1,
+      "label": "upper if first c",
+      "program": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]",
+      "nodes": 8
+    },
+    {
+      "seed": 1,
+      "label": "count a",
+      "program": "count[a]",
+      "nodes": 8
+    },
+    {
+      "seed": 1,
+      "label": "reverse",
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "nodes": 6
+    },
+    {
+      "seed": 1,
+      "label": "mark after b",
+      "program": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]",
+      "nodes": 9
+    },
+    {
+      "seed": 1,
+      "label": "encode runs",
+      "program": "rle[character_count]",
+      "nodes": 11
+    },
+    {
+      "seed": 1,
+      "label": "double",
+      "program": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]",
+      "nodes": 7
+    },
+    {
+      "seed": 1,
+      "label": "mirror",
+      "program": "stack[copy_and_reverse]",
+      "nodes": 10
+    },
+    {
+      "seed": 2,
+      "label": "double",
+      "program": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]",
+      "nodes": 7
+    },
+    {
+      "seed": 2,
+      "label": "copy",
+      "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+      "nodes": 6
+    },
+    {
+      "seed": 2,
+      "label": "count b",
+      "program": "count[b]",
+      "nodes": 8
+    },
+    {
+      "seed": 2,
+      "label": "encode runs",
+      "program": "rle[character_count]",
+      "nodes": 11
+    },
+    {
+      "seed": 2,
+      "label": "upper if first c",
+      "program": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]",
+      "nodes": 8
+    },
+    {
+      "seed": 2,
+      "label": "mirror",
+      "program": "stack[copy_and_reverse]",
+      "nodes": 10
+    },
+    {
+      "seed": 2,
+      "label": "reverse",
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "nodes": 6
+    },
+    {
+      "seed": 2,
+      "label": "count a",
+      "program": "count[a]",
+      "nodes": 8
+    },
+    {
+      "seed": 2,
+      "label": "mark after b",
+      "program": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]",
+      "nodes": 9
+    }
+  ],
+  "serialized_seed0": {
+    "copy": {
+      "name": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+      "nodes": {
+        "0": {
+          "op": "SET_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 2,
+          "alt": 5
+        },
+        "2": {
+          "op": "READ",
+          "arg": null,
+          "next": 3,
+          "alt": null
+        },
+        "3": {
+          "op": "EMIT_LOWER",
+          "arg": null,
+          "next": 4,
+          "alt": null
+        },
+        "4": {
+          "op": "MOVE_RIGHT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "5": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      }
+    },
+    "double": {
+      "name": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]",
+      "nodes": {
+        "0": {
+          "op": "SET_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 2,
+          "alt": 6
+        },
+        "2": {
+          "op": "READ",
+          "arg": null,
+          "next": 3,
+          "alt": null
+        },
+        "3": {
+          "op": "EMIT_LOWER",
+          "arg": null,
+          "next": 4,
+          "alt": null
+        },
+        "4": {
+          "op": "EMIT_LOWER",
+          "arg": null,
+          "next": 5,
+          "alt": null
+        },
+        "5": {
+          "op": "MOVE_RIGHT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "6": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      }
+    },
+    "encode runs": {
+      "name": "rle[character_count]",
+      "nodes": {
+        "0": {
+          "op": "SET_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 2,
+          "alt": 11
+        },
+        "2": {
+          "op": "READ",
+          "arg": null,
+          "next": 3,
+          "alt": null
+        },
+        "3": {
+          "op": "SET_COUNT_ONE",
+          "arg": null,
+          "next": 4,
+          "alt": null
+        },
+        "4": {
+          "op": "MOVE_RIGHT",
+          "arg": null,
+          "next": 5,
+          "alt": null
+        },
+        "5": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 6,
+          "alt": 8
+        },
+        "6": {
+          "op": "IF_REG_EQ_CHAR",
+          "arg": null,
+          "next": 7,
+          "alt": 8
+        },
+        "7": {
+          "op": "INC_COUNT",
+          "arg": null,
+          "next": 4,
+          "alt": null
+        },
+        "8": {
+          "op": "EMIT_REG",
+          "arg": null,
+          "next": 9,
+          "alt": null
+        },
+        "9": {
+          "op": "EMIT_COUNT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "11": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      }
+    },
+    "reverse": {
+      "name": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "nodes": {
+        "0": {
+          "op": "SET_RIGHT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 2,
+          "alt": 5
+        },
+        "2": {
+          "op": "READ",
+          "arg": null,
+          "next": 3,
+          "alt": null
+        },
+        "3": {
+          "op": "EMIT_LOWER",
+          "arg": null,
+          "next": 4,
+          "alt": null
+        },
+        "4": {
+          "op": "MOVE_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "5": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      }
+    },
+    "count a": {
+      "name": "count[a]",
+      "nodes": {
+        "0": {
+          "op": "SET_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "SET_COUNT_ZERO",
+          "arg": null,
+          "next": 2,
+          "alt": null
+        },
+        "2": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 3,
+          "alt": 6
+        },
+        "3": {
+          "op": "IF_CHAR_EQ",
+          "arg": "a",
+          "next": 4,
+          "alt": 5
+        },
+        "4": {
+          "op": "INC_COUNT",
+          "arg": null,
+          "next": 5,
+          "alt": null
+        },
+        "5": {
+          "op": "MOVE_RIGHT",
+          "arg": null,
+          "next": 2,
+          "alt": null
+        },
+        "6": {
+          "op": "EMIT_COUNT",
+          "arg": null,
+          "next": 7,
+          "alt": null
+        },
+        "7": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      }
+    },
+    "mark after b": {
+      "name": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]",
+      "nodes": {
+        "0": {
+          "op": "SET_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 2,
+          "alt": 8
+        },
+        "2": {
+          "op": "READ",
+          "arg": null,
+          "next": 6,
+          "alt": null
+        },
+        "3": {
+          "op": "IF_PREV_EQ",
+          "arg": "b",
+          "next": 4,
+          "alt": 5
+        },
+        "4": {
+          "op": "EMIT_UPPER",
+          "arg": null,
+          "next": 7,
+          "alt": null
+        },
+        "5": {
+          "op": "EMIT_REG",
+          "arg": null,
+          "next": 7,
+          "alt": null
+        },
+        "6": {
+          "op": "EMIT_REG",
+          "arg": null,
+          "next": 3,
+          "alt": null
+        },
+        "7": {
+          "op": "MOVE_RIGHT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "8": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      }
+    },
+    "count b": {
+      "name": "count[b]",
+      "nodes": {
+        "0": {
+          "op": "SET_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "SET_COUNT_ZERO",
+          "arg": null,
+          "next": 2,
+          "alt": null
+        },
+        "2": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 3,
+          "alt": 6
+        },
+        "3": {
+          "op": "IF_CHAR_EQ",
+          "arg": "b",
+          "next": 4,
+          "alt": 5
+        },
+        "4": {
+          "op": "INC_COUNT",
+          "arg": null,
+          "next": 5,
+          "alt": null
+        },
+        "5": {
+          "op": "MOVE_RIGHT",
+          "arg": null,
+          "next": 2,
+          "alt": null
+        },
+        "6": {
+          "op": "EMIT_COUNT",
+          "arg": null,
+          "next": 7,
+          "alt": null
+        },
+        "7": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      }
+    },
+    "mirror": {
+      "name": "stack[copy_and_reverse]",
+      "nodes": {
+        "0": {
+          "op": "SET_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 2,
+          "alt": 6
+        },
+        "2": {
+          "op": "READ",
+          "arg": null,
+          "next": 3,
+          "alt": null
+        },
+        "3": {
+          "op": "EMIT_REG",
+          "arg": null,
+          "next": 4,
+          "alt": null
+        },
+        "4": {
+          "op": "PUSH_REG",
+          "arg": null,
+          "next": 5,
+          "alt": null
+        },
+        "5": {
+          "op": "MOVE_RIGHT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "6": {
+          "op": "IF_STACK",
+          "arg": null,
+          "next": 7,
+          "alt": 9
+        },
+        "7": {
+          "op": "POP_REG",
+          "arg": null,
+          "next": 8,
+          "alt": null
+        },
+        "8": {
+          "op": "EMIT_REG",
+          "arg": null,
+          "next": 6,
+          "alt": null
+        },
+        "9": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      }
+    },
+    "upper if first c": {
+      "name": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]",
+      "nodes": {
+        "0": {
+          "op": "SET_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 2,
+          "alt": 7
+        },
+        "2": {
+          "op": "READ",
+          "arg": null,
+          "next": 3,
+          "alt": null
+        },
+        "3": {
+          "op": "IF_FIRST_EQ",
+          "arg": "c",
+          "next": 4,
+          "alt": 5
+        },
+        "4": {
+          "op": "EMIT_UPPER",
+          "arg": null,
+          "next": 6,
+          "alt": null
+        },
+        "5": {
+          "op": "EMIT_REG",
+          "arg": null,
+          "next": 6,
+          "alt": null
+        },
+        "6": {
+          "op": "MOVE_RIGHT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "7": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      }
+    }
+  },
+  "limits": [
+    "Task prefixes must be seen exactly in training; no synonym/semantic understanding",
+    "Character task labels are parsed into a trie, then one learned deflector program runs on its input",
+    "No weight-sharing between task-specific subgraphs yet; compiler can merge identical routines"
+  ]
+}

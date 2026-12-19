@@ -1,0 +1,15 @@
+{
+  "training_examples": 5000,
+  "training_char_accuracy": 1.0,
+  "training_exact_48_accuracy": 1.0,
+  "heldout_examples": 1000,
+  "heldout_char_accuracy": 0.3350416666666667,
+  "heldout_exact_48_accuracy": 0.007,
+  "deflector_count_virtual": 1125899906842624,
+  "occupied_holes": 240000,
+  "direction_range": 2199023255552,
+  "memory_warning": "EXACT TRAINING FIT MEMORIZES EXAMPLES AND DOES NOT GENERALIZE; sparse deflector storage not original dense list",
+  "heldout_duplicate_training_prefixes": 785,
+  "heldout_exact_matches_on_duplicate_prefixes": 7,
+  "heldout_exact_upper_bound_given_perfect_train_fit": 0.207
+}

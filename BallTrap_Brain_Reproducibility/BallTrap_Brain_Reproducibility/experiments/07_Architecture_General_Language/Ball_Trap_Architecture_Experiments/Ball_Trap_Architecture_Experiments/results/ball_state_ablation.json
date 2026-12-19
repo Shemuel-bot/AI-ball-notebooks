@@ -1,0 +1,17 @@
+[
+  {
+    "seed": 0,
+    "original_exact": 0.0546875,
+    "updates_zeroed_exact": 0.0546875
+  },
+  {
+    "seed": 1,
+    "original_exact": 0.03125,
+    "updates_zeroed_exact": 0.03125
+  },
+  {
+    "seed": 2,
+    "original_exact": 0.0234375,
+    "updates_zeroed_exact": 0.0
+  }
+]

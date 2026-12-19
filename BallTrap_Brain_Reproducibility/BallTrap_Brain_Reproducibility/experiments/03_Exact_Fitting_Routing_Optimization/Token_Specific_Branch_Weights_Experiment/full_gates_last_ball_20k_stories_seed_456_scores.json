@@ -1,0 +1,253 @@
+{
+  "setup": {
+    "readout": "last_ball_20k_stories",
+    "train_stories": 16000,
+    "validation_stories": 2000,
+    "test_stories": 2000,
+    "train_n": 137620,
+    "train_n_total": 160000,
+    "validation_n": 20000,
+    "test_n": 20000,
+    "test_oov": 2807,
+    "test_seen": 2797,
+    "vocabulary_size": 512,
+    "context": 6
+  },
+  "rows": [
+    {
+      "seed": 456,
+      "branches": 1,
+      "mode": "equal",
+      "gains": null,
+      "validated_step": 200,
+      "hash_seconds": 14.618647886999952,
+      "validation": {
+        "n": 20000,
+        "correct": 2241,
+        "blank": 0,
+        "multiple": 0,
+        "seen_n": 2882,
+        "seen_correct": 643,
+        "novel_n": 17118,
+        "novel_correct": 1598
+      },
+      "test": {
+        "n": 20000,
+        "correct": 2341,
+        "blank": 0,
+        "multiple": 0,
+        "seen_n": 2797,
+        "seen_correct": 636,
+        "novel_n": 17203,
+        "novel_correct": 1705
+      },
+      "fixed": 0,
+      "regressed": 0,
+      "split_nodes": 0
+    },
+    {
+      "seed": 456,
+      "branches": 2,
+      "mode": "equal",
+      "gains": null,
+      "validated_step": 200,
+      "hash_seconds": 14.618647886999952,
+      "validation": {
+        "n": 20000,
+        "correct": 2284,
+        "blank": 0,
+        "multiple": 0,
+        "seen_n": 2882,
+        "seen_correct": 724,
+        "novel_n": 17118,
+        "novel_correct": 1560
+      },
+      "test": {
+        "n": 20000,
+        "correct": 2376,
+        "blank": 0,
+        "multiple": 0,
+        "seen_n": 2797,
+        "seen_correct": 741,
+        "novel_n": 17203,
+        "novel_correct": 1635
+      },
+      "fixed": 421,
+      "regressed": 386,
+      "split_nodes": 1019
+    },
+    {
+      "seed": 456,
+      "branches": 2,
+      "mode": "tuned",
+      "gains": [
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          0,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          1,
+          0,
+          2,
+          1,
+          2,
+          1,
+          2
+        ]
+      ],
+      "validated_step": 200,
+      "hash_seconds": 14.618647886999952,
+      "validation": {
+        "n": 20000,
+        "correct": 2608,
+        "blank": 0,
+        "multiple": 0,
+        "seen_n": 2882,
+        "seen_correct": 796,
+        "novel_n": 17118,
+        "novel_correct": 1812
+      },
+      "test": {
+        "n": 20000,
+        "correct": 2625,
+        "blank": 0,
+        "multiple": 0,
+        "seen_n": 2797,
+        "seen_correct": 790,
+        "novel_n": 17203,
+        "novel_correct": 1835
+      },
+      "fixed": 606,
+      "regressed": 322,
+      "split_nodes": 1024
+    },
+    {
+      "seed": 456,
+      "branches": 4,
+      "mode": "equal",
+      "gains": null,
+      "validated_step": 200,
+      "hash_seconds": 14.618647886999952,
+      "validation": {
+        "n": 20000,
+        "correct": 2302,
+        "blank": 0,
+        "multiple": 0,
+        "seen_n": 2882,
+        "seen_correct": 793,
+        "novel_n": 17118,
+        "novel_correct": 1509
+      },
+      "test": {
+        "n": 20000,
+        "correct": 2345,
+        "blank": 0,
+        "multiple": 0,
+        "seen_n": 2797,
+        "seen_correct": 795,
+        "novel_n": 17203,
+        "novel_correct": 1550
+      },
+      "fixed": 581,
+      "regressed": 577,
+      "split_nodes": 1024
+    },
+    {
+      "seed": 456,
+      "branches": 4,
+      "mode": "tuned",
+      "gains": [
+        [
+          2,
+          3,
+          3,
+          3,
+          3,
+          0,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1,
+          3,
+          0,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          0,
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "validated_step": 200,
+      "hash_seconds": 14.618647886999952,
+      "validation": {
+        "n": 20000,
+        "correct": 2682,
+        "blank": 0,
+        "multiple": 0,
+        "seen_n": 2882,
+        "seen_correct": 867,
+        "novel_n": 17118,
+        "novel_correct": 1815
+      },
+      "test": {
+        "n": 20000,
+        "correct": 2677,
+        "blank": 0,
+        "multiple": 0,
+        "seen_n": 2797,
+        "seen_correct": 837,
+        "novel_n": 17203,
+        "novel_correct": 1840
+      },
+      "fixed": 824,
+      "regressed": 488,
+      "split_nodes": 1024
+    }
+  ]
+}

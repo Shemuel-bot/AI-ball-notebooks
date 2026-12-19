@@ -1,0 +1,13 @@
+[animal: cat]
+[theme: small cats]
+[style: folk]
+[title: Small Paws at Dawn]
+[verse]
+One soft purr can quiet all the old clocks in the house
+A kitten dance after falling leaf, then pauses to listen
+Small paws pounce where the sunbeam makes a sunshine on the floor
+[chorus]
+Three small shadows make the whole room feel like home
+Little cats, velvet hearts, wander through the night
+Three small shadows make the whole room feel like home
+[end]

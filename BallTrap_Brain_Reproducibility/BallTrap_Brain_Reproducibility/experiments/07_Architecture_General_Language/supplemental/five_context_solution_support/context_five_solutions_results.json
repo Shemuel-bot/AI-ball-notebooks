@@ -1,0 +1,1480 @@
+{
+  "protocol": {
+    "N_DEF": 40000,
+    "direction_range": 10,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "syn_train": 180,
+    "syn_test": 180,
+    "language_train": 32,
+    "language_test": 19,
+    "synthetic_rule": "for each input character emit itself followed by uppercase iff previous input character is b",
+    "note": "D attention has additional supervised parameters; E synthetic uses a learned previous-character conditional branch; natural language uses the same private-route whole-output trainer for all methods."
+  },
+  "runs": [
+    {
+      "method": "original_average",
+      "seed": 0,
+      "synthetic_train": {
+        "exact": 7,
+        "n": 180,
+        "exact_pct": 3.89,
+        "mean_char_similarity": 0.8506
+      },
+      "synthetic_test": {
+        "exact": 17,
+        "n": 180,
+        "exact_pct": 9.44,
+        "mean_char_similarity": 0.8476
+      },
+      "language_train": {
+        "exact": 1,
+        "n": 32,
+        "exact_pct": 3.12,
+        "mean_char_similarity": 0.0312
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0
+      },
+      "language_private_fit": 1,
+      "synthetic_probe": {
+        "distinct": 10,
+        "possible": 243,
+        "collision_rate": 0.9588
+      },
+      "language_probe": {
+        "distinct": 11,
+        "possible": 243,
+        "collision_rate": 0.9547
+      },
+      "inference_us_per_prompt": 13.5,
+      "elapsed_s": 0.22,
+      "extra": {
+        "root_count": 28,
+        "conflicts": 23,
+        "conflict_pct": 82.14
+      }
+    },
+    {
+      "method": "A_position",
+      "seed": 0,
+      "synthetic_train": {
+        "exact": 44,
+        "n": 180,
+        "exact_pct": 24.44,
+        "mean_char_similarity": 0.912
+      },
+      "synthetic_test": {
+        "exact": 1,
+        "n": 180,
+        "exact_pct": 0.56,
+        "mean_char_similarity": 0.7163
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.1286
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 10,
+        "possible": 243,
+        "collision_rate": 0.9588
+      },
+      "language_probe": {
+        "distinct": 11,
+        "possible": 243,
+        "collision_rate": 0.9547
+      },
+      "inference_us_per_prompt": 14.9,
+      "elapsed_s": 0.08,
+      "extra": {
+        "root_count": 653,
+        "conflicts": 218,
+        "conflict_pct": 33.38
+      }
+    },
+    {
+      "method": "B_hash",
+      "seed": 0,
+      "synthetic_train": {
+        "exact": 162,
+        "n": 180,
+        "exact_pct": 90.0,
+        "mean_char_similarity": 0.9875
+      },
+      "synthetic_test": {
+        "exact": 0,
+        "n": 180,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0489
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0655
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 243,
+        "possible": 243,
+        "collision_rate": 0.0
+      },
+      "language_probe": {
+        "distinct": 243,
+        "possible": 243,
+        "collision_rate": 0.0
+      },
+      "inference_us_per_prompt": 20.3,
+      "elapsed_s": 0.22,
+      "extra": {
+        "root_count": 1438,
+        "conflicts": 20,
+        "conflict_pct": 1.39
+      }
+    },
+    {
+      "method": "C_multiscale",
+      "seed": 0,
+      "synthetic_train": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "synthetic_test": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.2347
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 9,
+        "possible": 243,
+        "collision_rate": 0.963
+      },
+      "language_probe": {
+        "distinct": 9,
+        "possible": 243,
+        "collision_rate": 0.963
+      },
+      "inference_us_per_prompt": 29.0,
+      "elapsed_s": 0.22,
+      "extra": {
+        "root_count": 72,
+        "conflicts": 0,
+        "conflict_pct": 0.0
+      }
+    },
+    {
+      "method": "D_attention",
+      "seed": 0,
+      "synthetic_train": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "synthetic_test": {
+        "exact": 179,
+        "n": 180,
+        "exact_pct": 99.44,
+        "mean_char_similarity": 0.9995
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.1306
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 2,
+        "possible": 243,
+        "collision_rate": 0.9918
+      },
+      "language_probe": {
+        "distinct": 2,
+        "possible": 243,
+        "collision_rate": 0.9918
+      },
+      "inference_us_per_prompt": 391.5,
+      "elapsed_s": 6.8,
+      "extra": {
+        "attention_training_token_accuracy": 1.0,
+        "attention_epochs": 120,
+        "root_count": 6,
+        "conflicts": 0,
+        "conflict_pct": 0.0
+      }
+    },
+    {
+      "method": "E_dynamic",
+      "seed": 0,
+      "synthetic_train": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "synthetic_test": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0328
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 243,
+        "possible": 243,
+        "collision_rate": 0.0
+      },
+      "language_probe": {
+        "distinct": 243,
+        "possible": 243,
+        "collision_rate": 0.0
+      },
+      "inference_us_per_prompt": 51.8,
+      "elapsed_s": 0.09,
+      "extra": {
+        "selected_trigger_character": "b",
+        "inferred_chunk_consistency": 1.0
+      }
+    },
+    {
+      "method": "original_average",
+      "seed": 1,
+      "synthetic_train": {
+        "exact": 7,
+        "n": 180,
+        "exact_pct": 3.89,
+        "mean_char_similarity": 0.8545
+      },
+      "synthetic_test": {
+        "exact": 17,
+        "n": 180,
+        "exact_pct": 9.44,
+        "mean_char_similarity": 0.849
+      },
+      "language_train": {
+        "exact": 2,
+        "n": 32,
+        "exact_pct": 6.25,
+        "mean_char_similarity": 0.0625
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0439
+      },
+      "language_private_fit": 2,
+      "synthetic_probe": {
+        "distinct": 13,
+        "possible": 243,
+        "collision_rate": 0.9465
+      },
+      "language_probe": {
+        "distinct": 17,
+        "possible": 243,
+        "collision_rate": 0.93
+      },
+      "inference_us_per_prompt": 13.7,
+      "elapsed_s": 0.27,
+      "extra": {
+        "root_count": 36,
+        "conflicts": 30,
+        "conflict_pct": 83.33
+      }
+    },
+    {
+      "method": "A_position",
+      "seed": 1,
+      "synthetic_train": {
+        "exact": 52,
+        "n": 180,
+        "exact_pct": 28.89,
+        "mean_char_similarity": 0.9246
+      },
+      "synthetic_test": {
+        "exact": 0,
+        "n": 180,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.6923
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.1369
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 13,
+        "possible": 243,
+        "collision_rate": 0.9465
+      },
+      "language_probe": {
+        "distinct": 17,
+        "possible": 243,
+        "collision_rate": 0.93
+      },
+      "inference_us_per_prompt": 17.9,
+      "elapsed_s": 0.28,
+      "extra": {
+        "root_count": 771,
+        "conflicts": 203,
+        "conflict_pct": 26.33
+      }
+    },
+    {
+      "method": "B_hash",
+      "seed": 1,
+      "synthetic_train": {
+        "exact": 161,
+        "n": 180,
+        "exact_pct": 89.44,
+        "mean_char_similarity": 0.9876
+      },
+      "synthetic_test": {
+        "exact": 0,
+        "n": 180,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0379
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0603
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 243,
+        "possible": 243,
+        "collision_rate": 0.0
+      },
+      "language_probe": {
+        "distinct": 240,
+        "possible": 243,
+        "collision_rate": 0.0123
+      },
+      "inference_us_per_prompt": 22.2,
+      "elapsed_s": 0.08,
+      "extra": {
+        "root_count": 1429,
+        "conflicts": 21,
+        "conflict_pct": 1.47
+      }
+    },
+    {
+      "method": "C_multiscale",
+      "seed": 1,
+      "synthetic_train": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "synthetic_test": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.1931
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 9,
+        "possible": 243,
+        "collision_rate": 0.963
+      },
+      "language_probe": {
+        "distinct": 9,
+        "possible": 243,
+        "collision_rate": 0.963
+      },
+      "inference_us_per_prompt": 22.9,
+      "elapsed_s": 0.31,
+      "extra": {
+        "root_count": 72,
+        "conflicts": 0,
+        "conflict_pct": 0.0
+      }
+    },
+    {
+      "method": "D_attention",
+      "seed": 1,
+      "synthetic_train": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "synthetic_test": {
+        "exact": 179,
+        "n": 180,
+        "exact_pct": 99.44,
+        "mean_char_similarity": 0.9995
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.1306
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 2,
+        "possible": 243,
+        "collision_rate": 0.9918
+      },
+      "language_probe": {
+        "distinct": 2,
+        "possible": 243,
+        "collision_rate": 0.9918
+      },
+      "inference_us_per_prompt": 342.3,
+      "elapsed_s": 6.63,
+      "extra": {
+        "attention_training_token_accuracy": 1.0,
+        "attention_epochs": 120,
+        "root_count": 6,
+        "conflicts": 0,
+        "conflict_pct": 0.0
+      }
+    },
+    {
+      "method": "E_dynamic",
+      "seed": 1,
+      "synthetic_train": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "synthetic_test": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0214
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 243,
+        "possible": 243,
+        "collision_rate": 0.0
+      },
+      "language_probe": {
+        "distinct": 240,
+        "possible": 243,
+        "collision_rate": 0.0123
+      },
+      "inference_us_per_prompt": 107.4,
+      "elapsed_s": 0.32,
+      "extra": {
+        "selected_trigger_character": "b",
+        "inferred_chunk_consistency": 1.0
+      }
+    },
+    {
+      "method": "original_average",
+      "seed": 2,
+      "synthetic_train": {
+        "exact": 7,
+        "n": 180,
+        "exact_pct": 3.89,
+        "mean_char_similarity": 0.8501
+      },
+      "synthetic_test": {
+        "exact": 17,
+        "n": 180,
+        "exact_pct": 9.44,
+        "mean_char_similarity": 0.8481
+      },
+      "language_train": {
+        "exact": 4,
+        "n": 32,
+        "exact_pct": 12.5,
+        "mean_char_similarity": 0.125
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.043
+      },
+      "language_private_fit": 4,
+      "synthetic_probe": {
+        "distinct": 5,
+        "possible": 243,
+        "collision_rate": 0.9794
+      },
+      "language_probe": {
+        "distinct": 14,
+        "possible": 243,
+        "collision_rate": 0.9424
+      },
+      "inference_us_per_prompt": 15.7,
+      "elapsed_s": 0.28,
+      "extra": {
+        "root_count": 15,
+        "conflicts": 13,
+        "conflict_pct": 86.67
+      }
+    },
+    {
+      "method": "A_position",
+      "seed": 2,
+      "synthetic_train": {
+        "exact": 23,
+        "n": 180,
+        "exact_pct": 12.78,
+        "mean_char_similarity": 0.8881
+      },
+      "synthetic_test": {
+        "exact": 7,
+        "n": 180,
+        "exact_pct": 3.89,
+        "mean_char_similarity": 0.8192
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.1466
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 5,
+        "possible": 243,
+        "collision_rate": 0.9794
+      },
+      "language_probe": {
+        "distinct": 14,
+        "possible": 243,
+        "collision_rate": 0.9424
+      },
+      "inference_us_per_prompt": 24.3,
+      "elapsed_s": 0.09,
+      "extra": {
+        "root_count": 384,
+        "conflicts": 198,
+        "conflict_pct": 51.56
+      }
+    },
+    {
+      "method": "B_hash",
+      "seed": 2,
+      "synthetic_train": {
+        "exact": 152,
+        "n": 180,
+        "exact_pct": 84.44,
+        "mean_char_similarity": 0.9817
+      },
+      "synthetic_test": {
+        "exact": 0,
+        "n": 180,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0431
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0669
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 242,
+        "possible": 243,
+        "collision_rate": 0.0041
+      },
+      "language_probe": {
+        "distinct": 243,
+        "possible": 243,
+        "collision_rate": 0.0
+      },
+      "inference_us_per_prompt": 31.8,
+      "elapsed_s": 0.3,
+      "extra": {
+        "root_count": 1423,
+        "conflicts": 31,
+        "conflict_pct": 2.18
+      }
+    },
+    {
+      "method": "C_multiscale",
+      "seed": 2,
+      "synthetic_train": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "synthetic_test": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.2658
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 9,
+        "possible": 243,
+        "collision_rate": 0.963
+      },
+      "language_probe": {
+        "distinct": 9,
+        "possible": 243,
+        "collision_rate": 0.963
+      },
+      "inference_us_per_prompt": 54.0,
+      "elapsed_s": 0.1,
+      "extra": {
+        "root_count": 72,
+        "conflicts": 0,
+        "conflict_pct": 0.0
+      }
+    },
+    {
+      "method": "D_attention",
+      "seed": 2,
+      "synthetic_train": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "synthetic_test": {
+        "exact": 179,
+        "n": 180,
+        "exact_pct": 99.44,
+        "mean_char_similarity": 0.9995
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.1306
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 2,
+        "possible": 243,
+        "collision_rate": 0.9918
+      },
+      "language_probe": {
+        "distinct": 2,
+        "possible": 243,
+        "collision_rate": 0.9918
+      },
+      "inference_us_per_prompt": 270.8,
+      "elapsed_s": 6.39,
+      "extra": {
+        "attention_training_token_accuracy": 1.0,
+        "attention_epochs": 120,
+        "root_count": 6,
+        "conflicts": 0,
+        "conflict_pct": 0.0
+      }
+    },
+    {
+      "method": "E_dynamic",
+      "seed": 2,
+      "synthetic_train": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "synthetic_test": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0309
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 242,
+        "possible": 243,
+        "collision_rate": 0.0041
+      },
+      "language_probe": {
+        "distinct": 243,
+        "possible": 243,
+        "collision_rate": 0.0
+      },
+      "inference_us_per_prompt": 57.7,
+      "elapsed_s": 0.28,
+      "extra": {
+        "selected_trigger_character": "b",
+        "inferred_chunk_consistency": 1.0
+      }
+    },
+    {
+      "method": "original_average",
+      "seed": 3,
+      "synthetic_train": {
+        "exact": 10,
+        "n": 180,
+        "exact_pct": 5.56,
+        "mean_char_similarity": 0.8559
+      },
+      "synthetic_test": {
+        "exact": 14,
+        "n": 180,
+        "exact_pct": 7.78,
+        "mean_char_similarity": 0.8471
+      },
+      "language_train": {
+        "exact": 2,
+        "n": 32,
+        "exact_pct": 6.25,
+        "mean_char_similarity": 0.0625
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0169
+      },
+      "language_private_fit": 2,
+      "synthetic_probe": {
+        "distinct": 10,
+        "possible": 243,
+        "collision_rate": 0.9588
+      },
+      "language_probe": {
+        "distinct": 5,
+        "possible": 243,
+        "collision_rate": 0.9794
+      },
+      "inference_us_per_prompt": 13.4,
+      "elapsed_s": 0.19,
+      "extra": {
+        "root_count": 27,
+        "conflicts": 24,
+        "conflict_pct": 88.89
+      }
+    },
+    {
+      "method": "A_position",
+      "seed": 3,
+      "synthetic_train": {
+        "exact": 50,
+        "n": 180,
+        "exact_pct": 27.78,
+        "mean_char_similarity": 0.9205
+      },
+      "synthetic_test": {
+        "exact": 4,
+        "n": 180,
+        "exact_pct": 2.22,
+        "mean_char_similarity": 0.7616
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.151
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 10,
+        "possible": 243,
+        "collision_rate": 0.9588
+      },
+      "language_probe": {
+        "distinct": 5,
+        "possible": 243,
+        "collision_rate": 0.9794
+      },
+      "inference_us_per_prompt": 15.2,
+      "elapsed_s": 0.07,
+      "extra": {
+        "root_count": 691,
+        "conflicts": 200,
+        "conflict_pct": 28.94
+      }
+    },
+    {
+      "method": "B_hash",
+      "seed": 3,
+      "synthetic_train": {
+        "exact": 165,
+        "n": 180,
+        "exact_pct": 91.67,
+        "mean_char_similarity": 0.9911
+      },
+      "synthetic_test": {
+        "exact": 0,
+        "n": 180,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.039
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0739
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 243,
+        "possible": 243,
+        "collision_rate": 0.0
+      },
+      "language_probe": {
+        "distinct": 242,
+        "possible": 243,
+        "collision_rate": 0.0041
+      },
+      "inference_us_per_prompt": 20.6,
+      "elapsed_s": 0.2,
+      "extra": {
+        "root_count": 1446,
+        "conflicts": 15,
+        "conflict_pct": 1.04
+      }
+    },
+    {
+      "method": "C_multiscale",
+      "seed": 3,
+      "synthetic_train": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "synthetic_test": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.1638
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 9,
+        "possible": 243,
+        "collision_rate": 0.963
+      },
+      "language_probe": {
+        "distinct": 9,
+        "possible": 243,
+        "collision_rate": 0.963
+      },
+      "inference_us_per_prompt": 23.2,
+      "elapsed_s": 0.19,
+      "extra": {
+        "root_count": 72,
+        "conflicts": 0,
+        "conflict_pct": 0.0
+      }
+    },
+    {
+      "method": "D_attention",
+      "seed": 3,
+      "synthetic_train": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "synthetic_test": {
+        "exact": 179,
+        "n": 180,
+        "exact_pct": 99.44,
+        "mean_char_similarity": 0.9995
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.1306
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 2,
+        "possible": 243,
+        "collision_rate": 0.9918
+      },
+      "language_probe": {
+        "distinct": 2,
+        "possible": 243,
+        "collision_rate": 0.9918
+      },
+      "inference_us_per_prompt": 252.6,
+      "elapsed_s": 5.9,
+      "extra": {
+        "attention_training_token_accuracy": 1.0,
+        "attention_epochs": 120,
+        "root_count": 6,
+        "conflicts": 0,
+        "conflict_pct": 0.0
+      }
+    },
+    {
+      "method": "E_dynamic",
+      "seed": 3,
+      "synthetic_train": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "synthetic_test": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0218
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 243,
+        "possible": 243,
+        "collision_rate": 0.0
+      },
+      "language_probe": {
+        "distinct": 242,
+        "possible": 243,
+        "collision_rate": 0.0041
+      },
+      "inference_us_per_prompt": 51.0,
+      "elapsed_s": 0.07,
+      "extra": {
+        "selected_trigger_character": "b",
+        "inferred_chunk_consistency": 1.0
+      }
+    },
+    {
+      "method": "original_average",
+      "seed": 4,
+      "synthetic_train": {
+        "exact": 7,
+        "n": 180,
+        "exact_pct": 3.89,
+        "mean_char_similarity": 0.854
+      },
+      "synthetic_test": {
+        "exact": 17,
+        "n": 180,
+        "exact_pct": 9.44,
+        "mean_char_similarity": 0.8507
+      },
+      "language_train": {
+        "exact": 1,
+        "n": 32,
+        "exact_pct": 3.12,
+        "mean_char_similarity": 0.0312
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0103
+      },
+      "language_private_fit": 1,
+      "synthetic_probe": {
+        "distinct": 9,
+        "possible": 243,
+        "collision_rate": 0.963
+      },
+      "language_probe": {
+        "distinct": 6,
+        "possible": 243,
+        "collision_rate": 0.9753
+      },
+      "inference_us_per_prompt": 12.9,
+      "elapsed_s": 0.25,
+      "extra": {
+        "root_count": 26,
+        "conflicts": 22,
+        "conflict_pct": 84.62
+      }
+    },
+    {
+      "method": "A_position",
+      "seed": 4,
+      "synthetic_train": {
+        "exact": 55,
+        "n": 180,
+        "exact_pct": 30.56,
+        "mean_char_similarity": 0.9239
+      },
+      "synthetic_test": {
+        "exact": 6,
+        "n": 180,
+        "exact_pct": 3.33,
+        "mean_char_similarity": 0.7642
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.1267
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 9,
+        "possible": 243,
+        "collision_rate": 0.963
+      },
+      "language_probe": {
+        "distinct": 6,
+        "possible": 243,
+        "collision_rate": 0.9753
+      },
+      "inference_us_per_prompt": 15.1,
+      "elapsed_s": 0.27,
+      "extra": {
+        "root_count": 665,
+        "conflicts": 196,
+        "conflict_pct": 29.47
+      }
+    },
+    {
+      "method": "B_hash",
+      "seed": 4,
+      "synthetic_train": {
+        "exact": 159,
+        "n": 180,
+        "exact_pct": 88.33,
+        "mean_char_similarity": 0.9855
+      },
+      "synthetic_test": {
+        "exact": 0,
+        "n": 180,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0495
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0433
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 240,
+        "possible": 243,
+        "collision_rate": 0.0123
+      },
+      "language_probe": {
+        "distinct": 239,
+        "possible": 243,
+        "collision_rate": 0.0165
+      },
+      "inference_us_per_prompt": 20.3,
+      "elapsed_s": 0.08,
+      "extra": {
+        "root_count": 1430,
+        "conflicts": 23,
+        "conflict_pct": 1.61
+      }
+    },
+    {
+      "method": "C_multiscale",
+      "seed": 4,
+      "synthetic_train": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "synthetic_test": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.1348
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 9,
+        "possible": 243,
+        "collision_rate": 0.963
+      },
+      "language_probe": {
+        "distinct": 9,
+        "possible": 243,
+        "collision_rate": 0.963
+      },
+      "inference_us_per_prompt": 19.4,
+      "elapsed_s": 0.26,
+      "extra": {
+        "root_count": 72,
+        "conflicts": 0,
+        "conflict_pct": 0.0
+      }
+    },
+    {
+      "method": "D_attention",
+      "seed": 4,
+      "synthetic_train": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "synthetic_test": {
+        "exact": 179,
+        "n": 180,
+        "exact_pct": 99.44,
+        "mean_char_similarity": 0.9995
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.1306
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 2,
+        "possible": 243,
+        "collision_rate": 0.9918
+      },
+      "language_probe": {
+        "distinct": 2,
+        "possible": 243,
+        "collision_rate": 0.9918
+      },
+      "inference_us_per_prompt": 233.7,
+      "elapsed_s": 5.42,
+      "extra": {
+        "attention_training_token_accuracy": 1.0,
+        "attention_epochs": 120,
+        "root_count": 6,
+        "conflicts": 0,
+        "conflict_pct": 0.0
+      }
+    },
+    {
+      "method": "E_dynamic",
+      "seed": 4,
+      "synthetic_train": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "synthetic_test": {
+        "exact": 180,
+        "n": 180,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_train": {
+        "exact": 32,
+        "n": 32,
+        "exact_pct": 100.0,
+        "mean_char_similarity": 1.0
+      },
+      "language_test": {
+        "exact": 0,
+        "n": 19,
+        "exact_pct": 0.0,
+        "mean_char_similarity": 0.0252
+      },
+      "language_private_fit": 32,
+      "synthetic_probe": {
+        "distinct": 240,
+        "possible": 243,
+        "collision_rate": 0.0123
+      },
+      "language_probe": {
+        "distinct": 239,
+        "possible": 243,
+        "collision_rate": 0.0165
+      },
+      "inference_us_per_prompt": 43.6,
+      "elapsed_s": 0.25,
+      "extra": {
+        "selected_trigger_character": "b",
+        "inferred_chunk_consistency": 1.0
+      }
+    }
+  ],
+  "summary": [
+    {
+      "method": "original_average",
+      "synthetic_train_exact_pct": 4.22,
+      "synthetic_heldout_exact_pct": 9.11,
+      "synthetic_heldout_similarity": 0.8485,
+      "language_train_exact_pct": 6.25,
+      "language_heldout_exact_pct": 0.0,
+      "language_heldout_similarity": 0.0228,
+      "natural_probe_distinct": 10.6,
+      "inference_us_per_prompt": 13.8,
+      "mean_total_elapsed_s": 0.24
+    },
+    {
+      "method": "A_position",
+      "synthetic_train_exact_pct": 24.89,
+      "synthetic_heldout_exact_pct": 2.0,
+      "synthetic_heldout_similarity": 0.7507,
+      "language_train_exact_pct": 100.0,
+      "language_heldout_exact_pct": 0.0,
+      "language_heldout_similarity": 0.138,
+      "natural_probe_distinct": 10.6,
+      "inference_us_per_prompt": 17.5,
+      "mean_total_elapsed_s": 0.16
+    },
+    {
+      "method": "B_hash",
+      "synthetic_train_exact_pct": 88.78,
+      "synthetic_heldout_exact_pct": 0.0,
+      "synthetic_heldout_similarity": 0.0437,
+      "language_train_exact_pct": 100.0,
+      "language_heldout_exact_pct": 0.0,
+      "language_heldout_similarity": 0.062,
+      "natural_probe_distinct": 241.4,
+      "inference_us_per_prompt": 23.0,
+      "mean_total_elapsed_s": 0.18
+    },
+    {
+      "method": "C_multiscale",
+      "synthetic_train_exact_pct": 100.0,
+      "synthetic_heldout_exact_pct": 100.0,
+      "synthetic_heldout_similarity": 1.0,
+      "language_train_exact_pct": 100.0,
+      "language_heldout_exact_pct": 0.0,
+      "language_heldout_similarity": 0.1984,
+      "natural_probe_distinct": 9,
+      "inference_us_per_prompt": 29.7,
+      "mean_total_elapsed_s": 0.22
+    },
+    {
+      "method": "D_attention",
+      "synthetic_train_exact_pct": 100.0,
+      "synthetic_heldout_exact_pct": 99.44,
+      "synthetic_heldout_similarity": 0.9995,
+      "language_train_exact_pct": 100.0,
+      "language_heldout_exact_pct": 0.0,
+      "language_heldout_similarity": 0.1306,
+      "natural_probe_distinct": 2,
+      "inference_us_per_prompt": 298.2,
+      "mean_total_elapsed_s": 6.23
+    },
+    {
+      "method": "E_dynamic",
+      "synthetic_train_exact_pct": 100.0,
+      "synthetic_heldout_exact_pct": 100.0,
+      "synthetic_heldout_similarity": 1.0,
+      "language_train_exact_pct": 100.0,
+      "language_heldout_exact_pct": 0.0,
+      "language_heldout_similarity": 0.0264,
+      "natural_probe_distinct": 241.4,
+      "inference_us_per_prompt": 62.3,
+      "mean_total_elapsed_s": 0.2
+    }
+  ]
+}

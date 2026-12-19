@@ -1,0 +1,83 @@
+{
+  "training_targets": 2400,
+  "heldout_targets": 15332,
+  "focused_heldout_targets": 449,
+  "fixed_root_emitters": 2048,
+  "triples": 24,
+  "window_width": 5,
+  "fixed": {
+    "status": "OPTIMAL",
+    "seconds": 0.4318997740000441,
+    "training_correct": 1287,
+    "additional_emitters": 18,
+    "allowed_direction_variables": 0,
+    "candidate_deflectors": 160,
+    "objective": 207189.0,
+    "objective_bound": 207189.0,
+    "minimum_correct": null,
+    "changed_directions": [],
+    "heldout_correct": 3189,
+    "focused_heldout_correct": 127
+  },
+  "joint": {
+    "status": "FEASIBLE",
+    "seconds": 35.131423603999906,
+    "training_correct": 1292,
+    "additional_emitters": 21,
+    "allowed_direction_variables": 20,
+    "candidate_deflectors": 173,
+    "objective": 224787.0,
+    "objective_bound": 230898.0,
+    "minimum_correct": null,
+    "changed_directions": [
+      {
+        "lag": 3,
+        "token": "to",
+        "old": 2147483648,
+        "new": 0
+      },
+      {
+        "lag": 4,
+        "token": "a",
+        "old": 0,
+        "new": 4294967296
+      },
+      {
+        "lag": 4,
+        "token": "once",
+        "old": 4294967296,
+        "new": 0
+      },
+      {
+        "lag": 4,
+        "token": "the",
+        "old": 4294967296,
+        "new": 0
+      },
+      {
+        "lag": 4,
+        "token": "time",
+        "old": 4294967296,
+        "new": 0
+      },
+      {
+        "lag": 4,
+        "token": "and",
+        "old": 0,
+        "new": 4294967296
+      },
+      {
+        "lag": 4,
+        "token": "her",
+        "old": 0,
+        "new": 4294967296
+      }
+    ],
+    "heldout_correct": 3212,
+    "focused_heldout_correct": 120
+  },
+  "joint_at_fixed_score": {
+    "status": "UNKNOWN",
+    "seconds": 35.21946674399999
+  }
+}

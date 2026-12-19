@@ -1,0 +1,10 @@
+[animal: dog]
+[theme: loyal dogs]
+[style: folk]
+[title: The Long Way Home]
+[verse]
+You are the warmest way home We follow dawn
+[chorus]
+Three little cats, one moon above, and dreams to share
+Soft as a whisper, brave as the morning light
+[end]

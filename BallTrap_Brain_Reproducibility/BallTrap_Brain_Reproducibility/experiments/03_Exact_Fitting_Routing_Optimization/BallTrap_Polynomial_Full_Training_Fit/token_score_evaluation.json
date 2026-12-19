@@ -1,0 +1,35 @@
+{
+  "test_stories": 500,
+  "lexical_targets": 93960,
+  "native_probes": 1024,
+  "token_only": {
+    "lexical_correct": 29083,
+    "first_correct": 163,
+    "eos_correct": 259,
+    "exact": 0,
+    "mean_rouge_l": 0.11496413340797187,
+    "ended": 323,
+    "loops": 177,
+    "mean_tokens": 148.446,
+    "gary_output": "he was very excited and he wanted to explore the world . he was so excited that he couldn't wait to show his friends .",
+    "gary_ended": true,
+    "gary_loop": false
+  },
+  "token_and_pair": {
+    "lexical_correct": 33827,
+    "first_correct": 194,
+    "eos_correct": 235,
+    "exact": 0,
+    "mean_rouge_l": 0.12536707577719267,
+    "ended": 267,
+    "loops": 233,
+    "mean_tokens": 188.39,
+    "gary_output": "he was very happy and thanked the old man . he said goodbye to the beach and the family was so happy that he had been able to help his friends .",
+    "gary_ended": true,
+    "gary_loop": false
+  },
+  "baselines": {
+    "whole_story_mean_rouge_l": 0.20243790712129914,
+    "address_mean_rouge_l": 0.16093716054311863
+  }
+}

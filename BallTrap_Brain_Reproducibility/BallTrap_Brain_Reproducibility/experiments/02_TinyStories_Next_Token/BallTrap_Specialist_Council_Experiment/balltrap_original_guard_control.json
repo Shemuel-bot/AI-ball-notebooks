@@ -1,0 +1,60 @@
+{
+  "summary": {
+    "baseline_without_guard": 0.625,
+    "baseline_with_guard": 0.010638297872340413,
+    "specialist_with_guard": 0.0797872340425532,
+    "baseline_guard_alternative_count": 33,
+    "n_prompts": 8,
+    "tokens_per_prompt": 50
+  },
+  "examples": [
+    {
+      "prompt": "Once upon a time there was an old man named Gary.",
+      "original_guard_4gram_repetition": 0.0,
+      "replacement_count": 4,
+      "continuation": "he was so happy and proud. the little girl named lily. she was so happy that he had a big, red car. lily. she loved to play with his friends. they were very happy and proud of herself. she was a little girl"
+    },
+    {
+      "prompt": "One day a little rabbit named Max was walking in the forest.",
+      "original_guard_4gram_repetition": 0.0,
+      "replacement_count": 5,
+      "continuation": "the little girl named lily. she was so happy and proud. the little girl was so happy that he had a big, red car. lily. she loved to play with his friends. they were very happy and proud of herself. she was a"
+    },
+    {
+      "prompt": "The old king had a big secret that nobody knew.",
+      "original_guard_4gram_repetition": 0.0,
+      "replacement_count": 4,
+      "continuation": "he was so happy and proud. the little girl named lily. she was so happy that he had a big, red car. lily. she loved to play with his friends. they were very happy and proud of herself. she was a little girl"
+    },
+    {
+      "prompt": "A boy named Ben went to the park to find his dog.",
+      "original_guard_4gram_repetition": 0.04255319148936165,
+      "replacement_count": 4,
+      "continuation": "\" lily said,\" i want to play with his friends. they were very happy and proud. the little girl named lily. she was so happy and proud of herself. she was a little girl named lily. he was so happy that he had"
+    },
+    {
+      "prompt": "Once upon a time there was a girl who loved animals.",
+      "original_guard_4gram_repetition": 0.0,
+      "replacement_count": 4,
+      "continuation": "he was so happy and proud. the little girl named lily. she was so happy that he had a big, red car. lily. she loved to play with his friends. they were very happy and proud of herself. she was a little girl"
+    },
+    {
+      "prompt": "One morning a farmer found a tiny bird outside.",
+      "original_guard_4gram_repetition": 0.0,
+      "replacement_count": 4,
+      "continuation": "he was so happy and proud. the little girl named lily. she was so happy that he had a big, red car. lily. she loved to play with his friends. they were very happy and proud of herself. she was a little girl"
+    },
+    {
+      "prompt": "On a cold day a family went to the mountains.",
+      "original_guard_4gram_repetition": 0.0,
+      "replacement_count": 4,
+      "continuation": "he was so happy and proud. the little girl named lily. she was so happy that he had a big, red car. lily. she loved to play with his friends. they were very happy and proud of herself. she was a little girl"
+    },
+    {
+      "prompt": "The teacher opened the classroom door and saw something strange.",
+      "original_guard_4gram_repetition": 0.04255319148936165,
+      "replacement_count": 4,
+      "continuation": "\" lily said,\" i want to play with his friends. they were very happy and proud. the little girl named lily. she was so happy and proud of herself. she was a little girl named lily. he was so happy that he had"
+    }
+  ]
+}

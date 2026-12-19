@@ -1,0 +1,126 @@
+{
+  "dataset": "roneneldan/TinyStories",
+  "split": "train",
+  "stories": 2119719,
+  "targets": 473992236,
+  "vocabulary": 4096,
+  "banks": [
+    {
+      "context": 1,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 473992236,
+      "retained_contexts": 4096,
+      "candidate_deflectors": 159106,
+      "seconds": 6.72366
+    },
+    {
+      "context": 2,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 449606756,
+      "retained_contexts": 254853,
+      "candidate_deflectors": 3597985,
+      "seconds": 22.0388
+    },
+    {
+      "context": 3,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 331917744,
+      "retained_contexts": 249071,
+      "candidate_deflectors": 3299301,
+      "seconds": 28.49
+    },
+    {
+      "context": 4,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 202571752,
+      "retained_contexts": 227103,
+      "candidate_deflectors": 2169597,
+      "seconds": 25.2002
+    },
+    {
+      "context": 6,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 72281586,
+      "retained_contexts": 155751,
+      "candidate_deflectors": 987680,
+      "seconds": 20.6256
+    },
+    {
+      "context": 9,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 29123123,
+      "retained_contexts": 69767,
+      "candidate_deflectors": 284085,
+      "seconds": 19.8217
+    },
+    {
+      "context": 12,
+      "stories": 2119719,
+      "targets_processed": 473992236,
+      "retained_context_targets": 23425983,
+      "retained_contexts": 32003,
+      "candidate_deflectors": 98332,
+      "seconds": 17.7625
+    }
+  ],
+  "fit_wall_seconds": 143.83283209100045,
+  "validation": {
+    "stories": 21990,
+    "targets": 4765918,
+    "top1_correct": 1948596,
+    "unknown_targets": 58514,
+    "top1_accuracy": 0.4088605804799831,
+    "longest_context_used": {
+      "1": 194100,
+      "2": 1143543,
+      "3": 1362828,
+      "4": 1322786,
+      "6": 436281,
+      "9": 64346,
+      "12": 242034
+    },
+    "seconds": 2.0488438200009114
+  },
+  "generation": {
+    "prompts": 10,
+    "model_ended": 10,
+    "first_draft_ended": 8,
+    "drafts_per_prompt": 12,
+    "minimum_new_tokens": 80,
+    "maximum_new_tokens": 360
+  },
+  "topic_fit_seconds": 6.493208862999381,
+  "names_with_training_support": 171,
+  "artifact_sha256": {
+    "story_brain.npz": "626a30411eaac182baebedf80b01aa56ef4ef67c18fcd5a9cdd0f5f55527c46d",
+    "guidance.npz": "27de083dfb389b1e63c9a5bd65a39dbf63dd3856554fb6af303da0fe909f1c6f"
+  },
+  "verified_official_parquet_sha256": {
+    "train-0000.parquet": {
+      "bytes": 248731111,
+      "sha256": "77cf780cebe52b6e83e3a2ac84bc56d8059363113e41d17a023f1d8b2ed0fc0b"
+    },
+    "train-0001.parquet": {
+      "bytes": 248171980,
+      "sha256": "e2f173a6dcc2b5895183e8ad376e115bd5c06764eb0cfc01ce1add156b2d017f"
+    },
+    "train-0002.parquet": {
+      "bytes": 245894874,
+      "sha256": "cac73cd1a0973a7fccde022a5a5c78f8ba58ea6849541835c58e7c5fc747f2ef"
+    },
+    "train-0003.parquet": {
+      "bytes": 247988350,
+      "sha256": "862514ae75723ddd339337f1ef7617b88f82290dcddd57445e1d38d257ca7891"
+    },
+    "validation-0000.parquet": {
+      "bytes": 9989127,
+      "sha256": "33406a6206554cfc279c29c11f4df51528af487aa1a602b075566fc83c49dcab"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "prompt": "Once upon a time there was an old man named Gary.",
+  "emitted_tokens_by_ball": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    1
+  ],
+  "fragments": [
+    " Bluey loved to fly high and splash in the water.\n\nOne",
+    " sunny day, Bluey saw a big fish in the water.",
+    " The fish looked fun to play with. Bluey flew down fast",
+    " to splash with the fish. The fish swam away, but",
+    " Bluey kept trying to splash it.\n\nBluey did not see the",
+    " big wave coming. The wave hit Bluey and the cliff.",
+    " Bluey got very wet and could not fly. The big wave",
+    " took Bluey away. Bluey was sad and scared. The end",
+    "."
+  ]
+}

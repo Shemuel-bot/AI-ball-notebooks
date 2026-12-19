@@ -1,0 +1,14 @@
+{
+  "training_stories": 139126,
+  "training_targets_in_trigram_counts": 29050664,
+  "new_observed_three_token_contexts": 1505841,
+  "new_three_token_score_coefficients": 5168679,
+  "old_learned_deflectors": 195283,
+  "new_learned_deflectors": 1701124,
+  "deflector_increase": 1505841,
+  "counting_and_build_seconds": 10.933306361999712,
+  "total_build_seconds": 26.125627570999768,
+  "checkpoint_bytes": 55103718,
+  "native_walk_probes_passed": 256,
+  "method": "existing unigram and bigram polynomial plus smoothed trigram log-lift terms"
+}

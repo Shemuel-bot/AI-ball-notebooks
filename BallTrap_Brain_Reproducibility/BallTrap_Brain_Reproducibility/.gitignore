@@ -1,0 +1,40 @@
+# Private virtual environments, runtime outputs, downloaded data and generated weights
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+data_cache/
+dataset_cache/
+datasets_downloaded/
+.cache/
+*.npz
+!**/vocab.npz
+*.npy
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.pkl.gz
+*.parquet
+*.zip
+*.exe
+*.o
+*.so
+*.dll
+# Large JSON-compressed trained snapshots; the original even/odd config stays tracked.
+*brain.json.gz
+digits.json.gz
+dogs.json.gz
+BallTrap_Cats_Dogs.json.gz
+BallTrap_Digits.json.gz
+BallTrap_Dog_Generator.json.gz
+BallTrap_Shape_Generator.json.gz
+# Do not ignore .json/.csv/.txt/.log or notebooks: these are the reproducibility record.
+# Historical bulk public datasets restored on demand
+math_all_rows.jsonl
+tiny_stories_val_1k.csv
+tiny_stories_val_1k(1).csv
+tiny_stories_next_*.csv
+short_prompt_responses_*.csv

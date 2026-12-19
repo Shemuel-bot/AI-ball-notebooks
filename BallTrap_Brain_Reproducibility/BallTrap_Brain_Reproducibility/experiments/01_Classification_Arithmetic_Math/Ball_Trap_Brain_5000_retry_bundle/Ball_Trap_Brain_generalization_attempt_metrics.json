@@ -1,0 +1,19 @@
+{
+  "model": "whole sequence direct single-call 48 to 48",
+  "training_stories": 5000,
+  "test_stories": 1000,
+  "train_character_accuracy": 0.21168333333333333,
+  "train_exact_sequence_accuracy": 0.0,
+  "heldout_character_accuracy_all_1000": 0.20629166666666668,
+  "heldout_exact_sequence_accuracy_all_1000": 0.0,
+  "heldout_character_accuracy_novel_215": 0.20319767441860465,
+  "heldout_exact_sequence_accuracy_novel_215": 0.0,
+  "heldout_prefixes_in_training": 785,
+  "heldout_novel_prefixes": 215,
+  "baseline_most_common_character": 0.19202083333333334,
+  "development_selection_accuracy": 0.21029166666666665,
+  "preserved_cap": 10,
+  "ball_energy": 2,
+  "deflector_count": 8192,
+  "direction_range": 256
+}

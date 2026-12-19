@@ -1,0 +1,3001 @@
+id,split,problem_group,category,instruction,buggy_code,fixed_code,public_tests,hidden_tests
+greater_20_0,train,greater_20,greater,Return whether the input is greater than 20.,"def compute_greater_20_0(x):
+    return x >= 20
+","def compute_greater_20_0(x):
+    return x > 20
+","assert compute_greater_20_0(19) == False
+assert compute_greater_20_0(20) == False
+assert compute_greater_20_0(21) == True","assert compute_greater_20_0(0) == False
+assert compute_greater_20_0(1) == False
+assert compute_greater_20_0(41) == True
+assert compute_greater_20_0(-23) == False"
+greater_equal_54_3,train,greater_equal_54,greater_equal,Return whether the input is at least 54.,"def compute_greater_equal_54_3(x):
+    return x > 54
+","def compute_greater_equal_54_3(x):
+    return x >= 54
+","assert compute_greater_equal_54_3(53) == False
+assert compute_greater_equal_54_3(54) == True
+assert compute_greater_equal_54_3(55) == True","assert compute_greater_equal_54_3(0) == False
+assert compute_greater_equal_54_3(1) == False
+assert compute_greater_equal_54_3(109) == True
+assert compute_greater_equal_54_3(-57) == False"
+range_sum_53_2,train,range_sum_53,range_sum,"Return the sum of integers from 53 through the input, including both endpoints. Assume the input is at least 53.","def compute_range_sum_53_2(x):
+    return sum(range(53, x))
+","def compute_range_sum_53_2(x):
+    return sum(range(53, x + 1))
+","assert compute_range_sum_53_2(53) == 53
+assert compute_range_sum_53_2(54) == 107
+assert compute_range_sum_53_2(55) == 162","assert compute_range_sum_53_2(56) == 218
+assert compute_range_sum_53_2(58) == 333
+assert compute_range_sum_53_2(61) == 513
+assert compute_range_sum_53_2(64) == 702"
+range_sum_04_2,train,range_sum_04,range_sum,"Return the sum of integers from 4 through the input, including both endpoints. Assume the input is at least 4.","def compute_range_sum_4_2(x):
+    return sum(range(4, x))
+","def compute_range_sum_4_2(x):
+    return sum(range(4, x + 1))
+","assert compute_range_sum_4_2(4) == 4
+assert compute_range_sum_4_2(5) == 9
+assert compute_range_sum_4_2(6) == 15","assert compute_range_sum_4_2(7) == 22
+assert compute_range_sum_4_2(9) == 39
+assert compute_range_sum_4_2(12) == 72
+assert compute_range_sum_4_2(15) == 114"
+less_equal_68_4,train,less_equal_68,less_equal,Return whether the input is at most 68.,"def compute_less_equal_68_4(x):
+    return x < 68
+","def compute_less_equal_68_4(x):
+    return x <= 68
+","assert compute_less_equal_68_4(67) == True
+assert compute_less_equal_68_4(68) == True
+assert compute_less_equal_68_4(69) == False","assert compute_less_equal_68_4(0) == True
+assert compute_less_equal_68_4(1) == True
+assert compute_less_equal_68_4(137) == False
+assert compute_less_equal_68_4(-71) == True"
+distance_07_4,train,distance_07,distance,Return the distance between the input and 7.,"def compute_distance_7_4(x):
+    return x - 7
+","def compute_distance_7_4(x):
+    return abs(x - 7)
+","assert compute_distance_7_4(6) == 1
+assert compute_distance_7_4(7) == 0
+assert compute_distance_7_4(8) == 1","assert compute_distance_7_4(0) == 7
+assert compute_distance_7_4(1) == 6
+assert compute_distance_7_4(15) == 8
+assert compute_distance_7_4(-10) == 17"
+floor_divide_04_3,train,floor_divide_04,floor_divide,"Return the input divided by 4, rounded down.","def compute_floor_divide_4_3(x):
+    return x % 4
+","def compute_floor_divide_4_3(x):
+    return x // 4
+","assert compute_floor_divide_4_3(3) == 0
+assert compute_floor_divide_4_3(4) == 1
+assert compute_floor_divide_4_3(5) == 1","assert compute_floor_divide_4_3(0) == 0
+assert compute_floor_divide_4_3(1) == 0
+assert compute_floor_divide_4_3(9) == 2
+assert compute_floor_divide_4_3(-7) == -2"
+multiply_33_0,train,multiply_33,multiply,Multiply the input by 33.,"def compute_multiply_33_0(x):
+    return x + 33
+","def compute_multiply_33_0(x):
+    return x * 33
+","assert compute_multiply_33_0(32) == 1056
+assert compute_multiply_33_0(33) == 1089
+assert compute_multiply_33_0(34) == 1122","assert compute_multiply_33_0(0) == 0
+assert compute_multiply_33_0(1) == 33
+assert compute_multiply_33_0(67) == 2211
+assert compute_multiply_33_0(-36) == -1188"
+maximum_41_1,train,maximum_41,maximum,Return the larger of the input and 41.,"def compute_maximum_41_1(x):
+    return min(x, 41)
+","def compute_maximum_41_1(x):
+    return max(x, 41)
+","assert compute_maximum_41_1(40) == 41
+assert compute_maximum_41_1(41) == 41
+assert compute_maximum_41_1(42) == 42","assert compute_maximum_41_1(0) == 41
+assert compute_maximum_41_1(1) == 41
+assert compute_maximum_41_1(83) == 83
+assert compute_maximum_41_1(-44) == 41"
+remainder_10_3,train,remainder_10,remainder,Return the remainder after dividing the input by 10.,"def compute_remainder_10_3(x):
+    return x // 10
+","def compute_remainder_10_3(x):
+    return x % 10
+","assert compute_remainder_10_3(9) == 9
+assert compute_remainder_10_3(10) == 0
+assert compute_remainder_10_3(11) == 1","assert compute_remainder_10_3(0) == 0
+assert compute_remainder_10_3(1) == 1
+assert compute_remainder_10_3(21) == 1
+assert compute_remainder_10_3(-13) == 7"
+remainder_24_1,train,remainder_24,remainder,Return the remainder after dividing the input by 24.,"def compute_remainder_24_1(x):
+    return x // 24
+","def compute_remainder_24_1(x):
+    return x % 24
+","assert compute_remainder_24_1(23) == 23
+assert compute_remainder_24_1(24) == 0
+assert compute_remainder_24_1(25) == 1","assert compute_remainder_24_1(0) == 0
+assert compute_remainder_24_1(1) == 1
+assert compute_remainder_24_1(49) == 1
+assert compute_remainder_24_1(-27) == 21"
+range_sum_06_0,train,range_sum_06,range_sum,"Return the sum of integers from 6 through the input, including both endpoints. Assume the input is at least 6.","def compute_range_sum_6_0(x):
+    return sum(range(6, x))
+","def compute_range_sum_6_0(x):
+    return sum(range(6, x + 1))
+","assert compute_range_sum_6_0(6) == 6
+assert compute_range_sum_6_0(7) == 13
+assert compute_range_sum_6_0(8) == 21","assert compute_range_sum_6_0(9) == 30
+assert compute_range_sum_6_0(11) == 51
+assert compute_range_sum_6_0(14) == 90
+assert compute_range_sum_6_0(17) == 138"
+distance_29_0,train,distance_29,distance,Return the distance between the input and 29.,"def compute_distance_29_0(x):
+    return x - 29
+","def compute_distance_29_0(x):
+    return abs(x - 29)
+","assert compute_distance_29_0(28) == 1
+assert compute_distance_29_0(29) == 0
+assert compute_distance_29_0(30) == 1","assert compute_distance_29_0(0) == 29
+assert compute_distance_29_0(1) == 28
+assert compute_distance_29_0(59) == 30
+assert compute_distance_29_0(-32) == 61"
+less_52_1,train,less_52,less,Return whether the input is less than 52.,"def compute_less_52_1(x):
+    return x <= 52
+","def compute_less_52_1(x):
+    return x < 52
+","assert compute_less_52_1(51) == True
+assert compute_less_52_1(52) == False
+assert compute_less_52_1(53) == False","assert compute_less_52_1(0) == True
+assert compute_less_52_1(1) == True
+assert compute_less_52_1(105) == False
+assert compute_less_52_1(-55) == True"
+multiply_07_3,train,multiply_07,multiply,Multiply the input by 7.,"def compute_multiply_7_3(x):
+    return x + 7
+","def compute_multiply_7_3(x):
+    return x * 7
+","assert compute_multiply_7_3(6) == 42
+assert compute_multiply_7_3(7) == 49
+assert compute_multiply_7_3(8) == 56","assert compute_multiply_7_3(0) == 0
+assert compute_multiply_7_3(1) == 7
+assert compute_multiply_7_3(15) == 105
+assert compute_multiply_7_3(-10) == -70"
+distance_13_2,train,distance_13,distance,Return the distance between the input and 13.,"def compute_distance_13_2(x):
+    return x - 13
+","def compute_distance_13_2(x):
+    return abs(x - 13)
+","assert compute_distance_13_2(12) == 1
+assert compute_distance_13_2(13) == 0
+assert compute_distance_13_2(14) == 1","assert compute_distance_13_2(0) == 13
+assert compute_distance_13_2(1) == 12
+assert compute_distance_13_2(27) == 14
+assert compute_distance_13_2(-16) == 29"
+greater_equal_39_1,train,greater_equal_39,greater_equal,Return whether the input is at least 39.,"def compute_greater_equal_39_1(x):
+    return x > 39
+","def compute_greater_equal_39_1(x):
+    return x >= 39
+","assert compute_greater_equal_39_1(38) == False
+assert compute_greater_equal_39_1(39) == True
+assert compute_greater_equal_39_1(40) == True","assert compute_greater_equal_39_1(0) == False
+assert compute_greater_equal_39_1(1) == False
+assert compute_greater_equal_39_1(79) == True
+assert compute_greater_equal_39_1(-42) == False"
+remainder_21_2,train,remainder_21,remainder,Return the remainder after dividing the input by 21.,"def compute_remainder_21_2(x):
+    return x // 21
+","def compute_remainder_21_2(x):
+    return x % 21
+","assert compute_remainder_21_2(20) == 20
+assert compute_remainder_21_2(21) == 0
+assert compute_remainder_21_2(22) == 1","assert compute_remainder_21_2(0) == 0
+assert compute_remainder_21_2(1) == 1
+assert compute_remainder_21_2(43) == 1
+assert compute_remainder_21_2(-24) == 18"
+greater_28_3,train,greater_28,greater,Return whether the input is greater than 28.,"def compute_greater_28_3(x):
+    return x >= 28
+","def compute_greater_28_3(x):
+    return x > 28
+","assert compute_greater_28_3(27) == False
+assert compute_greater_28_3(28) == False
+assert compute_greater_28_3(29) == True","assert compute_greater_28_3(0) == False
+assert compute_greater_28_3(1) == False
+assert compute_greater_28_3(57) == True
+assert compute_greater_28_3(-31) == False"
+equals_50_4,train,equals_50,equals,Return whether the input equals 50.,"def compute_equals_50_4(x):
+    return x != 50
+","def compute_equals_50_4(x):
+    return x == 50
+","assert compute_equals_50_4(49) == False
+assert compute_equals_50_4(50) == True
+assert compute_equals_50_4(51) == False","assert compute_equals_50_4(0) == False
+assert compute_equals_50_4(1) == False
+assert compute_equals_50_4(101) == False
+assert compute_equals_50_4(-53) == False"
+multiply_44_4,train,multiply_44,multiply,Multiply the input by 44.,"def compute_multiply_44_4(x):
+    return x + 44
+","def compute_multiply_44_4(x):
+    return x * 44
+","assert compute_multiply_44_4(43) == 1892
+assert compute_multiply_44_4(44) == 1936
+assert compute_multiply_44_4(45) == 1980","assert compute_multiply_44_4(0) == 0
+assert compute_multiply_44_4(1) == 44
+assert compute_multiply_44_4(89) == 3916
+assert compute_multiply_44_4(-47) == -2068"
+maximum_19_1,train,maximum_19,maximum,Return the larger of the input and 19.,"def compute_maximum_19_1(x):
+    return min(x, 19)
+","def compute_maximum_19_1(x):
+    return max(x, 19)
+","assert compute_maximum_19_1(18) == 19
+assert compute_maximum_19_1(19) == 19
+assert compute_maximum_19_1(20) == 20","assert compute_maximum_19_1(0) == 19
+assert compute_maximum_19_1(1) == 19
+assert compute_maximum_19_1(39) == 39
+assert compute_maximum_19_1(-22) == 19"
+minimum_52_2,train,minimum_52,minimum,Return the smaller of the input and 52.,"def compute_minimum_52_2(x):
+    return max(x, 52)
+","def compute_minimum_52_2(x):
+    return min(x, 52)
+","assert compute_minimum_52_2(51) == 51
+assert compute_minimum_52_2(52) == 52
+assert compute_minimum_52_2(53) == 52","assert compute_minimum_52_2(0) == 0
+assert compute_minimum_52_2(1) == 1
+assert compute_minimum_52_2(105) == 52
+assert compute_minimum_52_2(-55) == -55"
+floor_divide_05_2,train,floor_divide_05,floor_divide,"Return the input divided by 5, rounded down.","def compute_floor_divide_5_2(x):
+    return x % 5
+","def compute_floor_divide_5_2(x):
+    return x // 5
+","assert compute_floor_divide_5_2(4) == 0
+assert compute_floor_divide_5_2(5) == 1
+assert compute_floor_divide_5_2(6) == 1","assert compute_floor_divide_5_2(0) == 0
+assert compute_floor_divide_5_2(1) == 0
+assert compute_floor_divide_5_2(11) == 2
+assert compute_floor_divide_5_2(-8) == -2"
+subtract_28_0,train,subtract_28,subtract,Subtract 28 from the input.,"def compute_subtract_28_0(x):
+    return x + 28
+","def compute_subtract_28_0(x):
+    return x - 28
+","assert compute_subtract_28_0(27) == -1
+assert compute_subtract_28_0(28) == 0
+assert compute_subtract_28_0(29) == 1","assert compute_subtract_28_0(0) == -28
+assert compute_subtract_28_0(1) == -27
+assert compute_subtract_28_0(57) == 29
+assert compute_subtract_28_0(-31) == -59"
+range_sum_02_0,train,range_sum_02,range_sum,"Return the sum of integers from 2 through the input, including both endpoints. Assume the input is at least 2.","def compute_range_sum_2_0(x):
+    return sum(range(2, x))
+","def compute_range_sum_2_0(x):
+    return sum(range(2, x + 1))
+","assert compute_range_sum_2_0(2) == 2
+assert compute_range_sum_2_0(3) == 5
+assert compute_range_sum_2_0(4) == 9","assert compute_range_sum_2_0(5) == 14
+assert compute_range_sum_2_0(7) == 27
+assert compute_range_sum_2_0(10) == 54
+assert compute_range_sum_2_0(13) == 90"
+greater_equal_36_2,train,greater_equal_36,greater_equal,Return whether the input is at least 36.,"def compute_greater_equal_36_2(x):
+    return x > 36
+","def compute_greater_equal_36_2(x):
+    return x >= 36
+","assert compute_greater_equal_36_2(35) == False
+assert compute_greater_equal_36_2(36) == True
+assert compute_greater_equal_36_2(37) == True","assert compute_greater_equal_36_2(0) == False
+assert compute_greater_equal_36_2(1) == False
+assert compute_greater_equal_36_2(73) == True
+assert compute_greater_equal_36_2(-39) == False"
+remainder_25_0,train,remainder_25,remainder,Return the remainder after dividing the input by 25.,"def compute_remainder_25_0(x):
+    return x // 25
+","def compute_remainder_25_0(x):
+    return x % 25
+","assert compute_remainder_25_0(24) == 24
+assert compute_remainder_25_0(25) == 0
+assert compute_remainder_25_0(26) == 1","assert compute_remainder_25_0(0) == 0
+assert compute_remainder_25_0(1) == 1
+assert compute_remainder_25_0(51) == 1
+assert compute_remainder_25_0(-28) == 22"
+add_19_3,train,add_19,add,Add 19 to the input.,"def compute_add_19_3(x):
+    return x - 19
+","def compute_add_19_3(x):
+    return x + 19
+","assert compute_add_19_3(18) == 37
+assert compute_add_19_3(19) == 38
+assert compute_add_19_3(20) == 39","assert compute_add_19_3(0) == 19
+assert compute_add_19_3(1) == 20
+assert compute_add_19_3(39) == 58
+assert compute_add_19_3(-22) == -3"
+range_sum_45_2,train,range_sum_45,range_sum,"Return the sum of integers from 45 through the input, including both endpoints. Assume the input is at least 45.","def compute_range_sum_45_2(x):
+    return sum(range(45, x))
+","def compute_range_sum_45_2(x):
+    return sum(range(45, x + 1))
+","assert compute_range_sum_45_2(45) == 45
+assert compute_range_sum_45_2(46) == 91
+assert compute_range_sum_45_2(47) == 138","assert compute_range_sum_45_2(48) == 186
+assert compute_range_sum_45_2(50) == 285
+assert compute_range_sum_45_2(53) == 441
+assert compute_range_sum_45_2(56) == 606"
+distance_34_1,train,distance_34,distance,Return the distance between the input and 34.,"def compute_distance_34_1(x):
+    return x - 34
+","def compute_distance_34_1(x):
+    return abs(x - 34)
+","assert compute_distance_34_1(33) == 1
+assert compute_distance_34_1(34) == 0
+assert compute_distance_34_1(35) == 1","assert compute_distance_34_1(0) == 34
+assert compute_distance_34_1(1) == 33
+assert compute_distance_34_1(69) == 35
+assert compute_distance_34_1(-37) == 71"
+distance_56_3,train,distance_56,distance,Return the distance between the input and 56.,"def compute_distance_56_3(x):
+    return x - 56
+","def compute_distance_56_3(x):
+    return abs(x - 56)
+","assert compute_distance_56_3(55) == 1
+assert compute_distance_56_3(56) == 0
+assert compute_distance_56_3(57) == 1","assert compute_distance_56_3(0) == 56
+assert compute_distance_56_3(1) == 55
+assert compute_distance_56_3(113) == 57
+assert compute_distance_56_3(-59) == 115"
+add_39_0,train,add_39,add,Add 39 to the input.,"def compute_add_39_0(x):
+    return x - 39
+","def compute_add_39_0(x):
+    return x + 39
+","assert compute_add_39_0(38) == 77
+assert compute_add_39_0(39) == 78
+assert compute_add_39_0(40) == 79","assert compute_add_39_0(0) == 39
+assert compute_add_39_0(1) == 40
+assert compute_add_39_0(79) == 118
+assert compute_add_39_0(-42) == -3"
+less_equal_46_3,train,less_equal_46,less_equal,Return whether the input is at most 46.,"def compute_less_equal_46_3(x):
+    return x < 46
+","def compute_less_equal_46_3(x):
+    return x <= 46
+","assert compute_less_equal_46_3(45) == True
+assert compute_less_equal_46_3(46) == True
+assert compute_less_equal_46_3(47) == False","assert compute_less_equal_46_3(0) == True
+assert compute_less_equal_46_3(1) == True
+assert compute_less_equal_46_3(93) == False
+assert compute_less_equal_46_3(-49) == True"
+minimum_32_0,train,minimum_32,minimum,Return the smaller of the input and 32.,"def compute_minimum_32_0(x):
+    return max(x, 32)
+","def compute_minimum_32_0(x):
+    return min(x, 32)
+","assert compute_minimum_32_0(31) == 31
+assert compute_minimum_32_0(32) == 32
+assert compute_minimum_32_0(33) == 32","assert compute_minimum_32_0(0) == 0
+assert compute_minimum_32_0(1) == 1
+assert compute_minimum_32_0(65) == 32
+assert compute_minimum_32_0(-35) == -35"
+greater_equal_28_0,train,greater_equal_28,greater_equal,Return whether the input is at least 28.,"def compute_greater_equal_28_0(x):
+    return x > 28
+","def compute_greater_equal_28_0(x):
+    return x >= 28
+","assert compute_greater_equal_28_0(27) == False
+assert compute_greater_equal_28_0(28) == True
+assert compute_greater_equal_28_0(29) == True","assert compute_greater_equal_28_0(0) == False
+assert compute_greater_equal_28_0(1) == False
+assert compute_greater_equal_28_0(57) == True
+assert compute_greater_equal_28_0(-31) == False"
+less_51_4,train,less_51,less,Return whether the input is less than 51.,"def compute_less_51_4(x):
+    return x <= 51
+","def compute_less_51_4(x):
+    return x < 51
+","assert compute_less_51_4(50) == True
+assert compute_less_51_4(51) == False
+assert compute_less_51_4(52) == False","assert compute_less_51_4(0) == True
+assert compute_less_51_4(1) == True
+assert compute_less_51_4(103) == False
+assert compute_less_51_4(-54) == True"
+greater_equal_13_0,train,greater_equal_13,greater_equal,Return whether the input is at least 13.,"def compute_greater_equal_13_0(x):
+    return x > 13
+","def compute_greater_equal_13_0(x):
+    return x >= 13
+","assert compute_greater_equal_13_0(12) == False
+assert compute_greater_equal_13_0(13) == True
+assert compute_greater_equal_13_0(14) == True","assert compute_greater_equal_13_0(0) == False
+assert compute_greater_equal_13_0(1) == False
+assert compute_greater_equal_13_0(27) == True
+assert compute_greater_equal_13_0(-16) == False"
+less_04_4,train,less_04,less,Return whether the input is less than 4.,"def compute_less_4_4(x):
+    return x <= 4
+","def compute_less_4_4(x):
+    return x < 4
+","assert compute_less_4_4(3) == True
+assert compute_less_4_4(4) == False
+assert compute_less_4_4(5) == False","assert compute_less_4_4(0) == True
+assert compute_less_4_4(1) == True
+assert compute_less_4_4(9) == False
+assert compute_less_4_4(-7) == True"
+floor_divide_30_2,train,floor_divide_30,floor_divide,"Return the input divided by 30, rounded down.","def compute_floor_divide_30_2(x):
+    return x % 30
+","def compute_floor_divide_30_2(x):
+    return x // 30
+","assert compute_floor_divide_30_2(29) == 0
+assert compute_floor_divide_30_2(30) == 1
+assert compute_floor_divide_30_2(31) == 1","assert compute_floor_divide_30_2(0) == 0
+assert compute_floor_divide_30_2(1) == 0
+assert compute_floor_divide_30_2(61) == 2
+assert compute_floor_divide_30_2(-33) == -2"
+less_11_4,train,less_11,less,Return whether the input is less than 11.,"def compute_less_11_4(x):
+    return x <= 11
+","def compute_less_11_4(x):
+    return x < 11
+","assert compute_less_11_4(10) == True
+assert compute_less_11_4(11) == False
+assert compute_less_11_4(12) == False","assert compute_less_11_4(0) == True
+assert compute_less_11_4(1) == True
+assert compute_less_11_4(23) == False
+assert compute_less_11_4(-14) == True"
+maximum_46_2,train,maximum_46,maximum,Return the larger of the input and 46.,"def compute_maximum_46_2(x):
+    return min(x, 46)
+","def compute_maximum_46_2(x):
+    return max(x, 46)
+","assert compute_maximum_46_2(45) == 46
+assert compute_maximum_46_2(46) == 46
+assert compute_maximum_46_2(47) == 47","assert compute_maximum_46_2(0) == 46
+assert compute_maximum_46_2(1) == 46
+assert compute_maximum_46_2(93) == 93
+assert compute_maximum_46_2(-49) == 46"
+greater_26_2,train,greater_26,greater,Return whether the input is greater than 26.,"def compute_greater_26_2(x):
+    return x >= 26
+","def compute_greater_26_2(x):
+    return x > 26
+","assert compute_greater_26_2(25) == False
+assert compute_greater_26_2(26) == False
+assert compute_greater_26_2(27) == True","assert compute_greater_26_2(0) == False
+assert compute_greater_26_2(1) == False
+assert compute_greater_26_2(53) == True
+assert compute_greater_26_2(-29) == False"
+floor_divide_35_2,train,floor_divide_35,floor_divide,"Return the input divided by 35, rounded down.","def compute_floor_divide_35_2(x):
+    return x % 35
+","def compute_floor_divide_35_2(x):
+    return x // 35
+","assert compute_floor_divide_35_2(34) == 0
+assert compute_floor_divide_35_2(35) == 1
+assert compute_floor_divide_35_2(36) == 1","assert compute_floor_divide_35_2(0) == 0
+assert compute_floor_divide_35_2(1) == 0
+assert compute_floor_divide_35_2(71) == 2
+assert compute_floor_divide_35_2(-38) == -2"
+range_sum_57_2,train,range_sum_57,range_sum,"Return the sum of integers from 57 through the input, including both endpoints. Assume the input is at least 57.","def compute_range_sum_57_2(x):
+    return sum(range(57, x))
+","def compute_range_sum_57_2(x):
+    return sum(range(57, x + 1))
+","assert compute_range_sum_57_2(57) == 57
+assert compute_range_sum_57_2(58) == 115
+assert compute_range_sum_57_2(59) == 174","assert compute_range_sum_57_2(60) == 234
+assert compute_range_sum_57_2(62) == 357
+assert compute_range_sum_57_2(65) == 549
+assert compute_range_sum_57_2(68) == 750"
+greater_52_3,train,greater_52,greater,Return whether the input is greater than 52.,"def compute_greater_52_3(x):
+    return x >= 52
+","def compute_greater_52_3(x):
+    return x > 52
+","assert compute_greater_52_3(51) == False
+assert compute_greater_52_3(52) == False
+assert compute_greater_52_3(53) == True","assert compute_greater_52_3(0) == False
+assert compute_greater_52_3(1) == False
+assert compute_greater_52_3(105) == True
+assert compute_greater_52_3(-55) == False"
+less_47_3,train,less_47,less,Return whether the input is less than 47.,"def compute_less_47_3(x):
+    return x <= 47
+","def compute_less_47_3(x):
+    return x < 47
+","assert compute_less_47_3(46) == True
+assert compute_less_47_3(47) == False
+assert compute_less_47_3(48) == False","assert compute_less_47_3(0) == True
+assert compute_less_47_3(1) == True
+assert compute_less_47_3(95) == False
+assert compute_less_47_3(-50) == True"
+less_23_0,train,less_23,less,Return whether the input is less than 23.,"def compute_less_23_0(x):
+    return x <= 23
+","def compute_less_23_0(x):
+    return x < 23
+","assert compute_less_23_0(22) == True
+assert compute_less_23_0(23) == False
+assert compute_less_23_0(24) == False","assert compute_less_23_0(0) == True
+assert compute_less_23_0(1) == True
+assert compute_less_23_0(47) == False
+assert compute_less_23_0(-26) == True"
+floor_divide_36_0,train,floor_divide_36,floor_divide,"Return the input divided by 36, rounded down.","def compute_floor_divide_36_0(x):
+    return x % 36
+","def compute_floor_divide_36_0(x):
+    return x // 36
+","assert compute_floor_divide_36_0(35) == 0
+assert compute_floor_divide_36_0(36) == 1
+assert compute_floor_divide_36_0(37) == 1","assert compute_floor_divide_36_0(0) == 0
+assert compute_floor_divide_36_0(1) == 0
+assert compute_floor_divide_36_0(73) == 2
+assert compute_floor_divide_36_0(-39) == -2"
+minimum_20_2,train,minimum_20,minimum,Return the smaller of the input and 20.,"def compute_minimum_20_2(x):
+    return max(x, 20)
+","def compute_minimum_20_2(x):
+    return min(x, 20)
+","assert compute_minimum_20_2(19) == 19
+assert compute_minimum_20_2(20) == 20
+assert compute_minimum_20_2(21) == 20","assert compute_minimum_20_2(0) == 0
+assert compute_minimum_20_2(1) == 1
+assert compute_minimum_20_2(41) == 20
+assert compute_minimum_20_2(-23) == -23"
+multiple_22_2,train,multiple_22,multiple,Return whether the input is divisible by 22.,"def compute_multiple_22_2(x):
+    return x % 22 != 0
+","def compute_multiple_22_2(x):
+    return x % 22 == 0
+","assert compute_multiple_22_2(21) == False
+assert compute_multiple_22_2(22) == True
+assert compute_multiple_22_2(23) == False","assert compute_multiple_22_2(0) == True
+assert compute_multiple_22_2(1) == False
+assert compute_multiple_22_2(45) == False
+assert compute_multiple_22_2(-25) == False"
+equals_37_0,train,equals_37,equals,Return whether the input equals 37.,"def compute_equals_37_0(x):
+    return x != 37
+","def compute_equals_37_0(x):
+    return x == 37
+","assert compute_equals_37_0(36) == False
+assert compute_equals_37_0(37) == True
+assert compute_equals_37_0(38) == False","assert compute_equals_37_0(0) == False
+assert compute_equals_37_0(1) == False
+assert compute_equals_37_0(75) == False
+assert compute_equals_37_0(-40) == False"
+multiply_11_3,train,multiply_11,multiply,Multiply the input by 11.,"def compute_multiply_11_3(x):
+    return x + 11
+","def compute_multiply_11_3(x):
+    return x * 11
+","assert compute_multiply_11_3(10) == 110
+assert compute_multiply_11_3(11) == 121
+assert compute_multiply_11_3(12) == 132","assert compute_multiply_11_3(0) == 0
+assert compute_multiply_11_3(1) == 11
+assert compute_multiply_11_3(23) == 253
+assert compute_multiply_11_3(-14) == -154"
+floor_divide_18_3,train,floor_divide_18,floor_divide,"Return the input divided by 18, rounded down.","def compute_floor_divide_18_3(x):
+    return x % 18
+","def compute_floor_divide_18_3(x):
+    return x // 18
+","assert compute_floor_divide_18_3(17) == 0
+assert compute_floor_divide_18_3(18) == 1
+assert compute_floor_divide_18_3(19) == 1","assert compute_floor_divide_18_3(0) == 0
+assert compute_floor_divide_18_3(1) == 0
+assert compute_floor_divide_18_3(37) == 2
+assert compute_floor_divide_18_3(-21) == -2"
+subtract_52_0,train,subtract_52,subtract,Subtract 52 from the input.,"def compute_subtract_52_0(x):
+    return x + 52
+","def compute_subtract_52_0(x):
+    return x - 52
+","assert compute_subtract_52_0(51) == -1
+assert compute_subtract_52_0(52) == 0
+assert compute_subtract_52_0(53) == 1","assert compute_subtract_52_0(0) == -52
+assert compute_subtract_52_0(1) == -51
+assert compute_subtract_52_0(105) == 53
+assert compute_subtract_52_0(-55) == -107"
+distance_42_0,train,distance_42,distance,Return the distance between the input and 42.,"def compute_distance_42_0(x):
+    return x - 42
+","def compute_distance_42_0(x):
+    return abs(x - 42)
+","assert compute_distance_42_0(41) == 1
+assert compute_distance_42_0(42) == 0
+assert compute_distance_42_0(43) == 1","assert compute_distance_42_0(0) == 42
+assert compute_distance_42_0(1) == 41
+assert compute_distance_42_0(85) == 43
+assert compute_distance_42_0(-45) == 87"
+maximum_22_2,train,maximum_22,maximum,Return the larger of the input and 22.,"def compute_maximum_22_2(x):
+    return min(x, 22)
+","def compute_maximum_22_2(x):
+    return max(x, 22)
+","assert compute_maximum_22_2(21) == 22
+assert compute_maximum_22_2(22) == 22
+assert compute_maximum_22_2(23) == 23","assert compute_maximum_22_2(0) == 22
+assert compute_maximum_22_2(1) == 22
+assert compute_maximum_22_2(45) == 45
+assert compute_maximum_22_2(-25) == 22"
+multiply_31_3,train,multiply_31,multiply,Multiply the input by 31.,"def compute_multiply_31_3(x):
+    return x + 31
+","def compute_multiply_31_3(x):
+    return x * 31
+","assert compute_multiply_31_3(30) == 930
+assert compute_multiply_31_3(31) == 961
+assert compute_multiply_31_3(32) == 992","assert compute_multiply_31_3(0) == 0
+assert compute_multiply_31_3(1) == 31
+assert compute_multiply_31_3(63) == 1953
+assert compute_multiply_31_3(-34) == -1054"
+maximum_47_3,train,maximum_47,maximum,Return the larger of the input and 47.,"def compute_maximum_47_3(x):
+    return min(x, 47)
+","def compute_maximum_47_3(x):
+    return max(x, 47)
+","assert compute_maximum_47_3(46) == 47
+assert compute_maximum_47_3(47) == 47
+assert compute_maximum_47_3(48) == 48","assert compute_maximum_47_3(0) == 47
+assert compute_maximum_47_3(1) == 47
+assert compute_maximum_47_3(95) == 95
+assert compute_maximum_47_3(-50) == 47"
+multiply_20_0,train,multiply_20,multiply,Multiply the input by 20.,"def compute_multiply_20_0(x):
+    return x + 20
+","def compute_multiply_20_0(x):
+    return x * 20
+","assert compute_multiply_20_0(19) == 380
+assert compute_multiply_20_0(20) == 400
+assert compute_multiply_20_0(21) == 420","assert compute_multiply_20_0(0) == 0
+assert compute_multiply_20_0(1) == 20
+assert compute_multiply_20_0(41) == 820
+assert compute_multiply_20_0(-23) == -460"
+add_09_2,train,add_09,add,Add 9 to the input.,"def compute_add_9_2(x):
+    return x - 9
+","def compute_add_9_2(x):
+    return x + 9
+","assert compute_add_9_2(8) == 17
+assert compute_add_9_2(9) == 18
+assert compute_add_9_2(10) == 19","assert compute_add_9_2(0) == 9
+assert compute_add_9_2(1) == 10
+assert compute_add_9_2(19) == 28
+assert compute_add_9_2(-12) == -3"
+multiple_50_4,train,multiple_50,multiple,Return whether the input is divisible by 50.,"def compute_multiple_50_4(x):
+    return x % 50 != 0
+","def compute_multiple_50_4(x):
+    return x % 50 == 0
+","assert compute_multiple_50_4(49) == False
+assert compute_multiple_50_4(50) == True
+assert compute_multiple_50_4(51) == False","assert compute_multiple_50_4(0) == True
+assert compute_multiple_50_4(1) == False
+assert compute_multiple_50_4(101) == False
+assert compute_multiple_50_4(-53) == False"
+subtract_52_1,train,subtract_52,subtract,Subtract 52 from the input.,"def compute_subtract_52_1(x):
+    return x + 52
+","def compute_subtract_52_1(x):
+    return x - 52
+","assert compute_subtract_52_1(51) == -1
+assert compute_subtract_52_1(52) == 0
+assert compute_subtract_52_1(53) == 1","assert compute_subtract_52_1(0) == -52
+assert compute_subtract_52_1(1) == -51
+assert compute_subtract_52_1(105) == 53
+assert compute_subtract_52_1(-55) == -107"
+add_57_4,train,add_57,add,Add 57 to the input.,"def compute_add_57_4(x):
+    return x - 57
+","def compute_add_57_4(x):
+    return x + 57
+","assert compute_add_57_4(56) == 113
+assert compute_add_57_4(57) == 114
+assert compute_add_57_4(58) == 115","assert compute_add_57_4(0) == 57
+assert compute_add_57_4(1) == 58
+assert compute_add_57_4(115) == 172
+assert compute_add_57_4(-60) == -3"
+range_sum_56_2,train,range_sum_56,range_sum,"Return the sum of integers from 56 through the input, including both endpoints. Assume the input is at least 56.","def compute_range_sum_56_2(x):
+    return sum(range(56, x))
+","def compute_range_sum_56_2(x):
+    return sum(range(56, x + 1))
+","assert compute_range_sum_56_2(56) == 56
+assert compute_range_sum_56_2(57) == 113
+assert compute_range_sum_56_2(58) == 171","assert compute_range_sum_56_2(59) == 230
+assert compute_range_sum_56_2(61) == 351
+assert compute_range_sum_56_2(64) == 540
+assert compute_range_sum_56_2(67) == 738"
+less_46_0,train,less_46,less,Return whether the input is less than 46.,"def compute_less_46_0(x):
+    return x <= 46
+","def compute_less_46_0(x):
+    return x < 46
+","assert compute_less_46_0(45) == True
+assert compute_less_46_0(46) == False
+assert compute_less_46_0(47) == False","assert compute_less_46_0(0) == True
+assert compute_less_46_0(1) == True
+assert compute_less_46_0(93) == False
+assert compute_less_46_0(-49) == True"
+floor_divide_35_0,train,floor_divide_35,floor_divide,"Return the input divided by 35, rounded down.","def compute_floor_divide_35_0(x):
+    return x % 35
+","def compute_floor_divide_35_0(x):
+    return x // 35
+","assert compute_floor_divide_35_0(34) == 0
+assert compute_floor_divide_35_0(35) == 1
+assert compute_floor_divide_35_0(36) == 1","assert compute_floor_divide_35_0(0) == 0
+assert compute_floor_divide_35_0(1) == 0
+assert compute_floor_divide_35_0(71) == 2
+assert compute_floor_divide_35_0(-38) == -2"
+multiple_38_4,train,multiple_38,multiple,Return whether the input is divisible by 38.,"def compute_multiple_38_4(x):
+    return x % 38 != 0
+","def compute_multiple_38_4(x):
+    return x % 38 == 0
+","assert compute_multiple_38_4(37) == False
+assert compute_multiple_38_4(38) == True
+assert compute_multiple_38_4(39) == False","assert compute_multiple_38_4(0) == True
+assert compute_multiple_38_4(1) == False
+assert compute_multiple_38_4(77) == False
+assert compute_multiple_38_4(-41) == False"
+less_equal_04_3,train,less_equal_04,less_equal,Return whether the input is at most 4.,"def compute_less_equal_4_3(x):
+    return x < 4
+","def compute_less_equal_4_3(x):
+    return x <= 4
+","assert compute_less_equal_4_3(3) == True
+assert compute_less_equal_4_3(4) == True
+assert compute_less_equal_4_3(5) == False","assert compute_less_equal_4_3(0) == True
+assert compute_less_equal_4_3(1) == True
+assert compute_less_equal_4_3(9) == False
+assert compute_less_equal_4_3(-7) == True"
+add_13_2,train,add_13,add,Add 13 to the input.,"def compute_add_13_2(x):
+    return x - 13
+","def compute_add_13_2(x):
+    return x + 13
+","assert compute_add_13_2(12) == 25
+assert compute_add_13_2(13) == 26
+assert compute_add_13_2(14) == 27","assert compute_add_13_2(0) == 13
+assert compute_add_13_2(1) == 14
+assert compute_add_13_2(27) == 40
+assert compute_add_13_2(-16) == -3"
+floor_divide_10_0,train,floor_divide_10,floor_divide,"Return the input divided by 10, rounded down.","def compute_floor_divide_10_0(x):
+    return x % 10
+","def compute_floor_divide_10_0(x):
+    return x // 10
+","assert compute_floor_divide_10_0(9) == 0
+assert compute_floor_divide_10_0(10) == 1
+assert compute_floor_divide_10_0(11) == 1","assert compute_floor_divide_10_0(0) == 0
+assert compute_floor_divide_10_0(1) == 0
+assert compute_floor_divide_10_0(21) == 2
+assert compute_floor_divide_10_0(-13) == -2"
+remainder_42_0,train,remainder_42,remainder,Return the remainder after dividing the input by 42.,"def compute_remainder_42_0(x):
+    return x // 42
+","def compute_remainder_42_0(x):
+    return x % 42
+","assert compute_remainder_42_0(41) == 41
+assert compute_remainder_42_0(42) == 0
+assert compute_remainder_42_0(43) == 1","assert compute_remainder_42_0(0) == 0
+assert compute_remainder_42_0(1) == 1
+assert compute_remainder_42_0(85) == 1
+assert compute_remainder_42_0(-45) == 39"
+remainder_22_1,train,remainder_22,remainder,Return the remainder after dividing the input by 22.,"def compute_remainder_22_1(x):
+    return x // 22
+","def compute_remainder_22_1(x):
+    return x % 22
+","assert compute_remainder_22_1(21) == 21
+assert compute_remainder_22_1(22) == 0
+assert compute_remainder_22_1(23) == 1","assert compute_remainder_22_1(0) == 0
+assert compute_remainder_22_1(1) == 1
+assert compute_remainder_22_1(45) == 1
+assert compute_remainder_22_1(-25) == 19"
+floor_divide_02_4,train,floor_divide_02,floor_divide,"Return the input divided by 2, rounded down.","def compute_floor_divide_2_4(x):
+    return x % 2
+","def compute_floor_divide_2_4(x):
+    return x // 2
+","assert compute_floor_divide_2_4(1) == 0
+assert compute_floor_divide_2_4(2) == 1
+assert compute_floor_divide_2_4(3) == 1","assert compute_floor_divide_2_4(0) == 0
+assert compute_floor_divide_2_4(1) == 0
+assert compute_floor_divide_2_4(5) == 2
+assert compute_floor_divide_2_4(-5) == -3"
+greater_equal_52_4,train,greater_equal_52,greater_equal,Return whether the input is at least 52.,"def compute_greater_equal_52_4(x):
+    return x > 52
+","def compute_greater_equal_52_4(x):
+    return x >= 52
+","assert compute_greater_equal_52_4(51) == False
+assert compute_greater_equal_52_4(52) == True
+assert compute_greater_equal_52_4(53) == True","assert compute_greater_equal_52_4(0) == False
+assert compute_greater_equal_52_4(1) == False
+assert compute_greater_equal_52_4(105) == True
+assert compute_greater_equal_52_4(-55) == False"
+less_05_0,train,less_05,less,Return whether the input is less than 5.,"def compute_less_5_0(x):
+    return x <= 5
+","def compute_less_5_0(x):
+    return x < 5
+","assert compute_less_5_0(4) == True
+assert compute_less_5_0(5) == False
+assert compute_less_5_0(6) == False","assert compute_less_5_0(0) == True
+assert compute_less_5_0(1) == True
+assert compute_less_5_0(11) == False
+assert compute_less_5_0(-8) == True"
+minimum_28_2,train,minimum_28,minimum,Return the smaller of the input and 28.,"def compute_minimum_28_2(x):
+    return max(x, 28)
+","def compute_minimum_28_2(x):
+    return min(x, 28)
+","assert compute_minimum_28_2(27) == 27
+assert compute_minimum_28_2(28) == 28
+assert compute_minimum_28_2(29) == 28","assert compute_minimum_28_2(0) == 0
+assert compute_minimum_28_2(1) == 1
+assert compute_minimum_28_2(57) == 28
+assert compute_minimum_28_2(-31) == -31"
+multiply_32_1,train,multiply_32,multiply,Multiply the input by 32.,"def compute_multiply_32_1(x):
+    return x + 32
+","def compute_multiply_32_1(x):
+    return x * 32
+","assert compute_multiply_32_1(31) == 992
+assert compute_multiply_32_1(32) == 1024
+assert compute_multiply_32_1(33) == 1056","assert compute_multiply_32_1(0) == 0
+assert compute_multiply_32_1(1) == 32
+assert compute_multiply_32_1(65) == 2080
+assert compute_multiply_32_1(-35) == -1120"
+minimum_04_0,train,minimum_04,minimum,Return the smaller of the input and 4.,"def compute_minimum_4_0(x):
+    return max(x, 4)
+","def compute_minimum_4_0(x):
+    return min(x, 4)
+","assert compute_minimum_4_0(3) == 3
+assert compute_minimum_4_0(4) == 4
+assert compute_minimum_4_0(5) == 4","assert compute_minimum_4_0(0) == 0
+assert compute_minimum_4_0(1) == 1
+assert compute_minimum_4_0(9) == 4
+assert compute_minimum_4_0(-7) == -7"
+add_48_3,train,add_48,add,Add 48 to the input.,"def compute_add_48_3(x):
+    return x - 48
+","def compute_add_48_3(x):
+    return x + 48
+","assert compute_add_48_3(47) == 95
+assert compute_add_48_3(48) == 96
+assert compute_add_48_3(49) == 97","assert compute_add_48_3(0) == 48
+assert compute_add_48_3(1) == 49
+assert compute_add_48_3(97) == 145
+assert compute_add_48_3(-51) == -3"
+less_equal_05_0,train,less_equal_05,less_equal,Return whether the input is at most 5.,"def compute_less_equal_5_0(x):
+    return x < 5
+","def compute_less_equal_5_0(x):
+    return x <= 5
+","assert compute_less_equal_5_0(4) == True
+assert compute_less_equal_5_0(5) == True
+assert compute_less_equal_5_0(6) == False","assert compute_less_equal_5_0(0) == True
+assert compute_less_equal_5_0(1) == True
+assert compute_less_equal_5_0(11) == False
+assert compute_less_equal_5_0(-8) == True"
+maximum_47_4,train,maximum_47,maximum,Return the larger of the input and 47.,"def compute_maximum_47_4(x):
+    return min(x, 47)
+","def compute_maximum_47_4(x):
+    return max(x, 47)
+","assert compute_maximum_47_4(46) == 47
+assert compute_maximum_47_4(47) == 47
+assert compute_maximum_47_4(48) == 48","assert compute_maximum_47_4(0) == 47
+assert compute_maximum_47_4(1) == 47
+assert compute_maximum_47_4(95) == 95
+assert compute_maximum_47_4(-50) == 47"
+minimum_22_4,train,minimum_22,minimum,Return the smaller of the input and 22.,"def compute_minimum_22_4(x):
+    return max(x, 22)
+","def compute_minimum_22_4(x):
+    return min(x, 22)
+","assert compute_minimum_22_4(21) == 21
+assert compute_minimum_22_4(22) == 22
+assert compute_minimum_22_4(23) == 22","assert compute_minimum_22_4(0) == 0
+assert compute_minimum_22_4(1) == 1
+assert compute_minimum_22_4(45) == 22
+assert compute_minimum_22_4(-25) == -25"
+minimum_43_1,train,minimum_43,minimum,Return the smaller of the input and 43.,"def compute_minimum_43_1(x):
+    return max(x, 43)
+","def compute_minimum_43_1(x):
+    return min(x, 43)
+","assert compute_minimum_43_1(42) == 42
+assert compute_minimum_43_1(43) == 43
+assert compute_minimum_43_1(44) == 43","assert compute_minimum_43_1(0) == 0
+assert compute_minimum_43_1(1) == 1
+assert compute_minimum_43_1(87) == 43
+assert compute_minimum_43_1(-46) == -46"
+floor_divide_24_0,train,floor_divide_24,floor_divide,"Return the input divided by 24, rounded down.","def compute_floor_divide_24_0(x):
+    return x % 24
+","def compute_floor_divide_24_0(x):
+    return x // 24
+","assert compute_floor_divide_24_0(23) == 0
+assert compute_floor_divide_24_0(24) == 1
+assert compute_floor_divide_24_0(25) == 1","assert compute_floor_divide_24_0(0) == 0
+assert compute_floor_divide_24_0(1) == 0
+assert compute_floor_divide_24_0(49) == 2
+assert compute_floor_divide_24_0(-27) == -2"
+multiply_53_0,train,multiply_53,multiply,Multiply the input by 53.,"def compute_multiply_53_0(x):
+    return x + 53
+","def compute_multiply_53_0(x):
+    return x * 53
+","assert compute_multiply_53_0(52) == 2756
+assert compute_multiply_53_0(53) == 2809
+assert compute_multiply_53_0(54) == 2862","assert compute_multiply_53_0(0) == 0
+assert compute_multiply_53_0(1) == 53
+assert compute_multiply_53_0(107) == 5671
+assert compute_multiply_53_0(-56) == -2968"
+distance_04_3,train,distance_04,distance,Return the distance between the input and 4.,"def compute_distance_4_3(x):
+    return x - 4
+","def compute_distance_4_3(x):
+    return abs(x - 4)
+","assert compute_distance_4_3(3) == 1
+assert compute_distance_4_3(4) == 0
+assert compute_distance_4_3(5) == 1","assert compute_distance_4_3(0) == 4
+assert compute_distance_4_3(1) == 3
+assert compute_distance_4_3(9) == 5
+assert compute_distance_4_3(-7) == 11"
+multiple_46_2,train,multiple_46,multiple,Return whether the input is divisible by 46.,"def compute_multiple_46_2(x):
+    return x % 46 != 0
+","def compute_multiple_46_2(x):
+    return x % 46 == 0
+","assert compute_multiple_46_2(45) == False
+assert compute_multiple_46_2(46) == True
+assert compute_multiple_46_2(47) == False","assert compute_multiple_46_2(0) == True
+assert compute_multiple_46_2(1) == False
+assert compute_multiple_46_2(93) == False
+assert compute_multiple_46_2(-49) == False"
+maximum_24_3,train,maximum_24,maximum,Return the larger of the input and 24.,"def compute_maximum_24_3(x):
+    return min(x, 24)
+","def compute_maximum_24_3(x):
+    return max(x, 24)
+","assert compute_maximum_24_3(23) == 24
+assert compute_maximum_24_3(24) == 24
+assert compute_maximum_24_3(25) == 25","assert compute_maximum_24_3(0) == 24
+assert compute_maximum_24_3(1) == 24
+assert compute_maximum_24_3(49) == 49
+assert compute_maximum_24_3(-27) == 24"
+less_55_2,train,less_55,less,Return whether the input is less than 55.,"def compute_less_55_2(x):
+    return x <= 55
+","def compute_less_55_2(x):
+    return x < 55
+","assert compute_less_55_2(54) == True
+assert compute_less_55_2(55) == False
+assert compute_less_55_2(56) == False","assert compute_less_55_2(0) == True
+assert compute_less_55_2(1) == True
+assert compute_less_55_2(111) == False
+assert compute_less_55_2(-58) == True"
+subtract_38_0,train,subtract_38,subtract,Subtract 38 from the input.,"def compute_subtract_38_0(x):
+    return x + 38
+","def compute_subtract_38_0(x):
+    return x - 38
+","assert compute_subtract_38_0(37) == -1
+assert compute_subtract_38_0(38) == 0
+assert compute_subtract_38_0(39) == 1","assert compute_subtract_38_0(0) == -38
+assert compute_subtract_38_0(1) == -37
+assert compute_subtract_38_0(77) == 39
+assert compute_subtract_38_0(-41) == -79"
+distance_26_2,train,distance_26,distance,Return the distance between the input and 26.,"def compute_distance_26_2(x):
+    return x - 26
+","def compute_distance_26_2(x):
+    return abs(x - 26)
+","assert compute_distance_26_2(25) == 1
+assert compute_distance_26_2(26) == 0
+assert compute_distance_26_2(27) == 1","assert compute_distance_26_2(0) == 26
+assert compute_distance_26_2(1) == 25
+assert compute_distance_26_2(53) == 27
+assert compute_distance_26_2(-29) == 55"
+greater_equal_29_0,train,greater_equal_29,greater_equal,Return whether the input is at least 29.,"def compute_greater_equal_29_0(x):
+    return x > 29
+","def compute_greater_equal_29_0(x):
+    return x >= 29
+","assert compute_greater_equal_29_0(28) == False
+assert compute_greater_equal_29_0(29) == True
+assert compute_greater_equal_29_0(30) == True","assert compute_greater_equal_29_0(0) == False
+assert compute_greater_equal_29_0(1) == False
+assert compute_greater_equal_29_0(59) == True
+assert compute_greater_equal_29_0(-32) == False"
+minimum_13_4,train,minimum_13,minimum,Return the smaller of the input and 13.,"def compute_minimum_13_4(x):
+    return max(x, 13)
+","def compute_minimum_13_4(x):
+    return min(x, 13)
+","assert compute_minimum_13_4(12) == 12
+assert compute_minimum_13_4(13) == 13
+assert compute_minimum_13_4(14) == 13","assert compute_minimum_13_4(0) == 0
+assert compute_minimum_13_4(1) == 1
+assert compute_minimum_13_4(27) == 13
+assert compute_minimum_13_4(-16) == -16"
+add_38_0,train,add_38,add,Add 38 to the input.,"def compute_add_38_0(x):
+    return x - 38
+","def compute_add_38_0(x):
+    return x + 38
+","assert compute_add_38_0(37) == 75
+assert compute_add_38_0(38) == 76
+assert compute_add_38_0(39) == 77","assert compute_add_38_0(0) == 38
+assert compute_add_38_0(1) == 39
+assert compute_add_38_0(77) == 115
+assert compute_add_38_0(-41) == -3"
+add_57_2,train,add_57,add,Add 57 to the input.,"def compute_add_57_2(x):
+    return x - 57
+","def compute_add_57_2(x):
+    return x + 57
+","assert compute_add_57_2(56) == 113
+assert compute_add_57_2(57) == 114
+assert compute_add_57_2(58) == 115","assert compute_add_57_2(0) == 57
+assert compute_add_57_2(1) == 58
+assert compute_add_57_2(115) == 172
+assert compute_add_57_2(-60) == -3"
+add_40_0,train,add_40,add,Add 40 to the input.,"def compute_add_40_0(x):
+    return x - 40
+","def compute_add_40_0(x):
+    return x + 40
+","assert compute_add_40_0(39) == 79
+assert compute_add_40_0(40) == 80
+assert compute_add_40_0(41) == 81","assert compute_add_40_0(0) == 40
+assert compute_add_40_0(1) == 41
+assert compute_add_40_0(81) == 121
+assert compute_add_40_0(-43) == -3"
+remainder_43_2,train,remainder_43,remainder,Return the remainder after dividing the input by 43.,"def compute_remainder_43_2(x):
+    return x // 43
+","def compute_remainder_43_2(x):
+    return x % 43
+","assert compute_remainder_43_2(42) == 42
+assert compute_remainder_43_2(43) == 0
+assert compute_remainder_43_2(44) == 1","assert compute_remainder_43_2(0) == 0
+assert compute_remainder_43_2(1) == 1
+assert compute_remainder_43_2(87) == 1
+assert compute_remainder_43_2(-46) == 40"
+range_sum_47_0,train,range_sum_47,range_sum,"Return the sum of integers from 47 through the input, including both endpoints. Assume the input is at least 47.","def compute_range_sum_47_0(x):
+    return sum(range(47, x))
+","def compute_range_sum_47_0(x):
+    return sum(range(47, x + 1))
+","assert compute_range_sum_47_0(47) == 47
+assert compute_range_sum_47_0(48) == 95
+assert compute_range_sum_47_0(49) == 144","assert compute_range_sum_47_0(50) == 194
+assert compute_range_sum_47_0(52) == 297
+assert compute_range_sum_47_0(55) == 459
+assert compute_range_sum_47_0(58) == 630"
+greater_37_2,train,greater_37,greater,Return whether the input is greater than 37.,"def compute_greater_37_2(x):
+    return x >= 37
+","def compute_greater_37_2(x):
+    return x > 37
+","assert compute_greater_37_2(36) == False
+assert compute_greater_37_2(37) == False
+assert compute_greater_37_2(38) == True","assert compute_greater_37_2(0) == False
+assert compute_greater_37_2(1) == False
+assert compute_greater_37_2(75) == True
+assert compute_greater_37_2(-40) == False"
+minimum_14_1,validation,minimum_14,minimum,Return the smaller of the input and 14.,"def compute_minimum_14_1(x):
+    return max(x, 14)
+","def compute_minimum_14_1(x):
+    return min(x, 14)
+","assert compute_minimum_14_1(13) == 13
+assert compute_minimum_14_1(14) == 14
+assert compute_minimum_14_1(15) == 14","assert compute_minimum_14_1(0) == 0
+assert compute_minimum_14_1(1) == 1
+assert compute_minimum_14_1(29) == 14
+assert compute_minimum_14_1(-17) == -17"
+greater_15_2,validation,greater_15,greater,Return whether the input is greater than 15.,"def compute_greater_15_2(x):
+    return x >= 15
+","def compute_greater_15_2(x):
+    return x > 15
+","assert compute_greater_15_2(14) == False
+assert compute_greater_15_2(15) == False
+assert compute_greater_15_2(16) == True","assert compute_greater_15_2(0) == False
+assert compute_greater_15_2(1) == False
+assert compute_greater_15_2(31) == True
+assert compute_greater_15_2(-18) == False"
+subtract_14_0,validation,subtract_14,subtract,Subtract 14 from the input.,"def compute_subtract_14_0(x):
+    return x + 14
+","def compute_subtract_14_0(x):
+    return x - 14
+","assert compute_subtract_14_0(13) == -1
+assert compute_subtract_14_0(14) == 0
+assert compute_subtract_14_0(15) == 1","assert compute_subtract_14_0(0) == -14
+assert compute_subtract_14_0(1) == -13
+assert compute_subtract_14_0(29) == 15
+assert compute_subtract_14_0(-17) == -31"
+less_equal_58_1,validation,less_equal_58,less_equal,Return whether the input is at most 58.,"def compute_less_equal_58_1(x):
+    return x < 58
+","def compute_less_equal_58_1(x):
+    return x <= 58
+","assert compute_less_equal_58_1(57) == True
+assert compute_less_equal_58_1(58) == True
+assert compute_less_equal_58_1(59) == False","assert compute_less_equal_58_1(0) == True
+assert compute_less_equal_58_1(1) == True
+assert compute_less_equal_58_1(117) == False
+assert compute_less_equal_58_1(-61) == True"
+distance_15_2,validation,distance_15,distance,Return the distance between the input and 15.,"def compute_distance_15_2(x):
+    return x - 15
+","def compute_distance_15_2(x):
+    return abs(x - 15)
+","assert compute_distance_15_2(14) == 1
+assert compute_distance_15_2(15) == 0
+assert compute_distance_15_2(16) == 1","assert compute_distance_15_2(0) == 15
+assert compute_distance_15_2(1) == 14
+assert compute_distance_15_2(31) == 16
+assert compute_distance_15_2(-18) == 33"
+minimum_15_2,validation,minimum_15,minimum,Return the smaller of the input and 15.,"def compute_minimum_15_2(x):
+    return max(x, 15)
+","def compute_minimum_15_2(x):
+    return min(x, 15)
+","assert compute_minimum_15_2(14) == 14
+assert compute_minimum_15_2(15) == 15
+assert compute_minimum_15_2(16) == 15","assert compute_minimum_15_2(0) == 0
+assert compute_minimum_15_2(1) == 1
+assert compute_minimum_15_2(31) == 15
+assert compute_minimum_15_2(-18) == -18"
+greater_equal_60_0,validation,greater_equal_60,greater_equal,Return whether the input is at least 60.,"def compute_greater_equal_60_0(x):
+    return x > 60
+","def compute_greater_equal_60_0(x):
+    return x >= 60
+","assert compute_greater_equal_60_0(59) == False
+assert compute_greater_equal_60_0(60) == True
+assert compute_greater_equal_60_0(61) == True","assert compute_greater_equal_60_0(0) == False
+assert compute_greater_equal_60_0(1) == False
+assert compute_greater_equal_60_0(121) == True
+assert compute_greater_equal_60_0(-63) == False"
+floor_divide_62_2,validation,floor_divide_62,floor_divide,"Return the input divided by 62, rounded down.","def compute_floor_divide_62_2(x):
+    return x % 62
+","def compute_floor_divide_62_2(x):
+    return x // 62
+","assert compute_floor_divide_62_2(61) == 0
+assert compute_floor_divide_62_2(62) == 1
+assert compute_floor_divide_62_2(63) == 1","assert compute_floor_divide_62_2(0) == 0
+assert compute_floor_divide_62_2(1) == 0
+assert compute_floor_divide_62_2(125) == 2
+assert compute_floor_divide_62_2(-65) == -2"
+add_58_2,validation,add_58,add,Add 58 to the input.,"def compute_add_58_2(x):
+    return x - 58
+","def compute_add_58_2(x):
+    return x + 58
+","assert compute_add_58_2(57) == 115
+assert compute_add_58_2(58) == 116
+assert compute_add_58_2(59) == 117","assert compute_add_58_2(0) == 58
+assert compute_add_58_2(1) == 59
+assert compute_add_58_2(117) == 175
+assert compute_add_58_2(-61) == -3"
+distance_62_0,validation,distance_62,distance,Return the distance between the input and 62.,"def compute_distance_62_0(x):
+    return x - 62
+","def compute_distance_62_0(x):
+    return abs(x - 62)
+","assert compute_distance_62_0(61) == 1
+assert compute_distance_62_0(62) == 0
+assert compute_distance_62_0(63) == 1","assert compute_distance_62_0(0) == 62
+assert compute_distance_62_0(1) == 61
+assert compute_distance_62_0(125) == 63
+assert compute_distance_62_0(-65) == 127"
+maximum_59_1,validation,maximum_59,maximum,Return the larger of the input and 59.,"def compute_maximum_59_1(x):
+    return min(x, 59)
+","def compute_maximum_59_1(x):
+    return max(x, 59)
+","assert compute_maximum_59_1(58) == 59
+assert compute_maximum_59_1(59) == 59
+assert compute_maximum_59_1(60) == 60","assert compute_maximum_59_1(0) == 59
+assert compute_maximum_59_1(1) == 59
+assert compute_maximum_59_1(119) == 119
+assert compute_maximum_59_1(-62) == 59"
+remainder_62_0,validation,remainder_62,remainder,Return the remainder after dividing the input by 62.,"def compute_remainder_62_0(x):
+    return x // 62
+","def compute_remainder_62_0(x):
+    return x % 62
+","assert compute_remainder_62_0(61) == 61
+assert compute_remainder_62_0(62) == 0
+assert compute_remainder_62_0(63) == 1","assert compute_remainder_62_0(0) == 0
+assert compute_remainder_62_0(1) == 1
+assert compute_remainder_62_0(125) == 1
+assert compute_remainder_62_0(-65) == 59"
+remainder_15_0,validation,remainder_15,remainder,Return the remainder after dividing the input by 15.,"def compute_remainder_15_0(x):
+    return x // 15
+","def compute_remainder_15_0(x):
+    return x % 15
+","assert compute_remainder_15_0(14) == 14
+assert compute_remainder_15_0(15) == 0
+assert compute_remainder_15_0(16) == 1","assert compute_remainder_15_0(0) == 0
+assert compute_remainder_15_0(1) == 1
+assert compute_remainder_15_0(31) == 1
+assert compute_remainder_15_0(-18) == 12"
+greater_14_3,validation,greater_14,greater,Return whether the input is greater than 14.,"def compute_greater_14_3(x):
+    return x >= 14
+","def compute_greater_14_3(x):
+    return x > 14
+","assert compute_greater_14_3(13) == False
+assert compute_greater_14_3(14) == False
+assert compute_greater_14_3(15) == True","assert compute_greater_14_3(0) == False
+assert compute_greater_14_3(1) == False
+assert compute_greater_14_3(29) == True
+assert compute_greater_14_3(-17) == False"
+range_sum_61_4,validation,range_sum_61,range_sum,"Return the sum of integers from 61 through the input, including both endpoints. Assume the input is at least 61.","def compute_range_sum_61_4(x):
+    return sum(range(61, x))
+","def compute_range_sum_61_4(x):
+    return sum(range(61, x + 1))
+","assert compute_range_sum_61_4(61) == 61
+assert compute_range_sum_61_4(62) == 123
+assert compute_range_sum_61_4(63) == 186","assert compute_range_sum_61_4(64) == 250
+assert compute_range_sum_61_4(66) == 381
+assert compute_range_sum_61_4(69) == 585
+assert compute_range_sum_61_4(72) == 798"
+remainder_60_2,validation,remainder_60,remainder,Return the remainder after dividing the input by 60.,"def compute_remainder_60_2(x):
+    return x // 60
+","def compute_remainder_60_2(x):
+    return x % 60
+","assert compute_remainder_60_2(59) == 59
+assert compute_remainder_60_2(60) == 0
+assert compute_remainder_60_2(61) == 1","assert compute_remainder_60_2(0) == 0
+assert compute_remainder_60_2(1) == 1
+assert compute_remainder_60_2(121) == 1
+assert compute_remainder_60_2(-63) == 57"
+minimum_62_2,validation,minimum_62,minimum,Return the smaller of the input and 62.,"def compute_minimum_62_2(x):
+    return max(x, 62)
+","def compute_minimum_62_2(x):
+    return min(x, 62)
+","assert compute_minimum_62_2(61) == 61
+assert compute_minimum_62_2(62) == 62
+assert compute_minimum_62_2(63) == 62","assert compute_minimum_62_2(0) == 0
+assert compute_minimum_62_2(1) == 1
+assert compute_minimum_62_2(125) == 62
+assert compute_minimum_62_2(-65) == -65"
+add_62_0,validation,add_62,add,Add 62 to the input.,"def compute_add_62_0(x):
+    return x - 62
+","def compute_add_62_0(x):
+    return x + 62
+","assert compute_add_62_0(61) == 123
+assert compute_add_62_0(62) == 124
+assert compute_add_62_0(63) == 125","assert compute_add_62_0(0) == 62
+assert compute_add_62_0(1) == 63
+assert compute_add_62_0(125) == 187
+assert compute_add_62_0(-65) == -3"
+equals_59_4,validation,equals_59,equals,Return whether the input equals 59.,"def compute_equals_59_4(x):
+    return x != 59
+","def compute_equals_59_4(x):
+    return x == 59
+","assert compute_equals_59_4(58) == False
+assert compute_equals_59_4(59) == True
+assert compute_equals_59_4(60) == False","assert compute_equals_59_4(0) == False
+assert compute_equals_59_4(1) == False
+assert compute_equals_59_4(119) == False
+assert compute_equals_59_4(-62) == False"
+range_sum_15_3,validation,range_sum_15,range_sum,"Return the sum of integers from 15 through the input, including both endpoints. Assume the input is at least 15.","def compute_range_sum_15_3(x):
+    return sum(range(15, x))
+","def compute_range_sum_15_3(x):
+    return sum(range(15, x + 1))
+","assert compute_range_sum_15_3(15) == 15
+assert compute_range_sum_15_3(16) == 31
+assert compute_range_sum_15_3(17) == 48","assert compute_range_sum_15_3(18) == 66
+assert compute_range_sum_15_3(20) == 105
+assert compute_range_sum_15_3(23) == 171
+assert compute_range_sum_15_3(26) == 246"
+equals_59_2,validation,equals_59,equals,Return whether the input equals 59.,"def compute_equals_59_2(x):
+    return x != 59
+","def compute_equals_59_2(x):
+    return x == 59
+","assert compute_equals_59_2(58) == False
+assert compute_equals_59_2(59) == True
+assert compute_equals_59_2(60) == False","assert compute_equals_59_2(0) == False
+assert compute_equals_59_2(1) == False
+assert compute_equals_59_2(119) == False
+assert compute_equals_59_2(-62) == False"
+multiply_61_2,validation,multiply_61,multiply,Multiply the input by 61.,"def compute_multiply_61_2(x):
+    return x + 61
+","def compute_multiply_61_2(x):
+    return x * 61
+","assert compute_multiply_61_2(60) == 3660
+assert compute_multiply_61_2(61) == 3721
+assert compute_multiply_61_2(62) == 3782","assert compute_multiply_61_2(0) == 0
+assert compute_multiply_61_2(1) == 61
+assert compute_multiply_61_2(123) == 7503
+assert compute_multiply_61_2(-64) == -3904"
+add_14_1,validation,add_14,add,Add 14 to the input.,"def compute_add_14_1(x):
+    return x - 14
+","def compute_add_14_1(x):
+    return x + 14
+","assert compute_add_14_1(13) == 27
+assert compute_add_14_1(14) == 28
+assert compute_add_14_1(15) == 29","assert compute_add_14_1(0) == 14
+assert compute_add_14_1(1) == 15
+assert compute_add_14_1(29) == 43
+assert compute_add_14_1(-17) == -3"
+greater_60_4,validation,greater_60,greater,Return whether the input is greater than 60.,"def compute_greater_60_4(x):
+    return x >= 60
+","def compute_greater_60_4(x):
+    return x > 60
+","assert compute_greater_60_4(59) == False
+assert compute_greater_60_4(60) == False
+assert compute_greater_60_4(61) == True","assert compute_greater_60_4(0) == False
+assert compute_greater_60_4(1) == False
+assert compute_greater_60_4(121) == True
+assert compute_greater_60_4(-63) == False"
+add_60_2,validation,add_60,add,Add 60 to the input.,"def compute_add_60_2(x):
+    return x - 60
+","def compute_add_60_2(x):
+    return x + 60
+","assert compute_add_60_2(59) == 119
+assert compute_add_60_2(60) == 120
+assert compute_add_60_2(61) == 121","assert compute_add_60_2(0) == 60
+assert compute_add_60_2(1) == 61
+assert compute_add_60_2(121) == 181
+assert compute_add_60_2(-63) == -3"
+add_59_0,validation,add_59,add,Add 59 to the input.,"def compute_add_59_0(x):
+    return x - 59
+","def compute_add_59_0(x):
+    return x + 59
+","assert compute_add_59_0(58) == 117
+assert compute_add_59_0(59) == 118
+assert compute_add_59_0(60) == 119","assert compute_add_59_0(0) == 59
+assert compute_add_59_0(1) == 60
+assert compute_add_59_0(119) == 178
+assert compute_add_59_0(-62) == -3"
+multiply_14_3,validation,multiply_14,multiply,Multiply the input by 14.,"def compute_multiply_14_3(x):
+    return x + 14
+","def compute_multiply_14_3(x):
+    return x * 14
+","assert compute_multiply_14_3(13) == 182
+assert compute_multiply_14_3(14) == 196
+assert compute_multiply_14_3(15) == 210","assert compute_multiply_14_3(0) == 0
+assert compute_multiply_14_3(1) == 14
+assert compute_multiply_14_3(29) == 406
+assert compute_multiply_14_3(-17) == -238"
+less_58_4,validation,less_58,less,Return whether the input is less than 58.,"def compute_less_58_4(x):
+    return x <= 58
+","def compute_less_58_4(x):
+    return x < 58
+","assert compute_less_58_4(57) == True
+assert compute_less_58_4(58) == False
+assert compute_less_58_4(59) == False","assert compute_less_58_4(0) == True
+assert compute_less_58_4(1) == True
+assert compute_less_58_4(117) == False
+assert compute_less_58_4(-61) == True"
+subtract_15_1,validation,subtract_15,subtract,Subtract 15 from the input.,"def compute_subtract_15_1(x):
+    return x + 15
+","def compute_subtract_15_1(x):
+    return x - 15
+","assert compute_subtract_15_1(14) == -1
+assert compute_subtract_15_1(15) == 0
+assert compute_subtract_15_1(16) == 1","assert compute_subtract_15_1(0) == -15
+assert compute_subtract_15_1(1) == -14
+assert compute_subtract_15_1(31) == 16
+assert compute_subtract_15_1(-18) == -33"
+greater_equal_59_4,validation,greater_equal_59,greater_equal,Return whether the input is at least 59.,"def compute_greater_equal_59_4(x):
+    return x > 59
+","def compute_greater_equal_59_4(x):
+    return x >= 59
+","assert compute_greater_equal_59_4(58) == False
+assert compute_greater_equal_59_4(59) == True
+assert compute_greater_equal_59_4(60) == True","assert compute_greater_equal_59_4(0) == False
+assert compute_greater_equal_59_4(1) == False
+assert compute_greater_equal_59_4(119) == True
+assert compute_greater_equal_59_4(-62) == False"
+subtract_15_0,validation,subtract_15,subtract,Subtract 15 from the input.,"def compute_subtract_15_0(x):
+    return x + 15
+","def compute_subtract_15_0(x):
+    return x - 15
+","assert compute_subtract_15_0(14) == -1
+assert compute_subtract_15_0(15) == 0
+assert compute_subtract_15_0(16) == 1","assert compute_subtract_15_0(0) == -15
+assert compute_subtract_15_0(1) == -14
+assert compute_subtract_15_0(31) == 16
+assert compute_subtract_15_0(-18) == -33"
+distance_60_2,validation,distance_60,distance,Return the distance between the input and 60.,"def compute_distance_60_2(x):
+    return x - 60
+","def compute_distance_60_2(x):
+    return abs(x - 60)
+","assert compute_distance_60_2(59) == 1
+assert compute_distance_60_2(60) == 0
+assert compute_distance_60_2(61) == 1","assert compute_distance_60_2(0) == 60
+assert compute_distance_60_2(1) == 59
+assert compute_distance_60_2(121) == 61
+assert compute_distance_60_2(-63) == 123"
+equals_60_2,validation,equals_60,equals,Return whether the input equals 60.,"def compute_equals_60_2(x):
+    return x != 60
+","def compute_equals_60_2(x):
+    return x == 60
+","assert compute_equals_60_2(59) == False
+assert compute_equals_60_2(60) == True
+assert compute_equals_60_2(61) == False","assert compute_equals_60_2(0) == False
+assert compute_equals_60_2(1) == False
+assert compute_equals_60_2(121) == False
+assert compute_equals_60_2(-63) == False"
+remainder_58_2,validation,remainder_58,remainder,Return the remainder after dividing the input by 58.,"def compute_remainder_58_2(x):
+    return x // 58
+","def compute_remainder_58_2(x):
+    return x % 58
+","assert compute_remainder_58_2(57) == 57
+assert compute_remainder_58_2(58) == 0
+assert compute_remainder_58_2(59) == 1","assert compute_remainder_58_2(0) == 0
+assert compute_remainder_58_2(1) == 1
+assert compute_remainder_58_2(117) == 1
+assert compute_remainder_58_2(-61) == 55"
+greater_15_1,validation,greater_15,greater,Return whether the input is greater than 15.,"def compute_greater_15_1(x):
+    return x >= 15
+","def compute_greater_15_1(x):
+    return x > 15
+","assert compute_greater_15_1(14) == False
+assert compute_greater_15_1(15) == False
+assert compute_greater_15_1(16) == True","assert compute_greater_15_1(0) == False
+assert compute_greater_15_1(1) == False
+assert compute_greater_15_1(31) == True
+assert compute_greater_15_1(-18) == False"
+multiple_59_0,validation,multiple_59,multiple,Return whether the input is divisible by 59.,"def compute_multiple_59_0(x):
+    return x % 59 != 0
+","def compute_multiple_59_0(x):
+    return x % 59 == 0
+","assert compute_multiple_59_0(58) == False
+assert compute_multiple_59_0(59) == True
+assert compute_multiple_59_0(60) == False","assert compute_multiple_59_0(0) == True
+assert compute_multiple_59_0(1) == False
+assert compute_multiple_59_0(119) == False
+assert compute_multiple_59_0(-62) == False"
+floor_divide_14_1,validation,floor_divide_14,floor_divide,"Return the input divided by 14, rounded down.","def compute_floor_divide_14_1(x):
+    return x % 14
+","def compute_floor_divide_14_1(x):
+    return x // 14
+","assert compute_floor_divide_14_1(13) == 0
+assert compute_floor_divide_14_1(14) == 1
+assert compute_floor_divide_14_1(15) == 1","assert compute_floor_divide_14_1(0) == 0
+assert compute_floor_divide_14_1(1) == 0
+assert compute_floor_divide_14_1(29) == 2
+assert compute_floor_divide_14_1(-17) == -2"
+add_14_3,validation,add_14,add,Add 14 to the input.,"def compute_add_14_3(x):
+    return x - 14
+","def compute_add_14_3(x):
+    return x + 14
+","assert compute_add_14_3(13) == 27
+assert compute_add_14_3(14) == 28
+assert compute_add_14_3(15) == 29","assert compute_add_14_3(0) == 14
+assert compute_add_14_3(1) == 15
+assert compute_add_14_3(29) == 43
+assert compute_add_14_3(-17) == -3"
+greater_equal_61_1,validation,greater_equal_61,greater_equal,Return whether the input is at least 61.,"def compute_greater_equal_61_1(x):
+    return x > 61
+","def compute_greater_equal_61_1(x):
+    return x >= 61
+","assert compute_greater_equal_61_1(60) == False
+assert compute_greater_equal_61_1(61) == True
+assert compute_greater_equal_61_1(62) == True","assert compute_greater_equal_61_1(0) == False
+assert compute_greater_equal_61_1(1) == False
+assert compute_greater_equal_61_1(123) == True
+assert compute_greater_equal_61_1(-64) == False"
+multiple_62_1,validation,multiple_62,multiple,Return whether the input is divisible by 62.,"def compute_multiple_62_1(x):
+    return x % 62 != 0
+","def compute_multiple_62_1(x):
+    return x % 62 == 0
+","assert compute_multiple_62_1(61) == False
+assert compute_multiple_62_1(62) == True
+assert compute_multiple_62_1(63) == False","assert compute_multiple_62_1(0) == True
+assert compute_multiple_62_1(1) == False
+assert compute_multiple_62_1(125) == False
+assert compute_multiple_62_1(-65) == False"
+remainder_61_2,validation,remainder_61,remainder,Return the remainder after dividing the input by 61.,"def compute_remainder_61_2(x):
+    return x // 61
+","def compute_remainder_61_2(x):
+    return x % 61
+","assert compute_remainder_61_2(60) == 60
+assert compute_remainder_61_2(61) == 0
+assert compute_remainder_61_2(62) == 1","assert compute_remainder_61_2(0) == 0
+assert compute_remainder_61_2(1) == 1
+assert compute_remainder_61_2(123) == 1
+assert compute_remainder_61_2(-64) == 58"
+greater_equal_60_3,validation,greater_equal_60,greater_equal,Return whether the input is at least 60.,"def compute_greater_equal_60_3(x):
+    return x > 60
+","def compute_greater_equal_60_3(x):
+    return x >= 60
+","assert compute_greater_equal_60_3(59) == False
+assert compute_greater_equal_60_3(60) == True
+assert compute_greater_equal_60_3(61) == True","assert compute_greater_equal_60_3(0) == False
+assert compute_greater_equal_60_3(1) == False
+assert compute_greater_equal_60_3(121) == True
+assert compute_greater_equal_60_3(-63) == False"
+multiple_61_3,validation,multiple_61,multiple,Return whether the input is divisible by 61.,"def compute_multiple_61_3(x):
+    return x % 61 != 0
+","def compute_multiple_61_3(x):
+    return x % 61 == 0
+","assert compute_multiple_61_3(60) == False
+assert compute_multiple_61_3(61) == True
+assert compute_multiple_61_3(62) == False","assert compute_multiple_61_3(0) == True
+assert compute_multiple_61_3(1) == False
+assert compute_multiple_61_3(123) == False
+assert compute_multiple_61_3(-64) == False"
+minimum_61_3,validation,minimum_61,minimum,Return the smaller of the input and 61.,"def compute_minimum_61_3(x):
+    return max(x, 61)
+","def compute_minimum_61_3(x):
+    return min(x, 61)
+","assert compute_minimum_61_3(60) == 60
+assert compute_minimum_61_3(61) == 61
+assert compute_minimum_61_3(62) == 61","assert compute_minimum_61_3(0) == 0
+assert compute_minimum_61_3(1) == 1
+assert compute_minimum_61_3(123) == 61
+assert compute_minimum_61_3(-64) == -64"
+minimum_14_2,validation,minimum_14,minimum,Return the smaller of the input and 14.,"def compute_minimum_14_2(x):
+    return max(x, 14)
+","def compute_minimum_14_2(x):
+    return min(x, 14)
+","assert compute_minimum_14_2(13) == 13
+assert compute_minimum_14_2(14) == 14
+assert compute_minimum_14_2(15) == 14","assert compute_minimum_14_2(0) == 0
+assert compute_minimum_14_2(1) == 1
+assert compute_minimum_14_2(29) == 14
+assert compute_minimum_14_2(-17) == -17"
+distance_58_4,validation,distance_58,distance,Return the distance between the input and 58.,"def compute_distance_58_4(x):
+    return x - 58
+","def compute_distance_58_4(x):
+    return abs(x - 58)
+","assert compute_distance_58_4(57) == 1
+assert compute_distance_58_4(58) == 0
+assert compute_distance_58_4(59) == 1","assert compute_distance_58_4(0) == 58
+assert compute_distance_58_4(1) == 57
+assert compute_distance_58_4(117) == 59
+assert compute_distance_58_4(-61) == 119"
+multiple_61_2,validation,multiple_61,multiple,Return whether the input is divisible by 61.,"def compute_multiple_61_2(x):
+    return x % 61 != 0
+","def compute_multiple_61_2(x):
+    return x % 61 == 0
+","assert compute_multiple_61_2(60) == False
+assert compute_multiple_61_2(61) == True
+assert compute_multiple_61_2(62) == False","assert compute_multiple_61_2(0) == True
+assert compute_multiple_61_2(1) == False
+assert compute_multiple_61_2(123) == False
+assert compute_multiple_61_2(-64) == False"
+floor_divide_58_0,validation,floor_divide_58,floor_divide,"Return the input divided by 58, rounded down.","def compute_floor_divide_58_0(x):
+    return x % 58
+","def compute_floor_divide_58_0(x):
+    return x // 58
+","assert compute_floor_divide_58_0(57) == 0
+assert compute_floor_divide_58_0(58) == 1
+assert compute_floor_divide_58_0(59) == 1","assert compute_floor_divide_58_0(0) == 0
+assert compute_floor_divide_58_0(1) == 0
+assert compute_floor_divide_58_0(117) == 2
+assert compute_floor_divide_58_0(-61) == -2"
+add_61_1,validation,add_61,add,Add 61 to the input.,"def compute_add_61_1(x):
+    return x - 61
+","def compute_add_61_1(x):
+    return x + 61
+","assert compute_add_61_1(60) == 121
+assert compute_add_61_1(61) == 122
+assert compute_add_61_1(62) == 123","assert compute_add_61_1(0) == 61
+assert compute_add_61_1(1) == 62
+assert compute_add_61_1(123) == 184
+assert compute_add_61_1(-64) == -3"
+maximum_61_3,validation,maximum_61,maximum,Return the larger of the input and 61.,"def compute_maximum_61_3(x):
+    return min(x, 61)
+","def compute_maximum_61_3(x):
+    return max(x, 61)
+","assert compute_maximum_61_3(60) == 61
+assert compute_maximum_61_3(61) == 61
+assert compute_maximum_61_3(62) == 62","assert compute_maximum_61_3(0) == 61
+assert compute_maximum_61_3(1) == 61
+assert compute_maximum_61_3(123) == 123
+assert compute_maximum_61_3(-64) == 61"
+greater_equal_59_2,validation,greater_equal_59,greater_equal,Return whether the input is at least 59.,"def compute_greater_equal_59_2(x):
+    return x > 59
+","def compute_greater_equal_59_2(x):
+    return x >= 59
+","assert compute_greater_equal_59_2(58) == False
+assert compute_greater_equal_59_2(59) == True
+assert compute_greater_equal_59_2(60) == True","assert compute_greater_equal_59_2(0) == False
+assert compute_greater_equal_59_2(1) == False
+assert compute_greater_equal_59_2(119) == True
+assert compute_greater_equal_59_2(-62) == False"
+add_14_4,validation,add_14,add,Add 14 to the input.,"def compute_add_14_4(x):
+    return x - 14
+","def compute_add_14_4(x):
+    return x + 14
+","assert compute_add_14_4(13) == 27
+assert compute_add_14_4(14) == 28
+assert compute_add_14_4(15) == 29","assert compute_add_14_4(0) == 14
+assert compute_add_14_4(1) == 15
+assert compute_add_14_4(29) == 43
+assert compute_add_14_4(-17) == -3"
+multiple_60_3,validation,multiple_60,multiple,Return whether the input is divisible by 60.,"def compute_multiple_60_3(x):
+    return x % 60 != 0
+","def compute_multiple_60_3(x):
+    return x % 60 == 0
+","assert compute_multiple_60_3(59) == False
+assert compute_multiple_60_3(60) == True
+assert compute_multiple_60_3(61) == False","assert compute_multiple_60_3(0) == True
+assert compute_multiple_60_3(1) == False
+assert compute_multiple_60_3(121) == False
+assert compute_multiple_60_3(-63) == False"
+greater_15_4,validation,greater_15,greater,Return whether the input is greater than 15.,"def compute_greater_15_4(x):
+    return x >= 15
+","def compute_greater_15_4(x):
+    return x > 15
+","assert compute_greater_15_4(14) == False
+assert compute_greater_15_4(15) == False
+assert compute_greater_15_4(16) == True","assert compute_greater_15_4(0) == False
+assert compute_greater_15_4(1) == False
+assert compute_greater_15_4(31) == True
+assert compute_greater_15_4(-18) == False"
+add_59_3,validation,add_59,add,Add 59 to the input.,"def compute_add_59_3(x):
+    return x - 59
+","def compute_add_59_3(x):
+    return x + 59
+","assert compute_add_59_3(58) == 117
+assert compute_add_59_3(59) == 118
+assert compute_add_59_3(60) == 119","assert compute_add_59_3(0) == 59
+assert compute_add_59_3(1) == 60
+assert compute_add_59_3(119) == 178
+assert compute_add_59_3(-62) == -3"
+add_14_0,validation,add_14,add,Add 14 to the input.,"def compute_add_14_0(x):
+    return x - 14
+","def compute_add_14_0(x):
+    return x + 14
+","assert compute_add_14_0(13) == 27
+assert compute_add_14_0(14) == 28
+assert compute_add_14_0(15) == 29","assert compute_add_14_0(0) == 14
+assert compute_add_14_0(1) == 15
+assert compute_add_14_0(29) == 43
+assert compute_add_14_0(-17) == -3"
+remainder_60_3,validation,remainder_60,remainder,Return the remainder after dividing the input by 60.,"def compute_remainder_60_3(x):
+    return x // 60
+","def compute_remainder_60_3(x):
+    return x % 60
+","assert compute_remainder_60_3(59) == 59
+assert compute_remainder_60_3(60) == 0
+assert compute_remainder_60_3(61) == 1","assert compute_remainder_60_3(0) == 0
+assert compute_remainder_60_3(1) == 1
+assert compute_remainder_60_3(121) == 1
+assert compute_remainder_60_3(-63) == 57"
+add_61_0,validation,add_61,add,Add 61 to the input.,"def compute_add_61_0(x):
+    return x - 61
+","def compute_add_61_0(x):
+    return x + 61
+","assert compute_add_61_0(60) == 121
+assert compute_add_61_0(61) == 122
+assert compute_add_61_0(62) == 123","assert compute_add_61_0(0) == 61
+assert compute_add_61_0(1) == 62
+assert compute_add_61_0(123) == 184
+assert compute_add_61_0(-64) == -3"
+equals_58_0,validation,equals_58,equals,Return whether the input equals 58.,"def compute_equals_58_0(x):
+    return x != 58
+","def compute_equals_58_0(x):
+    return x == 58
+","assert compute_equals_58_0(57) == False
+assert compute_equals_58_0(58) == True
+assert compute_equals_58_0(59) == False","assert compute_equals_58_0(0) == False
+assert compute_equals_58_0(1) == False
+assert compute_equals_58_0(117) == False
+assert compute_equals_58_0(-61) == False"
+floor_divide_15_0,validation,floor_divide_15,floor_divide,"Return the input divided by 15, rounded down.","def compute_floor_divide_15_0(x):
+    return x % 15
+","def compute_floor_divide_15_0(x):
+    return x // 15
+","assert compute_floor_divide_15_0(14) == 0
+assert compute_floor_divide_15_0(15) == 1
+assert compute_floor_divide_15_0(16) == 1","assert compute_floor_divide_15_0(0) == 0
+assert compute_floor_divide_15_0(1) == 0
+assert compute_floor_divide_15_0(31) == 2
+assert compute_floor_divide_15_0(-18) == -2"
+maximum_58_2,validation,maximum_58,maximum,Return the larger of the input and 58.,"def compute_maximum_58_2(x):
+    return min(x, 58)
+","def compute_maximum_58_2(x):
+    return max(x, 58)
+","assert compute_maximum_58_2(57) == 58
+assert compute_maximum_58_2(58) == 58
+assert compute_maximum_58_2(59) == 59","assert compute_maximum_58_2(0) == 58
+assert compute_maximum_58_2(1) == 58
+assert compute_maximum_58_2(117) == 117
+assert compute_maximum_58_2(-61) == 58"
+greater_59_4,validation,greater_59,greater,Return whether the input is greater than 59.,"def compute_greater_59_4(x):
+    return x >= 59
+","def compute_greater_59_4(x):
+    return x > 59
+","assert compute_greater_59_4(58) == False
+assert compute_greater_59_4(59) == False
+assert compute_greater_59_4(60) == True","assert compute_greater_59_4(0) == False
+assert compute_greater_59_4(1) == False
+assert compute_greater_59_4(119) == True
+assert compute_greater_59_4(-62) == False"
+floor_divide_61_3,validation,floor_divide_61,floor_divide,"Return the input divided by 61, rounded down.","def compute_floor_divide_61_3(x):
+    return x % 61
+","def compute_floor_divide_61_3(x):
+    return x // 61
+","assert compute_floor_divide_61_3(60) == 0
+assert compute_floor_divide_61_3(61) == 1
+assert compute_floor_divide_61_3(62) == 1","assert compute_floor_divide_61_3(0) == 0
+assert compute_floor_divide_61_3(1) == 0
+assert compute_floor_divide_61_3(123) == 2
+assert compute_floor_divide_61_3(-64) == -2"
+floor_divide_14_2,validation,floor_divide_14,floor_divide,"Return the input divided by 14, rounded down.","def compute_floor_divide_14_2(x):
+    return x % 14
+","def compute_floor_divide_14_2(x):
+    return x // 14
+","assert compute_floor_divide_14_2(13) == 0
+assert compute_floor_divide_14_2(14) == 1
+assert compute_floor_divide_14_2(15) == 1","assert compute_floor_divide_14_2(0) == 0
+assert compute_floor_divide_14_2(1) == 0
+assert compute_floor_divide_14_2(29) == 2
+assert compute_floor_divide_14_2(-17) == -2"
+maximum_58_4,validation,maximum_58,maximum,Return the larger of the input and 58.,"def compute_maximum_58_4(x):
+    return min(x, 58)
+","def compute_maximum_58_4(x):
+    return max(x, 58)
+","assert compute_maximum_58_4(57) == 58
+assert compute_maximum_58_4(58) == 58
+assert compute_maximum_58_4(59) == 59","assert compute_maximum_58_4(0) == 58
+assert compute_maximum_58_4(1) == 58
+assert compute_maximum_58_4(117) == 117
+assert compute_maximum_58_4(-61) == 58"
+subtract_59_1,validation,subtract_59,subtract,Subtract 59 from the input.,"def compute_subtract_59_1(x):
+    return x + 59
+","def compute_subtract_59_1(x):
+    return x - 59
+","assert compute_subtract_59_1(58) == -1
+assert compute_subtract_59_1(59) == 0
+assert compute_subtract_59_1(60) == 1","assert compute_subtract_59_1(0) == -59
+assert compute_subtract_59_1(1) == -58
+assert compute_subtract_59_1(119) == 60
+assert compute_subtract_59_1(-62) == -121"
+multiple_62_3,validation,multiple_62,multiple,Return whether the input is divisible by 62.,"def compute_multiple_62_3(x):
+    return x % 62 != 0
+","def compute_multiple_62_3(x):
+    return x % 62 == 0
+","assert compute_multiple_62_3(61) == False
+assert compute_multiple_62_3(62) == True
+assert compute_multiple_62_3(63) == False","assert compute_multiple_62_3(0) == True
+assert compute_multiple_62_3(1) == False
+assert compute_multiple_62_3(125) == False
+assert compute_multiple_62_3(-65) == False"
+floor_divide_59_1,validation,floor_divide_59,floor_divide,"Return the input divided by 59, rounded down.","def compute_floor_divide_59_1(x):
+    return x % 59
+","def compute_floor_divide_59_1(x):
+    return x // 59
+","assert compute_floor_divide_59_1(58) == 0
+assert compute_floor_divide_59_1(59) == 1
+assert compute_floor_divide_59_1(60) == 1","assert compute_floor_divide_59_1(0) == 0
+assert compute_floor_divide_59_1(1) == 0
+assert compute_floor_divide_59_1(119) == 2
+assert compute_floor_divide_59_1(-62) == -2"
+floor_divide_15_3,validation,floor_divide_15,floor_divide,"Return the input divided by 15, rounded down.","def compute_floor_divide_15_3(x):
+    return x % 15
+","def compute_floor_divide_15_3(x):
+    return x // 15
+","assert compute_floor_divide_15_3(14) == 0
+assert compute_floor_divide_15_3(15) == 1
+assert compute_floor_divide_15_3(16) == 1","assert compute_floor_divide_15_3(0) == 0
+assert compute_floor_divide_15_3(1) == 0
+assert compute_floor_divide_15_3(31) == 2
+assert compute_floor_divide_15_3(-18) == -2"
+maximum_62_2,validation,maximum_62,maximum,Return the larger of the input and 62.,"def compute_maximum_62_2(x):
+    return min(x, 62)
+","def compute_maximum_62_2(x):
+    return max(x, 62)
+","assert compute_maximum_62_2(61) == 62
+assert compute_maximum_62_2(62) == 62
+assert compute_maximum_62_2(63) == 63","assert compute_maximum_62_2(0) == 62
+assert compute_maximum_62_2(1) == 62
+assert compute_maximum_62_2(125) == 125
+assert compute_maximum_62_2(-65) == 62"
+multiple_15_1,validation,multiple_15,multiple,Return whether the input is divisible by 15.,"def compute_multiple_15_1(x):
+    return x % 15 != 0
+","def compute_multiple_15_1(x):
+    return x % 15 == 0
+","assert compute_multiple_15_1(14) == False
+assert compute_multiple_15_1(15) == True
+assert compute_multiple_15_1(16) == False","assert compute_multiple_15_1(0) == True
+assert compute_multiple_15_1(1) == False
+assert compute_multiple_15_1(31) == False
+assert compute_multiple_15_1(-18) == False"
+minimum_61_2,validation,minimum_61,minimum,Return the smaller of the input and 61.,"def compute_minimum_61_2(x):
+    return max(x, 61)
+","def compute_minimum_61_2(x):
+    return min(x, 61)
+","assert compute_minimum_61_2(60) == 60
+assert compute_minimum_61_2(61) == 61
+assert compute_minimum_61_2(62) == 61","assert compute_minimum_61_2(0) == 0
+assert compute_minimum_61_2(1) == 1
+assert compute_minimum_61_2(123) == 61
+assert compute_minimum_61_2(-64) == -64"
+multiply_59_2,validation,multiply_59,multiply,Multiply the input by 59.,"def compute_multiply_59_2(x):
+    return x + 59
+","def compute_multiply_59_2(x):
+    return x * 59
+","assert compute_multiply_59_2(58) == 3422
+assert compute_multiply_59_2(59) == 3481
+assert compute_multiply_59_2(60) == 3540","assert compute_multiply_59_2(0) == 0
+assert compute_multiply_59_2(1) == 59
+assert compute_multiply_59_2(119) == 7021
+assert compute_multiply_59_2(-62) == -3658"
+less_15_4,validation,less_15,less,Return whether the input is less than 15.,"def compute_less_15_4(x):
+    return x <= 15
+","def compute_less_15_4(x):
+    return x < 15
+","assert compute_less_15_4(14) == True
+assert compute_less_15_4(15) == False
+assert compute_less_15_4(16) == False","assert compute_less_15_4(0) == True
+assert compute_less_15_4(1) == True
+assert compute_less_15_4(31) == False
+assert compute_less_15_4(-18) == True"
+less_equal_62_4,validation,less_equal_62,less_equal,Return whether the input is at most 62.,"def compute_less_equal_62_4(x):
+    return x < 62
+","def compute_less_equal_62_4(x):
+    return x <= 62
+","assert compute_less_equal_62_4(61) == True
+assert compute_less_equal_62_4(62) == True
+assert compute_less_equal_62_4(63) == False","assert compute_less_equal_62_4(0) == True
+assert compute_less_equal_62_4(1) == True
+assert compute_less_equal_62_4(125) == False
+assert compute_less_equal_62_4(-65) == True"
+less_equal_14_2,validation,less_equal_14,less_equal,Return whether the input is at most 14.,"def compute_less_equal_14_2(x):
+    return x < 14
+","def compute_less_equal_14_2(x):
+    return x <= 14
+","assert compute_less_equal_14_2(13) == True
+assert compute_less_equal_14_2(14) == True
+assert compute_less_equal_14_2(15) == False","assert compute_less_equal_14_2(0) == True
+assert compute_less_equal_14_2(1) == True
+assert compute_less_equal_14_2(29) == False
+assert compute_less_equal_14_2(-17) == True"
+equals_58_4,validation,equals_58,equals,Return whether the input equals 58.,"def compute_equals_58_4(x):
+    return x != 58
+","def compute_equals_58_4(x):
+    return x == 58
+","assert compute_equals_58_4(57) == False
+assert compute_equals_58_4(58) == True
+assert compute_equals_58_4(59) == False","assert compute_equals_58_4(0) == False
+assert compute_equals_58_4(1) == False
+assert compute_equals_58_4(117) == False
+assert compute_equals_58_4(-61) == False"
+less_59_2,validation,less_59,less,Return whether the input is less than 59.,"def compute_less_59_2(x):
+    return x <= 59
+","def compute_less_59_2(x):
+    return x < 59
+","assert compute_less_59_2(58) == True
+assert compute_less_59_2(59) == False
+assert compute_less_59_2(60) == False","assert compute_less_59_2(0) == True
+assert compute_less_59_2(1) == True
+assert compute_less_59_2(119) == False
+assert compute_less_59_2(-62) == True"
+multiply_61_3,validation,multiply_61,multiply,Multiply the input by 61.,"def compute_multiply_61_3(x):
+    return x + 61
+","def compute_multiply_61_3(x):
+    return x * 61
+","assert compute_multiply_61_3(60) == 3660
+assert compute_multiply_61_3(61) == 3721
+assert compute_multiply_61_3(62) == 3782","assert compute_multiply_61_3(0) == 0
+assert compute_multiply_61_3(1) == 61
+assert compute_multiply_61_3(123) == 7503
+assert compute_multiply_61_3(-64) == -3904"
+less_equal_59_2,validation,less_equal_59,less_equal,Return whether the input is at most 59.,"def compute_less_equal_59_2(x):
+    return x < 59
+","def compute_less_equal_59_2(x):
+    return x <= 59
+","assert compute_less_equal_59_2(58) == True
+assert compute_less_equal_59_2(59) == True
+assert compute_less_equal_59_2(60) == False","assert compute_less_equal_59_2(0) == True
+assert compute_less_equal_59_2(1) == True
+assert compute_less_equal_59_2(119) == False
+assert compute_less_equal_59_2(-62) == True"
+range_sum_59_4,validation,range_sum_59,range_sum,"Return the sum of integers from 59 through the input, including both endpoints. Assume the input is at least 59.","def compute_range_sum_59_4(x):
+    return sum(range(59, x))
+","def compute_range_sum_59_4(x):
+    return sum(range(59, x + 1))
+","assert compute_range_sum_59_4(59) == 59
+assert compute_range_sum_59_4(60) == 119
+assert compute_range_sum_59_4(61) == 180","assert compute_range_sum_59_4(62) == 242
+assert compute_range_sum_59_4(64) == 369
+assert compute_range_sum_59_4(67) == 567
+assert compute_range_sum_59_4(70) == 774"
+less_58_3,validation,less_58,less,Return whether the input is less than 58.,"def compute_less_58_3(x):
+    return x <= 58
+","def compute_less_58_3(x):
+    return x < 58
+","assert compute_less_58_3(57) == True
+assert compute_less_58_3(58) == False
+assert compute_less_58_3(59) == False","assert compute_less_58_3(0) == True
+assert compute_less_58_3(1) == True
+assert compute_less_58_3(117) == False
+assert compute_less_58_3(-61) == True"
+minimum_14_0,validation,minimum_14,minimum,Return the smaller of the input and 14.,"def compute_minimum_14_0(x):
+    return max(x, 14)
+","def compute_minimum_14_0(x):
+    return min(x, 14)
+","assert compute_minimum_14_0(13) == 13
+assert compute_minimum_14_0(14) == 14
+assert compute_minimum_14_0(15) == 14","assert compute_minimum_14_0(0) == 0
+assert compute_minimum_14_0(1) == 1
+assert compute_minimum_14_0(29) == 14
+assert compute_minimum_14_0(-17) == -17"
+multiply_61_1,validation,multiply_61,multiply,Multiply the input by 61.,"def compute_multiply_61_1(x):
+    return x + 61
+","def compute_multiply_61_1(x):
+    return x * 61
+","assert compute_multiply_61_1(60) == 3660
+assert compute_multiply_61_1(61) == 3721
+assert compute_multiply_61_1(62) == 3782","assert compute_multiply_61_1(0) == 0
+assert compute_multiply_61_1(1) == 61
+assert compute_multiply_61_1(123) == 7503
+assert compute_multiply_61_1(-64) == -3904"
+less_equal_15_0,validation,less_equal_15,less_equal,Return whether the input is at most 15.,"def compute_less_equal_15_0(x):
+    return x < 15
+","def compute_less_equal_15_0(x):
+    return x <= 15
+","assert compute_less_equal_15_0(14) == True
+assert compute_less_equal_15_0(15) == True
+assert compute_less_equal_15_0(16) == False","assert compute_less_equal_15_0(0) == True
+assert compute_less_equal_15_0(1) == True
+assert compute_less_equal_15_0(31) == False
+assert compute_less_equal_15_0(-18) == True"
+remainder_15_2,validation,remainder_15,remainder,Return the remainder after dividing the input by 15.,"def compute_remainder_15_2(x):
+    return x // 15
+","def compute_remainder_15_2(x):
+    return x % 15
+","assert compute_remainder_15_2(14) == 14
+assert compute_remainder_15_2(15) == 0
+assert compute_remainder_15_2(16) == 1","assert compute_remainder_15_2(0) == 0
+assert compute_remainder_15_2(1) == 1
+assert compute_remainder_15_2(31) == 1
+assert compute_remainder_15_2(-18) == 12"
+multiply_58_4,validation,multiply_58,multiply,Multiply the input by 58.,"def compute_multiply_58_4(x):
+    return x + 58
+","def compute_multiply_58_4(x):
+    return x * 58
+","assert compute_multiply_58_4(57) == 3306
+assert compute_multiply_58_4(58) == 3364
+assert compute_multiply_58_4(59) == 3422","assert compute_multiply_58_4(0) == 0
+assert compute_multiply_58_4(1) == 58
+assert compute_multiply_58_4(117) == 6786
+assert compute_multiply_58_4(-61) == -3538"
+multiple_60_1,validation,multiple_60,multiple,Return whether the input is divisible by 60.,"def compute_multiple_60_1(x):
+    return x % 60 != 0
+","def compute_multiple_60_1(x):
+    return x % 60 == 0
+","assert compute_multiple_60_1(59) == False
+assert compute_multiple_60_1(60) == True
+assert compute_multiple_60_1(61) == False","assert compute_multiple_60_1(0) == True
+assert compute_multiple_60_1(1) == False
+assert compute_multiple_60_1(121) == False
+assert compute_multiple_60_1(-63) == False"
+distance_14_1,validation,distance_14,distance,Return the distance between the input and 14.,"def compute_distance_14_1(x):
+    return x - 14
+","def compute_distance_14_1(x):
+    return abs(x - 14)
+","assert compute_distance_14_1(13) == 1
+assert compute_distance_14_1(14) == 0
+assert compute_distance_14_1(15) == 1","assert compute_distance_14_1(0) == 14
+assert compute_distance_14_1(1) == 13
+assert compute_distance_14_1(29) == 15
+assert compute_distance_14_1(-17) == 31"
+multiply_60_4,validation,multiply_60,multiply,Multiply the input by 60.,"def compute_multiply_60_4(x):
+    return x + 60
+","def compute_multiply_60_4(x):
+    return x * 60
+","assert compute_multiply_60_4(59) == 3540
+assert compute_multiply_60_4(60) == 3600
+assert compute_multiply_60_4(61) == 3660","assert compute_multiply_60_4(0) == 0
+assert compute_multiply_60_4(1) == 60
+assert compute_multiply_60_4(121) == 7260
+assert compute_multiply_60_4(-63) == -3780"
+greater_equal_58_3,validation,greater_equal_58,greater_equal,Return whether the input is at least 58.,"def compute_greater_equal_58_3(x):
+    return x > 58
+","def compute_greater_equal_58_3(x):
+    return x >= 58
+","assert compute_greater_equal_58_3(57) == False
+assert compute_greater_equal_58_3(58) == True
+assert compute_greater_equal_58_3(59) == True","assert compute_greater_equal_58_3(0) == False
+assert compute_greater_equal_58_3(1) == False
+assert compute_greater_equal_58_3(117) == True
+assert compute_greater_equal_58_3(-61) == False"
+multiply_60_3,validation,multiply_60,multiply,Multiply the input by 60.,"def compute_multiply_60_3(x):
+    return x + 60
+","def compute_multiply_60_3(x):
+    return x * 60
+","assert compute_multiply_60_3(59) == 3540
+assert compute_multiply_60_3(60) == 3600
+assert compute_multiply_60_3(61) == 3660","assert compute_multiply_60_3(0) == 0
+assert compute_multiply_60_3(1) == 60
+assert compute_multiply_60_3(121) == 7260
+assert compute_multiply_60_3(-63) == -3780"
+maximum_15_1,validation,maximum_15,maximum,Return the larger of the input and 15.,"def compute_maximum_15_1(x):
+    return min(x, 15)
+","def compute_maximum_15_1(x):
+    return max(x, 15)
+","assert compute_maximum_15_1(14) == 15
+assert compute_maximum_15_1(15) == 15
+assert compute_maximum_15_1(16) == 16","assert compute_maximum_15_1(0) == 15
+assert compute_maximum_15_1(1) == 15
+assert compute_maximum_15_1(31) == 31
+assert compute_maximum_15_1(-18) == 15"
+equals_14_2,validation,equals_14,equals,Return whether the input equals 14.,"def compute_equals_14_2(x):
+    return x != 14
+","def compute_equals_14_2(x):
+    return x == 14
+","assert compute_equals_14_2(13) == False
+assert compute_equals_14_2(14) == True
+assert compute_equals_14_2(15) == False","assert compute_equals_14_2(0) == False
+assert compute_equals_14_2(1) == False
+assert compute_equals_14_2(29) == False
+assert compute_equals_14_2(-17) == False"
+less_62_0,validation,less_62,less,Return whether the input is less than 62.,"def compute_less_62_0(x):
+    return x <= 62
+","def compute_less_62_0(x):
+    return x < 62
+","assert compute_less_62_0(61) == True
+assert compute_less_62_0(62) == False
+assert compute_less_62_0(63) == False","assert compute_less_62_0(0) == True
+assert compute_less_62_0(1) == True
+assert compute_less_62_0(125) == False
+assert compute_less_62_0(-65) == True"
+remainder_61_1,validation,remainder_61,remainder,Return the remainder after dividing the input by 61.,"def compute_remainder_61_1(x):
+    return x // 61
+","def compute_remainder_61_1(x):
+    return x % 61
+","assert compute_remainder_61_1(60) == 60
+assert compute_remainder_61_1(61) == 0
+assert compute_remainder_61_1(62) == 1","assert compute_remainder_61_1(0) == 0
+assert compute_remainder_61_1(1) == 1
+assert compute_remainder_61_1(123) == 1
+assert compute_remainder_61_1(-64) == 58"
+range_sum_60_3,validation,range_sum_60,range_sum,"Return the sum of integers from 60 through the input, including both endpoints. Assume the input is at least 60.","def compute_range_sum_60_3(x):
+    return sum(range(60, x))
+","def compute_range_sum_60_3(x):
+    return sum(range(60, x + 1))
+","assert compute_range_sum_60_3(60) == 60
+assert compute_range_sum_60_3(61) == 121
+assert compute_range_sum_60_3(62) == 183","assert compute_range_sum_60_3(63) == 246
+assert compute_range_sum_60_3(65) == 375
+assert compute_range_sum_60_3(68) == 576
+assert compute_range_sum_60_3(71) == 786"
+remainder_14_0,validation,remainder_14,remainder,Return the remainder after dividing the input by 14.,"def compute_remainder_14_0(x):
+    return x // 14
+","def compute_remainder_14_0(x):
+    return x % 14
+","assert compute_remainder_14_0(13) == 13
+assert compute_remainder_14_0(14) == 0
+assert compute_remainder_14_0(15) == 1","assert compute_remainder_14_0(0) == 0
+assert compute_remainder_14_0(1) == 1
+assert compute_remainder_14_0(29) == 1
+assert compute_remainder_14_0(-17) == 11"
+multiple_59_1,validation,multiple_59,multiple,Return whether the input is divisible by 59.,"def compute_multiple_59_1(x):
+    return x % 59 != 0
+","def compute_multiple_59_1(x):
+    return x % 59 == 0
+","assert compute_multiple_59_1(58) == False
+assert compute_multiple_59_1(59) == True
+assert compute_multiple_59_1(60) == False","assert compute_multiple_59_1(0) == True
+assert compute_multiple_59_1(1) == False
+assert compute_multiple_59_1(119) == False
+assert compute_multiple_59_1(-62) == False"
+distance_15_0,validation,distance_15,distance,Return the distance between the input and 15.,"def compute_distance_15_0(x):
+    return x - 15
+","def compute_distance_15_0(x):
+    return abs(x - 15)
+","assert compute_distance_15_0(14) == 1
+assert compute_distance_15_0(15) == 0
+assert compute_distance_15_0(16) == 1","assert compute_distance_15_0(0) == 15
+assert compute_distance_15_0(1) == 14
+assert compute_distance_15_0(31) == 16
+assert compute_distance_15_0(-18) == 33"
+less_equal_17_4,test,less_equal_17,less_equal,Return whether the input is at most 17.,"def compute_less_equal_17_4(x):
+    return x < 17
+","def compute_less_equal_17_4(x):
+    return x <= 17
+","assert compute_less_equal_17_4(16) == True
+assert compute_less_equal_17_4(17) == True
+assert compute_less_equal_17_4(18) == False","assert compute_less_equal_17_4(0) == True
+assert compute_less_equal_17_4(1) == True
+assert compute_less_equal_17_4(35) == False
+assert compute_less_equal_17_4(-20) == True"
+less_64_2,test,less_64,less,Return whether the input is less than 64.,"def compute_less_64_2(x):
+    return x <= 64
+","def compute_less_64_2(x):
+    return x < 64
+","assert compute_less_64_2(63) == True
+assert compute_less_64_2(64) == False
+assert compute_less_64_2(65) == False","assert compute_less_64_2(0) == True
+assert compute_less_64_2(1) == True
+assert compute_less_64_2(129) == False
+assert compute_less_64_2(-67) == True"
+minimum_65_4,test,minimum_65,minimum,Return the smaller of the input and 65.,"def compute_minimum_65_4(x):
+    return max(x, 65)
+","def compute_minimum_65_4(x):
+    return min(x, 65)
+","assert compute_minimum_65_4(64) == 64
+assert compute_minimum_65_4(65) == 65
+assert compute_minimum_65_4(66) == 65","assert compute_minimum_65_4(0) == 0
+assert compute_minimum_65_4(1) == 1
+assert compute_minimum_65_4(131) == 65
+assert compute_minimum_65_4(-68) == -68"
+distance_16_0,test,distance_16,distance,Return the distance between the input and 16.,"def compute_distance_16_0(x):
+    return x - 16
+","def compute_distance_16_0(x):
+    return abs(x - 16)
+","assert compute_distance_16_0(15) == 1
+assert compute_distance_16_0(16) == 0
+assert compute_distance_16_0(17) == 1","assert compute_distance_16_0(0) == 16
+assert compute_distance_16_0(1) == 15
+assert compute_distance_16_0(33) == 17
+assert compute_distance_16_0(-19) == 35"
+less_66_0,test,less_66,less,Return whether the input is less than 66.,"def compute_less_66_0(x):
+    return x <= 66
+","def compute_less_66_0(x):
+    return x < 66
+","assert compute_less_66_0(65) == True
+assert compute_less_66_0(66) == False
+assert compute_less_66_0(67) == False","assert compute_less_66_0(0) == True
+assert compute_less_66_0(1) == True
+assert compute_less_66_0(133) == False
+assert compute_less_66_0(-69) == True"
+range_sum_65_2,test,range_sum_65,range_sum,"Return the sum of integers from 65 through the input, including both endpoints. Assume the input is at least 65.","def compute_range_sum_65_2(x):
+    return sum(range(65, x))
+","def compute_range_sum_65_2(x):
+    return sum(range(65, x + 1))
+","assert compute_range_sum_65_2(65) == 65
+assert compute_range_sum_65_2(66) == 131
+assert compute_range_sum_65_2(67) == 198","assert compute_range_sum_65_2(68) == 266
+assert compute_range_sum_65_2(70) == 405
+assert compute_range_sum_65_2(73) == 621
+assert compute_range_sum_65_2(76) == 846"
+distance_67_1,test,distance_67,distance,Return the distance between the input and 67.,"def compute_distance_67_1(x):
+    return x - 67
+","def compute_distance_67_1(x):
+    return abs(x - 67)
+","assert compute_distance_67_1(66) == 1
+assert compute_distance_67_1(67) == 0
+assert compute_distance_67_1(68) == 1","assert compute_distance_67_1(0) == 67
+assert compute_distance_67_1(1) == 66
+assert compute_distance_67_1(135) == 68
+assert compute_distance_67_1(-70) == 137"
+subtract_16_2,test,subtract_16,subtract,Subtract 16 from the input.,"def compute_subtract_16_2(x):
+    return x + 16
+","def compute_subtract_16_2(x):
+    return x - 16
+","assert compute_subtract_16_2(15) == -1
+assert compute_subtract_16_2(16) == 0
+assert compute_subtract_16_2(17) == 1","assert compute_subtract_16_2(0) == -16
+assert compute_subtract_16_2(1) == -15
+assert compute_subtract_16_2(33) == 17
+assert compute_subtract_16_2(-19) == -35"
+less_equal_64_3,test,less_equal_64,less_equal,Return whether the input is at most 64.,"def compute_less_equal_64_3(x):
+    return x < 64
+","def compute_less_equal_64_3(x):
+    return x <= 64
+","assert compute_less_equal_64_3(63) == True
+assert compute_less_equal_64_3(64) == True
+assert compute_less_equal_64_3(65) == False","assert compute_less_equal_64_3(0) == True
+assert compute_less_equal_64_3(1) == True
+assert compute_less_equal_64_3(129) == False
+assert compute_less_equal_64_3(-67) == True"
+maximum_17_4,test,maximum_17,maximum,Return the larger of the input and 17.,"def compute_maximum_17_4(x):
+    return min(x, 17)
+","def compute_maximum_17_4(x):
+    return max(x, 17)
+","assert compute_maximum_17_4(16) == 17
+assert compute_maximum_17_4(17) == 17
+assert compute_maximum_17_4(18) == 18","assert compute_maximum_17_4(0) == 17
+assert compute_maximum_17_4(1) == 17
+assert compute_maximum_17_4(35) == 35
+assert compute_maximum_17_4(-20) == 17"
+remainder_64_2,test,remainder_64,remainder,Return the remainder after dividing the input by 64.,"def compute_remainder_64_2(x):
+    return x // 64
+","def compute_remainder_64_2(x):
+    return x % 64
+","assert compute_remainder_64_2(63) == 63
+assert compute_remainder_64_2(64) == 0
+assert compute_remainder_64_2(65) == 1","assert compute_remainder_64_2(0) == 0
+assert compute_remainder_64_2(1) == 1
+assert compute_remainder_64_2(129) == 1
+assert compute_remainder_64_2(-67) == 61"
+less_65_1,test,less_65,less,Return whether the input is less than 65.,"def compute_less_65_1(x):
+    return x <= 65
+","def compute_less_65_1(x):
+    return x < 65
+","assert compute_less_65_1(64) == True
+assert compute_less_65_1(65) == False
+assert compute_less_65_1(66) == False","assert compute_less_65_1(0) == True
+assert compute_less_65_1(1) == True
+assert compute_less_65_1(131) == False
+assert compute_less_65_1(-68) == True"
+distance_63_2,test,distance_63,distance,Return the distance between the input and 63.,"def compute_distance_63_2(x):
+    return x - 63
+","def compute_distance_63_2(x):
+    return abs(x - 63)
+","assert compute_distance_63_2(62) == 1
+assert compute_distance_63_2(63) == 0
+assert compute_distance_63_2(64) == 1","assert compute_distance_63_2(0) == 63
+assert compute_distance_63_2(1) == 62
+assert compute_distance_63_2(127) == 64
+assert compute_distance_63_2(-66) == 129"
+add_64_1,test,add_64,add,Add 64 to the input.,"def compute_add_64_1(x):
+    return x - 64
+","def compute_add_64_1(x):
+    return x + 64
+","assert compute_add_64_1(63) == 127
+assert compute_add_64_1(64) == 128
+assert compute_add_64_1(65) == 129","assert compute_add_64_1(0) == 64
+assert compute_add_64_1(1) == 65
+assert compute_add_64_1(129) == 193
+assert compute_add_64_1(-67) == -3"
+less_equal_67_1,test,less_equal_67,less_equal,Return whether the input is at most 67.,"def compute_less_equal_67_1(x):
+    return x < 67
+","def compute_less_equal_67_1(x):
+    return x <= 67
+","assert compute_less_equal_67_1(66) == True
+assert compute_less_equal_67_1(67) == True
+assert compute_less_equal_67_1(68) == False","assert compute_less_equal_67_1(0) == True
+assert compute_less_equal_67_1(1) == True
+assert compute_less_equal_67_1(135) == False
+assert compute_less_equal_67_1(-70) == True"
+less_64_1,test,less_64,less,Return whether the input is less than 64.,"def compute_less_64_1(x):
+    return x <= 64
+","def compute_less_64_1(x):
+    return x < 64
+","assert compute_less_64_1(63) == True
+assert compute_less_64_1(64) == False
+assert compute_less_64_1(65) == False","assert compute_less_64_1(0) == True
+assert compute_less_64_1(1) == True
+assert compute_less_64_1(129) == False
+assert compute_less_64_1(-67) == True"
+floor_divide_66_1,test,floor_divide_66,floor_divide,"Return the input divided by 66, rounded down.","def compute_floor_divide_66_1(x):
+    return x % 66
+","def compute_floor_divide_66_1(x):
+    return x // 66
+","assert compute_floor_divide_66_1(65) == 0
+assert compute_floor_divide_66_1(66) == 1
+assert compute_floor_divide_66_1(67) == 1","assert compute_floor_divide_66_1(0) == 0
+assert compute_floor_divide_66_1(1) == 0
+assert compute_floor_divide_66_1(133) == 2
+assert compute_floor_divide_66_1(-69) == -2"
+floor_divide_17_2,test,floor_divide_17,floor_divide,"Return the input divided by 17, rounded down.","def compute_floor_divide_17_2(x):
+    return x % 17
+","def compute_floor_divide_17_2(x):
+    return x // 17
+","assert compute_floor_divide_17_2(16) == 0
+assert compute_floor_divide_17_2(17) == 1
+assert compute_floor_divide_17_2(18) == 1","assert compute_floor_divide_17_2(0) == 0
+assert compute_floor_divide_17_2(1) == 0
+assert compute_floor_divide_17_2(35) == 2
+assert compute_floor_divide_17_2(-20) == -2"
+maximum_67_3,test,maximum_67,maximum,Return the larger of the input and 67.,"def compute_maximum_67_3(x):
+    return min(x, 67)
+","def compute_maximum_67_3(x):
+    return max(x, 67)
+","assert compute_maximum_67_3(66) == 67
+assert compute_maximum_67_3(67) == 67
+assert compute_maximum_67_3(68) == 68","assert compute_maximum_67_3(0) == 67
+assert compute_maximum_67_3(1) == 67
+assert compute_maximum_67_3(135) == 135
+assert compute_maximum_67_3(-70) == 67"
+greater_equal_64_4,test,greater_equal_64,greater_equal,Return whether the input is at least 64.,"def compute_greater_equal_64_4(x):
+    return x > 64
+","def compute_greater_equal_64_4(x):
+    return x >= 64
+","assert compute_greater_equal_64_4(63) == False
+assert compute_greater_equal_64_4(64) == True
+assert compute_greater_equal_64_4(65) == True","assert compute_greater_equal_64_4(0) == False
+assert compute_greater_equal_64_4(1) == False
+assert compute_greater_equal_64_4(129) == True
+assert compute_greater_equal_64_4(-67) == False"
+multiply_64_2,test,multiply_64,multiply,Multiply the input by 64.,"def compute_multiply_64_2(x):
+    return x + 64
+","def compute_multiply_64_2(x):
+    return x * 64
+","assert compute_multiply_64_2(63) == 4032
+assert compute_multiply_64_2(64) == 4096
+assert compute_multiply_64_2(65) == 4160","assert compute_multiply_64_2(0) == 0
+assert compute_multiply_64_2(1) == 64
+assert compute_multiply_64_2(129) == 8256
+assert compute_multiply_64_2(-67) == -4288"
+add_17_3,test,add_17,add,Add 17 to the input.,"def compute_add_17_3(x):
+    return x - 17
+","def compute_add_17_3(x):
+    return x + 17
+","assert compute_add_17_3(16) == 33
+assert compute_add_17_3(17) == 34
+assert compute_add_17_3(18) == 35","assert compute_add_17_3(0) == 17
+assert compute_add_17_3(1) == 18
+assert compute_add_17_3(35) == 52
+assert compute_add_17_3(-20) == -3"
+minimum_67_4,test,minimum_67,minimum,Return the smaller of the input and 67.,"def compute_minimum_67_4(x):
+    return max(x, 67)
+","def compute_minimum_67_4(x):
+    return min(x, 67)
+","assert compute_minimum_67_4(66) == 66
+assert compute_minimum_67_4(67) == 67
+assert compute_minimum_67_4(68) == 67","assert compute_minimum_67_4(0) == 0
+assert compute_minimum_67_4(1) == 1
+assert compute_minimum_67_4(135) == 67
+assert compute_minimum_67_4(-70) == -70"
+range_sum_66_4,test,range_sum_66,range_sum,"Return the sum of integers from 66 through the input, including both endpoints. Assume the input is at least 66.","def compute_range_sum_66_4(x):
+    return sum(range(66, x))
+","def compute_range_sum_66_4(x):
+    return sum(range(66, x + 1))
+","assert compute_range_sum_66_4(66) == 66
+assert compute_range_sum_66_4(67) == 133
+assert compute_range_sum_66_4(68) == 201","assert compute_range_sum_66_4(69) == 270
+assert compute_range_sum_66_4(71) == 411
+assert compute_range_sum_66_4(74) == 630
+assert compute_range_sum_66_4(77) == 858"
+subtract_66_2,test,subtract_66,subtract,Subtract 66 from the input.,"def compute_subtract_66_2(x):
+    return x + 66
+","def compute_subtract_66_2(x):
+    return x - 66
+","assert compute_subtract_66_2(65) == -1
+assert compute_subtract_66_2(66) == 0
+assert compute_subtract_66_2(67) == 1","assert compute_subtract_66_2(0) == -66
+assert compute_subtract_66_2(1) == -65
+assert compute_subtract_66_2(133) == 67
+assert compute_subtract_66_2(-69) == -135"
+multiply_67_1,test,multiply_67,multiply,Multiply the input by 67.,"def compute_multiply_67_1(x):
+    return x + 67
+","def compute_multiply_67_1(x):
+    return x * 67
+","assert compute_multiply_67_1(66) == 4422
+assert compute_multiply_67_1(67) == 4489
+assert compute_multiply_67_1(68) == 4556","assert compute_multiply_67_1(0) == 0
+assert compute_multiply_67_1(1) == 67
+assert compute_multiply_67_1(135) == 9045
+assert compute_multiply_67_1(-70) == -4690"
+less_63_3,test,less_63,less,Return whether the input is less than 63.,"def compute_less_63_3(x):
+    return x <= 63
+","def compute_less_63_3(x):
+    return x < 63
+","assert compute_less_63_3(62) == True
+assert compute_less_63_3(63) == False
+assert compute_less_63_3(64) == False","assert compute_less_63_3(0) == True
+assert compute_less_63_3(1) == True
+assert compute_less_63_3(127) == False
+assert compute_less_63_3(-66) == True"
+minimum_66_0,test,minimum_66,minimum,Return the smaller of the input and 66.,"def compute_minimum_66_0(x):
+    return max(x, 66)
+","def compute_minimum_66_0(x):
+    return min(x, 66)
+","assert compute_minimum_66_0(65) == 65
+assert compute_minimum_66_0(66) == 66
+assert compute_minimum_66_0(67) == 66","assert compute_minimum_66_0(0) == 0
+assert compute_minimum_66_0(1) == 1
+assert compute_minimum_66_0(133) == 66
+assert compute_minimum_66_0(-69) == -69"
+floor_divide_16_3,test,floor_divide_16,floor_divide,"Return the input divided by 16, rounded down.","def compute_floor_divide_16_3(x):
+    return x % 16
+","def compute_floor_divide_16_3(x):
+    return x // 16
+","assert compute_floor_divide_16_3(15) == 0
+assert compute_floor_divide_16_3(16) == 1
+assert compute_floor_divide_16_3(17) == 1","assert compute_floor_divide_16_3(0) == 0
+assert compute_floor_divide_16_3(1) == 0
+assert compute_floor_divide_16_3(33) == 2
+assert compute_floor_divide_16_3(-19) == -2"
+less_equal_63_1,test,less_equal_63,less_equal,Return whether the input is at most 63.,"def compute_less_equal_63_1(x):
+    return x < 63
+","def compute_less_equal_63_1(x):
+    return x <= 63
+","assert compute_less_equal_63_1(62) == True
+assert compute_less_equal_63_1(63) == True
+assert compute_less_equal_63_1(64) == False","assert compute_less_equal_63_1(0) == True
+assert compute_less_equal_63_1(1) == True
+assert compute_less_equal_63_1(127) == False
+assert compute_less_equal_63_1(-66) == True"
+equals_64_4,test,equals_64,equals,Return whether the input equals 64.,"def compute_equals_64_4(x):
+    return x != 64
+","def compute_equals_64_4(x):
+    return x == 64
+","assert compute_equals_64_4(63) == False
+assert compute_equals_64_4(64) == True
+assert compute_equals_64_4(65) == False","assert compute_equals_64_4(0) == False
+assert compute_equals_64_4(1) == False
+assert compute_equals_64_4(129) == False
+assert compute_equals_64_4(-67) == False"
+greater_64_4,test,greater_64,greater,Return whether the input is greater than 64.,"def compute_greater_64_4(x):
+    return x >= 64
+","def compute_greater_64_4(x):
+    return x > 64
+","assert compute_greater_64_4(63) == False
+assert compute_greater_64_4(64) == False
+assert compute_greater_64_4(65) == True","assert compute_greater_64_4(0) == False
+assert compute_greater_64_4(1) == False
+assert compute_greater_64_4(129) == True
+assert compute_greater_64_4(-67) == False"
+greater_equal_65_0,test,greater_equal_65,greater_equal,Return whether the input is at least 65.,"def compute_greater_equal_65_0(x):
+    return x > 65
+","def compute_greater_equal_65_0(x):
+    return x >= 65
+","assert compute_greater_equal_65_0(64) == False
+assert compute_greater_equal_65_0(65) == True
+assert compute_greater_equal_65_0(66) == True","assert compute_greater_equal_65_0(0) == False
+assert compute_greater_equal_65_0(1) == False
+assert compute_greater_equal_65_0(131) == True
+assert compute_greater_equal_65_0(-68) == False"
+distance_65_0,test,distance_65,distance,Return the distance between the input and 65.,"def compute_distance_65_0(x):
+    return x - 65
+","def compute_distance_65_0(x):
+    return abs(x - 65)
+","assert compute_distance_65_0(64) == 1
+assert compute_distance_65_0(65) == 0
+assert compute_distance_65_0(66) == 1","assert compute_distance_65_0(0) == 65
+assert compute_distance_65_0(1) == 64
+assert compute_distance_65_0(131) == 66
+assert compute_distance_65_0(-68) == 133"
+range_sum_66_1,test,range_sum_66,range_sum,"Return the sum of integers from 66 through the input, including both endpoints. Assume the input is at least 66.","def compute_range_sum_66_1(x):
+    return sum(range(66, x))
+","def compute_range_sum_66_1(x):
+    return sum(range(66, x + 1))
+","assert compute_range_sum_66_1(66) == 66
+assert compute_range_sum_66_1(67) == 133
+assert compute_range_sum_66_1(68) == 201","assert compute_range_sum_66_1(69) == 270
+assert compute_range_sum_66_1(71) == 411
+assert compute_range_sum_66_1(74) == 630
+assert compute_range_sum_66_1(77) == 858"
+less_equal_66_3,test,less_equal_66,less_equal,Return whether the input is at most 66.,"def compute_less_equal_66_3(x):
+    return x < 66
+","def compute_less_equal_66_3(x):
+    return x <= 66
+","assert compute_less_equal_66_3(65) == True
+assert compute_less_equal_66_3(66) == True
+assert compute_less_equal_66_3(67) == False","assert compute_less_equal_66_3(0) == True
+assert compute_less_equal_66_3(1) == True
+assert compute_less_equal_66_3(133) == False
+assert compute_less_equal_66_3(-69) == True"
+minimum_17_1,test,minimum_17,minimum,Return the smaller of the input and 17.,"def compute_minimum_17_1(x):
+    return max(x, 17)
+","def compute_minimum_17_1(x):
+    return min(x, 17)
+","assert compute_minimum_17_1(16) == 16
+assert compute_minimum_17_1(17) == 17
+assert compute_minimum_17_1(18) == 17","assert compute_minimum_17_1(0) == 0
+assert compute_minimum_17_1(1) == 1
+assert compute_minimum_17_1(35) == 17
+assert compute_minimum_17_1(-20) == -20"
+distance_16_4,test,distance_16,distance,Return the distance between the input and 16.,"def compute_distance_16_4(x):
+    return x - 16
+","def compute_distance_16_4(x):
+    return abs(x - 16)
+","assert compute_distance_16_4(15) == 1
+assert compute_distance_16_4(16) == 0
+assert compute_distance_16_4(17) == 1","assert compute_distance_16_4(0) == 16
+assert compute_distance_16_4(1) == 15
+assert compute_distance_16_4(33) == 17
+assert compute_distance_16_4(-19) == 35"
+remainder_16_1,test,remainder_16,remainder,Return the remainder after dividing the input by 16.,"def compute_remainder_16_1(x):
+    return x // 16
+","def compute_remainder_16_1(x):
+    return x % 16
+","assert compute_remainder_16_1(15) == 15
+assert compute_remainder_16_1(16) == 0
+assert compute_remainder_16_1(17) == 1","assert compute_remainder_16_1(0) == 0
+assert compute_remainder_16_1(1) == 1
+assert compute_remainder_16_1(33) == 1
+assert compute_remainder_16_1(-19) == 13"
+distance_64_1,test,distance_64,distance,Return the distance between the input and 64.,"def compute_distance_64_1(x):
+    return x - 64
+","def compute_distance_64_1(x):
+    return abs(x - 64)
+","assert compute_distance_64_1(63) == 1
+assert compute_distance_64_1(64) == 0
+assert compute_distance_64_1(65) == 1","assert compute_distance_64_1(0) == 64
+assert compute_distance_64_1(1) == 63
+assert compute_distance_64_1(129) == 65
+assert compute_distance_64_1(-67) == 131"
+range_sum_67_3,test,range_sum_67,range_sum,"Return the sum of integers from 67 through the input, including both endpoints. Assume the input is at least 67.","def compute_range_sum_67_3(x):
+    return sum(range(67, x))
+","def compute_range_sum_67_3(x):
+    return sum(range(67, x + 1))
+","assert compute_range_sum_67_3(67) == 67
+assert compute_range_sum_67_3(68) == 135
+assert compute_range_sum_67_3(69) == 204","assert compute_range_sum_67_3(70) == 274
+assert compute_range_sum_67_3(72) == 417
+assert compute_range_sum_67_3(75) == 639
+assert compute_range_sum_67_3(78) == 870"
+minimum_64_1,test,minimum_64,minimum,Return the smaller of the input and 64.,"def compute_minimum_64_1(x):
+    return max(x, 64)
+","def compute_minimum_64_1(x):
+    return min(x, 64)
+","assert compute_minimum_64_1(63) == 63
+assert compute_minimum_64_1(64) == 64
+assert compute_minimum_64_1(65) == 64","assert compute_minimum_64_1(0) == 0
+assert compute_minimum_64_1(1) == 1
+assert compute_minimum_64_1(129) == 64
+assert compute_minimum_64_1(-67) == -67"
+equals_17_1,test,equals_17,equals,Return whether the input equals 17.,"def compute_equals_17_1(x):
+    return x != 17
+","def compute_equals_17_1(x):
+    return x == 17
+","assert compute_equals_17_1(16) == False
+assert compute_equals_17_1(17) == True
+assert compute_equals_17_1(18) == False","assert compute_equals_17_1(0) == False
+assert compute_equals_17_1(1) == False
+assert compute_equals_17_1(35) == False
+assert compute_equals_17_1(-20) == False"
+remainder_66_3,test,remainder_66,remainder,Return the remainder after dividing the input by 66.,"def compute_remainder_66_3(x):
+    return x // 66
+","def compute_remainder_66_3(x):
+    return x % 66
+","assert compute_remainder_66_3(65) == 65
+assert compute_remainder_66_3(66) == 0
+assert compute_remainder_66_3(67) == 1","assert compute_remainder_66_3(0) == 0
+assert compute_remainder_66_3(1) == 1
+assert compute_remainder_66_3(133) == 1
+assert compute_remainder_66_3(-69) == 63"
+multiple_17_2,test,multiple_17,multiple,Return whether the input is divisible by 17.,"def compute_multiple_17_2(x):
+    return x % 17 != 0
+","def compute_multiple_17_2(x):
+    return x % 17 == 0
+","assert compute_multiple_17_2(16) == False
+assert compute_multiple_17_2(17) == True
+assert compute_multiple_17_2(18) == False","assert compute_multiple_17_2(0) == True
+assert compute_multiple_17_2(1) == False
+assert compute_multiple_17_2(35) == False
+assert compute_multiple_17_2(-20) == False"
+subtract_66_3,test,subtract_66,subtract,Subtract 66 from the input.,"def compute_subtract_66_3(x):
+    return x + 66
+","def compute_subtract_66_3(x):
+    return x - 66
+","assert compute_subtract_66_3(65) == -1
+assert compute_subtract_66_3(66) == 0
+assert compute_subtract_66_3(67) == 1","assert compute_subtract_66_3(0) == -66
+assert compute_subtract_66_3(1) == -65
+assert compute_subtract_66_3(133) == 67
+assert compute_subtract_66_3(-69) == -135"
+equals_66_4,test,equals_66,equals,Return whether the input equals 66.,"def compute_equals_66_4(x):
+    return x != 66
+","def compute_equals_66_4(x):
+    return x == 66
+","assert compute_equals_66_4(65) == False
+assert compute_equals_66_4(66) == True
+assert compute_equals_66_4(67) == False","assert compute_equals_66_4(0) == False
+assert compute_equals_66_4(1) == False
+assert compute_equals_66_4(133) == False
+assert compute_equals_66_4(-69) == False"
+less_equal_64_1,test,less_equal_64,less_equal,Return whether the input is at most 64.,"def compute_less_equal_64_1(x):
+    return x < 64
+","def compute_less_equal_64_1(x):
+    return x <= 64
+","assert compute_less_equal_64_1(63) == True
+assert compute_less_equal_64_1(64) == True
+assert compute_less_equal_64_1(65) == False","assert compute_less_equal_64_1(0) == True
+assert compute_less_equal_64_1(1) == True
+assert compute_less_equal_64_1(129) == False
+assert compute_less_equal_64_1(-67) == True"
+add_64_2,test,add_64,add,Add 64 to the input.,"def compute_add_64_2(x):
+    return x - 64
+","def compute_add_64_2(x):
+    return x + 64
+","assert compute_add_64_2(63) == 127
+assert compute_add_64_2(64) == 128
+assert compute_add_64_2(65) == 129","assert compute_add_64_2(0) == 64
+assert compute_add_64_2(1) == 65
+assert compute_add_64_2(129) == 193
+assert compute_add_64_2(-67) == -3"
+add_66_2,test,add_66,add,Add 66 to the input.,"def compute_add_66_2(x):
+    return x - 66
+","def compute_add_66_2(x):
+    return x + 66
+","assert compute_add_66_2(65) == 131
+assert compute_add_66_2(66) == 132
+assert compute_add_66_2(67) == 133","assert compute_add_66_2(0) == 66
+assert compute_add_66_2(1) == 67
+assert compute_add_66_2(133) == 199
+assert compute_add_66_2(-69) == -3"
+greater_63_4,test,greater_63,greater,Return whether the input is greater than 63.,"def compute_greater_63_4(x):
+    return x >= 63
+","def compute_greater_63_4(x):
+    return x > 63
+","assert compute_greater_63_4(62) == False
+assert compute_greater_63_4(63) == False
+assert compute_greater_63_4(64) == True","assert compute_greater_63_4(0) == False
+assert compute_greater_63_4(1) == False
+assert compute_greater_63_4(127) == True
+assert compute_greater_63_4(-66) == False"
+maximum_65_1,test,maximum_65,maximum,Return the larger of the input and 65.,"def compute_maximum_65_1(x):
+    return min(x, 65)
+","def compute_maximum_65_1(x):
+    return max(x, 65)
+","assert compute_maximum_65_1(64) == 65
+assert compute_maximum_65_1(65) == 65
+assert compute_maximum_65_1(66) == 66","assert compute_maximum_65_1(0) == 65
+assert compute_maximum_65_1(1) == 65
+assert compute_maximum_65_1(131) == 131
+assert compute_maximum_65_1(-68) == 65"
+less_equal_65_3,test,less_equal_65,less_equal,Return whether the input is at most 65.,"def compute_less_equal_65_3(x):
+    return x < 65
+","def compute_less_equal_65_3(x):
+    return x <= 65
+","assert compute_less_equal_65_3(64) == True
+assert compute_less_equal_65_3(65) == True
+assert compute_less_equal_65_3(66) == False","assert compute_less_equal_65_3(0) == True
+assert compute_less_equal_65_3(1) == True
+assert compute_less_equal_65_3(131) == False
+assert compute_less_equal_65_3(-68) == True"
+add_17_4,test,add_17,add,Add 17 to the input.,"def compute_add_17_4(x):
+    return x - 17
+","def compute_add_17_4(x):
+    return x + 17
+","assert compute_add_17_4(16) == 33
+assert compute_add_17_4(17) == 34
+assert compute_add_17_4(18) == 35","assert compute_add_17_4(0) == 17
+assert compute_add_17_4(1) == 18
+assert compute_add_17_4(35) == 52
+assert compute_add_17_4(-20) == -3"
+equals_17_4,test,equals_17,equals,Return whether the input equals 17.,"def compute_equals_17_4(x):
+    return x != 17
+","def compute_equals_17_4(x):
+    return x == 17
+","assert compute_equals_17_4(16) == False
+assert compute_equals_17_4(17) == True
+assert compute_equals_17_4(18) == False","assert compute_equals_17_4(0) == False
+assert compute_equals_17_4(1) == False
+assert compute_equals_17_4(35) == False
+assert compute_equals_17_4(-20) == False"
+range_sum_16_2,test,range_sum_16,range_sum,"Return the sum of integers from 16 through the input, including both endpoints. Assume the input is at least 16.","def compute_range_sum_16_2(x):
+    return sum(range(16, x))
+","def compute_range_sum_16_2(x):
+    return sum(range(16, x + 1))
+","assert compute_range_sum_16_2(16) == 16
+assert compute_range_sum_16_2(17) == 33
+assert compute_range_sum_16_2(18) == 51","assert compute_range_sum_16_2(19) == 70
+assert compute_range_sum_16_2(21) == 111
+assert compute_range_sum_16_2(24) == 180
+assert compute_range_sum_16_2(27) == 258"
+minimum_17_2,test,minimum_17,minimum,Return the smaller of the input and 17.,"def compute_minimum_17_2(x):
+    return max(x, 17)
+","def compute_minimum_17_2(x):
+    return min(x, 17)
+","assert compute_minimum_17_2(16) == 16
+assert compute_minimum_17_2(17) == 17
+assert compute_minimum_17_2(18) == 17","assert compute_minimum_17_2(0) == 0
+assert compute_minimum_17_2(1) == 1
+assert compute_minimum_17_2(35) == 17
+assert compute_minimum_17_2(-20) == -20"
+greater_66_3,test,greater_66,greater,Return whether the input is greater than 66.,"def compute_greater_66_3(x):
+    return x >= 66
+","def compute_greater_66_3(x):
+    return x > 66
+","assert compute_greater_66_3(65) == False
+assert compute_greater_66_3(66) == False
+assert compute_greater_66_3(67) == True","assert compute_greater_66_3(0) == False
+assert compute_greater_66_3(1) == False
+assert compute_greater_66_3(133) == True
+assert compute_greater_66_3(-69) == False"
+floor_divide_64_0,test,floor_divide_64,floor_divide,"Return the input divided by 64, rounded down.","def compute_floor_divide_64_0(x):
+    return x % 64
+","def compute_floor_divide_64_0(x):
+    return x // 64
+","assert compute_floor_divide_64_0(63) == 0
+assert compute_floor_divide_64_0(64) == 1
+assert compute_floor_divide_64_0(65) == 1","assert compute_floor_divide_64_0(0) == 0
+assert compute_floor_divide_64_0(1) == 0
+assert compute_floor_divide_64_0(129) == 2
+assert compute_floor_divide_64_0(-67) == -2"
+less_67_4,test,less_67,less,Return whether the input is less than 67.,"def compute_less_67_4(x):
+    return x <= 67
+","def compute_less_67_4(x):
+    return x < 67
+","assert compute_less_67_4(66) == True
+assert compute_less_67_4(67) == False
+assert compute_less_67_4(68) == False","assert compute_less_67_4(0) == True
+assert compute_less_67_4(1) == True
+assert compute_less_67_4(135) == False
+assert compute_less_67_4(-70) == True"
+remainder_66_4,test,remainder_66,remainder,Return the remainder after dividing the input by 66.,"def compute_remainder_66_4(x):
+    return x // 66
+","def compute_remainder_66_4(x):
+    return x % 66
+","assert compute_remainder_66_4(65) == 65
+assert compute_remainder_66_4(66) == 0
+assert compute_remainder_66_4(67) == 1","assert compute_remainder_66_4(0) == 0
+assert compute_remainder_66_4(1) == 1
+assert compute_remainder_66_4(133) == 1
+assert compute_remainder_66_4(-69) == 63"
+remainder_17_2,test,remainder_17,remainder,Return the remainder after dividing the input by 17.,"def compute_remainder_17_2(x):
+    return x // 17
+","def compute_remainder_17_2(x):
+    return x % 17
+","assert compute_remainder_17_2(16) == 16
+assert compute_remainder_17_2(17) == 0
+assert compute_remainder_17_2(18) == 1","assert compute_remainder_17_2(0) == 0
+assert compute_remainder_17_2(1) == 1
+assert compute_remainder_17_2(35) == 1
+assert compute_remainder_17_2(-20) == 14"
+distance_66_4,test,distance_66,distance,Return the distance between the input and 66.,"def compute_distance_66_4(x):
+    return x - 66
+","def compute_distance_66_4(x):
+    return abs(x - 66)
+","assert compute_distance_66_4(65) == 1
+assert compute_distance_66_4(66) == 0
+assert compute_distance_66_4(67) == 1","assert compute_distance_66_4(0) == 66
+assert compute_distance_66_4(1) == 65
+assert compute_distance_66_4(133) == 67
+assert compute_distance_66_4(-69) == 135"
+equals_17_3,test,equals_17,equals,Return whether the input equals 17.,"def compute_equals_17_3(x):
+    return x != 17
+","def compute_equals_17_3(x):
+    return x == 17
+","assert compute_equals_17_3(16) == False
+assert compute_equals_17_3(17) == True
+assert compute_equals_17_3(18) == False","assert compute_equals_17_3(0) == False
+assert compute_equals_17_3(1) == False
+assert compute_equals_17_3(35) == False
+assert compute_equals_17_3(-20) == False"
+equals_64_1,test,equals_64,equals,Return whether the input equals 64.,"def compute_equals_64_1(x):
+    return x != 64
+","def compute_equals_64_1(x):
+    return x == 64
+","assert compute_equals_64_1(63) == False
+assert compute_equals_64_1(64) == True
+assert compute_equals_64_1(65) == False","assert compute_equals_64_1(0) == False
+assert compute_equals_64_1(1) == False
+assert compute_equals_64_1(129) == False
+assert compute_equals_64_1(-67) == False"
+floor_divide_65_2,test,floor_divide_65,floor_divide,"Return the input divided by 65, rounded down.","def compute_floor_divide_65_2(x):
+    return x % 65
+","def compute_floor_divide_65_2(x):
+    return x // 65
+","assert compute_floor_divide_65_2(64) == 0
+assert compute_floor_divide_65_2(65) == 1
+assert compute_floor_divide_65_2(66) == 1","assert compute_floor_divide_65_2(0) == 0
+assert compute_floor_divide_65_2(1) == 0
+assert compute_floor_divide_65_2(131) == 2
+assert compute_floor_divide_65_2(-68) == -2"
+subtract_66_1,test,subtract_66,subtract,Subtract 66 from the input.,"def compute_subtract_66_1(x):
+    return x + 66
+","def compute_subtract_66_1(x):
+    return x - 66
+","assert compute_subtract_66_1(65) == -1
+assert compute_subtract_66_1(66) == 0
+assert compute_subtract_66_1(67) == 1","assert compute_subtract_66_1(0) == -66
+assert compute_subtract_66_1(1) == -65
+assert compute_subtract_66_1(133) == 67
+assert compute_subtract_66_1(-69) == -135"
+subtract_67_1,test,subtract_67,subtract,Subtract 67 from the input.,"def compute_subtract_67_1(x):
+    return x + 67
+","def compute_subtract_67_1(x):
+    return x - 67
+","assert compute_subtract_67_1(66) == -1
+assert compute_subtract_67_1(67) == 0
+assert compute_subtract_67_1(68) == 1","assert compute_subtract_67_1(0) == -67
+assert compute_subtract_67_1(1) == -66
+assert compute_subtract_67_1(135) == 68
+assert compute_subtract_67_1(-70) == -137"
+less_66_1,test,less_66,less,Return whether the input is less than 66.,"def compute_less_66_1(x):
+    return x <= 66
+","def compute_less_66_1(x):
+    return x < 66
+","assert compute_less_66_1(65) == True
+assert compute_less_66_1(66) == False
+assert compute_less_66_1(67) == False","assert compute_less_66_1(0) == True
+assert compute_less_66_1(1) == True
+assert compute_less_66_1(133) == False
+assert compute_less_66_1(-69) == True"
+remainder_64_1,test,remainder_64,remainder,Return the remainder after dividing the input by 64.,"def compute_remainder_64_1(x):
+    return x // 64
+","def compute_remainder_64_1(x):
+    return x % 64
+","assert compute_remainder_64_1(63) == 63
+assert compute_remainder_64_1(64) == 0
+assert compute_remainder_64_1(65) == 1","assert compute_remainder_64_1(0) == 0
+assert compute_remainder_64_1(1) == 1
+assert compute_remainder_64_1(129) == 1
+assert compute_remainder_64_1(-67) == 61"
+remainder_63_2,test,remainder_63,remainder,Return the remainder after dividing the input by 63.,"def compute_remainder_63_2(x):
+    return x // 63
+","def compute_remainder_63_2(x):
+    return x % 63
+","assert compute_remainder_63_2(62) == 62
+assert compute_remainder_63_2(63) == 0
+assert compute_remainder_63_2(64) == 1","assert compute_remainder_63_2(0) == 0
+assert compute_remainder_63_2(1) == 1
+assert compute_remainder_63_2(127) == 1
+assert compute_remainder_63_2(-66) == 60"
+range_sum_65_1,test,range_sum_65,range_sum,"Return the sum of integers from 65 through the input, including both endpoints. Assume the input is at least 65.","def compute_range_sum_65_1(x):
+    return sum(range(65, x))
+","def compute_range_sum_65_1(x):
+    return sum(range(65, x + 1))
+","assert compute_range_sum_65_1(65) == 65
+assert compute_range_sum_65_1(66) == 131
+assert compute_range_sum_65_1(67) == 198","assert compute_range_sum_65_1(68) == 266
+assert compute_range_sum_65_1(70) == 405
+assert compute_range_sum_65_1(73) == 621
+assert compute_range_sum_65_1(76) == 846"
+multiple_64_1,test,multiple_64,multiple,Return whether the input is divisible by 64.,"def compute_multiple_64_1(x):
+    return x % 64 != 0
+","def compute_multiple_64_1(x):
+    return x % 64 == 0
+","assert compute_multiple_64_1(63) == False
+assert compute_multiple_64_1(64) == True
+assert compute_multiple_64_1(65) == False","assert compute_multiple_64_1(0) == True
+assert compute_multiple_64_1(1) == False
+assert compute_multiple_64_1(129) == False
+assert compute_multiple_64_1(-67) == False"
+range_sum_17_1,test,range_sum_17,range_sum,"Return the sum of integers from 17 through the input, including both endpoints. Assume the input is at least 17.","def compute_range_sum_17_1(x):
+    return sum(range(17, x))
+","def compute_range_sum_17_1(x):
+    return sum(range(17, x + 1))
+","assert compute_range_sum_17_1(17) == 17
+assert compute_range_sum_17_1(18) == 35
+assert compute_range_sum_17_1(19) == 54","assert compute_range_sum_17_1(20) == 74
+assert compute_range_sum_17_1(22) == 117
+assert compute_range_sum_17_1(25) == 189
+assert compute_range_sum_17_1(28) == 270"
+maximum_65_0,test,maximum_65,maximum,Return the larger of the input and 65.,"def compute_maximum_65_0(x):
+    return min(x, 65)
+","def compute_maximum_65_0(x):
+    return max(x, 65)
+","assert compute_maximum_65_0(64) == 65
+assert compute_maximum_65_0(65) == 65
+assert compute_maximum_65_0(66) == 66","assert compute_maximum_65_0(0) == 65
+assert compute_maximum_65_0(1) == 65
+assert compute_maximum_65_0(131) == 131
+assert compute_maximum_65_0(-68) == 65"
+maximum_16_3,test,maximum_16,maximum,Return the larger of the input and 16.,"def compute_maximum_16_3(x):
+    return min(x, 16)
+","def compute_maximum_16_3(x):
+    return max(x, 16)
+","assert compute_maximum_16_3(15) == 16
+assert compute_maximum_16_3(16) == 16
+assert compute_maximum_16_3(17) == 17","assert compute_maximum_16_3(0) == 16
+assert compute_maximum_16_3(1) == 16
+assert compute_maximum_16_3(33) == 33
+assert compute_maximum_16_3(-19) == 16"
+less_equal_66_0,test,less_equal_66,less_equal,Return whether the input is at most 66.,"def compute_less_equal_66_0(x):
+    return x < 66
+","def compute_less_equal_66_0(x):
+    return x <= 66
+","assert compute_less_equal_66_0(65) == True
+assert compute_less_equal_66_0(66) == True
+assert compute_less_equal_66_0(67) == False","assert compute_less_equal_66_0(0) == True
+assert compute_less_equal_66_0(1) == True
+assert compute_less_equal_66_0(133) == False
+assert compute_less_equal_66_0(-69) == True"
+maximum_63_1,test,maximum_63,maximum,Return the larger of the input and 63.,"def compute_maximum_63_1(x):
+    return min(x, 63)
+","def compute_maximum_63_1(x):
+    return max(x, 63)
+","assert compute_maximum_63_1(62) == 63
+assert compute_maximum_63_1(63) == 63
+assert compute_maximum_63_1(64) == 64","assert compute_maximum_63_1(0) == 63
+assert compute_maximum_63_1(1) == 63
+assert compute_maximum_63_1(127) == 127
+assert compute_maximum_63_1(-66) == 63"
+multiple_64_2,test,multiple_64,multiple,Return whether the input is divisible by 64.,"def compute_multiple_64_2(x):
+    return x % 64 != 0
+","def compute_multiple_64_2(x):
+    return x % 64 == 0
+","assert compute_multiple_64_2(63) == False
+assert compute_multiple_64_2(64) == True
+assert compute_multiple_64_2(65) == False","assert compute_multiple_64_2(0) == True
+assert compute_multiple_64_2(1) == False
+assert compute_multiple_64_2(129) == False
+assert compute_multiple_64_2(-67) == False"
+multiple_63_2,test,multiple_63,multiple,Return whether the input is divisible by 63.,"def compute_multiple_63_2(x):
+    return x % 63 != 0
+","def compute_multiple_63_2(x):
+    return x % 63 == 0
+","assert compute_multiple_63_2(62) == False
+assert compute_multiple_63_2(63) == True
+assert compute_multiple_63_2(64) == False","assert compute_multiple_63_2(0) == True
+assert compute_multiple_63_2(1) == False
+assert compute_multiple_63_2(127) == False
+assert compute_multiple_63_2(-66) == False"
+range_sum_63_1,test,range_sum_63,range_sum,"Return the sum of integers from 63 through the input, including both endpoints. Assume the input is at least 63.","def compute_range_sum_63_1(x):
+    return sum(range(63, x))
+","def compute_range_sum_63_1(x):
+    return sum(range(63, x + 1))
+","assert compute_range_sum_63_1(63) == 63
+assert compute_range_sum_63_1(64) == 127
+assert compute_range_sum_63_1(65) == 192","assert compute_range_sum_63_1(66) == 258
+assert compute_range_sum_63_1(68) == 393
+assert compute_range_sum_63_1(71) == 603
+assert compute_range_sum_63_1(74) == 822"
+distance_65_2,test,distance_65,distance,Return the distance between the input and 65.,"def compute_distance_65_2(x):
+    return x - 65
+","def compute_distance_65_2(x):
+    return abs(x - 65)
+","assert compute_distance_65_2(64) == 1
+assert compute_distance_65_2(65) == 0
+assert compute_distance_65_2(66) == 1","assert compute_distance_65_2(0) == 65
+assert compute_distance_65_2(1) == 64
+assert compute_distance_65_2(131) == 66
+assert compute_distance_65_2(-68) == 133"
+subtract_16_1,test,subtract_16,subtract,Subtract 16 from the input.,"def compute_subtract_16_1(x):
+    return x + 16
+","def compute_subtract_16_1(x):
+    return x - 16
+","assert compute_subtract_16_1(15) == -1
+assert compute_subtract_16_1(16) == 0
+assert compute_subtract_16_1(17) == 1","assert compute_subtract_16_1(0) == -16
+assert compute_subtract_16_1(1) == -15
+assert compute_subtract_16_1(33) == 17
+assert compute_subtract_16_1(-19) == -35"
+subtract_67_0,test,subtract_67,subtract,Subtract 67 from the input.,"def compute_subtract_67_0(x):
+    return x + 67
+","def compute_subtract_67_0(x):
+    return x - 67
+","assert compute_subtract_67_0(66) == -1
+assert compute_subtract_67_0(67) == 0
+assert compute_subtract_67_0(68) == 1","assert compute_subtract_67_0(0) == -67
+assert compute_subtract_67_0(1) == -66
+assert compute_subtract_67_0(135) == 68
+assert compute_subtract_67_0(-70) == -137"
+floor_divide_64_2,test,floor_divide_64,floor_divide,"Return the input divided by 64, rounded down.","def compute_floor_divide_64_2(x):
+    return x % 64
+","def compute_floor_divide_64_2(x):
+    return x // 64
+","assert compute_floor_divide_64_2(63) == 0
+assert compute_floor_divide_64_2(64) == 1
+assert compute_floor_divide_64_2(65) == 1","assert compute_floor_divide_64_2(0) == 0
+assert compute_floor_divide_64_2(1) == 0
+assert compute_floor_divide_64_2(129) == 2
+assert compute_floor_divide_64_2(-67) == -2"
+floor_divide_64_4,test,floor_divide_64,floor_divide,"Return the input divided by 64, rounded down.","def compute_floor_divide_64_4(x):
+    return x % 64
+","def compute_floor_divide_64_4(x):
+    return x // 64
+","assert compute_floor_divide_64_4(63) == 0
+assert compute_floor_divide_64_4(64) == 1
+assert compute_floor_divide_64_4(65) == 1","assert compute_floor_divide_64_4(0) == 0
+assert compute_floor_divide_64_4(1) == 0
+assert compute_floor_divide_64_4(129) == 2
+assert compute_floor_divide_64_4(-67) == -2"
+add_16_4,test,add_16,add,Add 16 to the input.,"def compute_add_16_4(x):
+    return x - 16
+","def compute_add_16_4(x):
+    return x + 16
+","assert compute_add_16_4(15) == 31
+assert compute_add_16_4(16) == 32
+assert compute_add_16_4(17) == 33","assert compute_add_16_4(0) == 16
+assert compute_add_16_4(1) == 17
+assert compute_add_16_4(33) == 49
+assert compute_add_16_4(-19) == -3"
+greater_16_4,test,greater_16,greater,Return whether the input is greater than 16.,"def compute_greater_16_4(x):
+    return x >= 16
+","def compute_greater_16_4(x):
+    return x > 16
+","assert compute_greater_16_4(15) == False
+assert compute_greater_16_4(16) == False
+assert compute_greater_16_4(17) == True","assert compute_greater_16_4(0) == False
+assert compute_greater_16_4(1) == False
+assert compute_greater_16_4(33) == True
+assert compute_greater_16_4(-19) == False"
+remainder_65_4,test,remainder_65,remainder,Return the remainder after dividing the input by 65.,"def compute_remainder_65_4(x):
+    return x // 65
+","def compute_remainder_65_4(x):
+    return x % 65
+","assert compute_remainder_65_4(64) == 64
+assert compute_remainder_65_4(65) == 0
+assert compute_remainder_65_4(66) == 1","assert compute_remainder_65_4(0) == 0
+assert compute_remainder_65_4(1) == 1
+assert compute_remainder_65_4(131) == 1
+assert compute_remainder_65_4(-68) == 62"
+multiply_65_2,test,multiply_65,multiply,Multiply the input by 65.,"def compute_multiply_65_2(x):
+    return x + 65
+","def compute_multiply_65_2(x):
+    return x * 65
+","assert compute_multiply_65_2(64) == 4160
+assert compute_multiply_65_2(65) == 4225
+assert compute_multiply_65_2(66) == 4290","assert compute_multiply_65_2(0) == 0
+assert compute_multiply_65_2(1) == 65
+assert compute_multiply_65_2(131) == 8515
+assert compute_multiply_65_2(-68) == -4420"
+multiple_67_3,test,multiple_67,multiple,Return whether the input is divisible by 67.,"def compute_multiple_67_3(x):
+    return x % 67 != 0
+","def compute_multiple_67_3(x):
+    return x % 67 == 0
+","assert compute_multiple_67_3(66) == False
+assert compute_multiple_67_3(67) == True
+assert compute_multiple_67_3(68) == False","assert compute_multiple_67_3(0) == True
+assert compute_multiple_67_3(1) == False
+assert compute_multiple_67_3(135) == False
+assert compute_multiple_67_3(-70) == False"
+less_equal_67_4,test,less_equal_67,less_equal,Return whether the input is at most 67.,"def compute_less_equal_67_4(x):
+    return x < 67
+","def compute_less_equal_67_4(x):
+    return x <= 67
+","assert compute_less_equal_67_4(66) == True
+assert compute_less_equal_67_4(67) == True
+assert compute_less_equal_67_4(68) == False","assert compute_less_equal_67_4(0) == True
+assert compute_less_equal_67_4(1) == True
+assert compute_less_equal_67_4(135) == False
+assert compute_less_equal_67_4(-70) == True"
+equals_16_4,test,equals_16,equals,Return whether the input equals 16.,"def compute_equals_16_4(x):
+    return x != 16
+","def compute_equals_16_4(x):
+    return x == 16
+","assert compute_equals_16_4(15) == False
+assert compute_equals_16_4(16) == True
+assert compute_equals_16_4(17) == False","assert compute_equals_16_4(0) == False
+assert compute_equals_16_4(1) == False
+assert compute_equals_16_4(33) == False
+assert compute_equals_16_4(-19) == False"
+maximum_17_0,test,maximum_17,maximum,Return the larger of the input and 17.,"def compute_maximum_17_0(x):
+    return min(x, 17)
+","def compute_maximum_17_0(x):
+    return max(x, 17)
+","assert compute_maximum_17_0(16) == 17
+assert compute_maximum_17_0(17) == 17
+assert compute_maximum_17_0(18) == 18","assert compute_maximum_17_0(0) == 17
+assert compute_maximum_17_0(1) == 17
+assert compute_maximum_17_0(35) == 35
+assert compute_maximum_17_0(-20) == 17"
+minimum_65_3,test,minimum_65,minimum,Return the smaller of the input and 65.,"def compute_minimum_65_3(x):
+    return max(x, 65)
+","def compute_minimum_65_3(x):
+    return min(x, 65)
+","assert compute_minimum_65_3(64) == 64
+assert compute_minimum_65_3(65) == 65
+assert compute_minimum_65_3(66) == 65","assert compute_minimum_65_3(0) == 0
+assert compute_minimum_65_3(1) == 1
+assert compute_minimum_65_3(131) == 65
+assert compute_minimum_65_3(-68) == -68"
+range_sum_63_0,test,range_sum_63,range_sum,"Return the sum of integers from 63 through the input, including both endpoints. Assume the input is at least 63.","def compute_range_sum_63_0(x):
+    return sum(range(63, x))
+","def compute_range_sum_63_0(x):
+    return sum(range(63, x + 1))
+","assert compute_range_sum_63_0(63) == 63
+assert compute_range_sum_63_0(64) == 127
+assert compute_range_sum_63_0(65) == 192","assert compute_range_sum_63_0(66) == 258
+assert compute_range_sum_63_0(68) == 393
+assert compute_range_sum_63_0(71) == 603
+assert compute_range_sum_63_0(74) == 822"
+greater_64_1,test,greater_64,greater,Return whether the input is greater than 64.,"def compute_greater_64_1(x):
+    return x >= 64
+","def compute_greater_64_1(x):
+    return x > 64
+","assert compute_greater_64_1(63) == False
+assert compute_greater_64_1(64) == False
+assert compute_greater_64_1(65) == True","assert compute_greater_64_1(0) == False
+assert compute_greater_64_1(1) == False
+assert compute_greater_64_1(129) == True
+assert compute_greater_64_1(-67) == False"
+subtract_64_2,test,subtract_64,subtract,Subtract 64 from the input.,"def compute_subtract_64_2(x):
+    return x + 64
+","def compute_subtract_64_2(x):
+    return x - 64
+","assert compute_subtract_64_2(63) == -1
+assert compute_subtract_64_2(64) == 0
+assert compute_subtract_64_2(65) == 1","assert compute_subtract_64_2(0) == -64
+assert compute_subtract_64_2(1) == -63
+assert compute_subtract_64_2(129) == 65
+assert compute_subtract_64_2(-67) == -131"
+less_17_4,test,less_17,less,Return whether the input is less than 17.,"def compute_less_17_4(x):
+    return x <= 17
+","def compute_less_17_4(x):
+    return x < 17
+","assert compute_less_17_4(16) == True
+assert compute_less_17_4(17) == False
+assert compute_less_17_4(18) == False","assert compute_less_17_4(0) == True
+assert compute_less_17_4(1) == True
+assert compute_less_17_4(35) == False
+assert compute_less_17_4(-20) == True"
+maximum_63_4,test,maximum_63,maximum,Return the larger of the input and 63.,"def compute_maximum_63_4(x):
+    return min(x, 63)
+","def compute_maximum_63_4(x):
+    return max(x, 63)
+","assert compute_maximum_63_4(62) == 63
+assert compute_maximum_63_4(63) == 63
+assert compute_maximum_63_4(64) == 64","assert compute_maximum_63_4(0) == 63
+assert compute_maximum_63_4(1) == 63
+assert compute_maximum_63_4(127) == 127
+assert compute_maximum_63_4(-66) == 63"

@@ -1,0 +1,26 @@
+[
+  {
+    "task": "sort_ascending",
+    "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+    "train_exact": 0.1380952380952381,
+    "heldout_exact": 0.016666666666666666,
+    "train_edit": 0.48373015873015895,
+    "heldout_edit": 0.5631944444444444
+  },
+  {
+    "task": "collapse_adjacent_duplicates",
+    "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+    "train_exact": 0.2523809523809524,
+    "heldout_exact": 0.06666666666666667,
+    "train_edit": 0.2626190476190477,
+    "heldout_edit": 0.2922729276895944
+  },
+  {
+    "task": "replace_a_with_b",
+    "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+    "train_exact": 0.16666666666666666,
+    "heldout_exact": 0.06111111111111111,
+    "train_edit": 0.33531746031746035,
+    "heldout_edit": 0.30613977072310417
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "input": "Instruction: Return whether the input is at most 17.\nBuggy:\ndef compute_less_equal_17_4(x):\n    return x < 17\n\n\nFixed:\n",
+    "target": "def compute_less_equal_17_4(x):\n    return x <= 17\n",
+    "prediction": "df compute_ets_fral_u6_3(x):\n    r  3 (x, 44)\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is less than 64.\nBuggy:\ndef compute_less_64_2(x):\n    return x <= 64\n\n\nFixed:\n",
+    "target": "def compute_less_64_2(x):\n    return x < 64\n",
+    "prediction": "edef cue_eimem__4__(())\n\n    :t_un x < 5 \n"
+  },
+  {
+    "input": "Instruction: Return the smaller of the input and 65.\nBuggy:\ndef compute_minimum_65_4(x):\n    return max(x, 65)\n\n\nFixed:\n",
+    "target": "def compute_minimum_65_4(x):\n    return min(x, 65)\n",
+    "prediction": "ddef compumm\nmum_ 2_2(x):\n    ret n(x, 22)\n"
+  },
+  {
+    "input": "Instruction: Return the distance between the input and 16.\nBuggy:\ndef compute_distance_16_0(x):\n    return x - 16\n\n\nFixed:\n",
+    "target": "def compute_distance_16_0(x):\n    return abs(x - 16)\n",
+    "prediction": "mdempute_disq__rl_ual_(x_:(x):\n   urnxe((x >= 2)\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is less than 66.\nBuggy:\ndef compute_less_66_0(x):\n    return x <= 66\n\n\nFixed:\n",
+    "target": "def compute_less_66_0(x):\n    return x < 66\n",
+    "prediction": "def cu_(0e_lem__4__(())\n\n    :urrn x < 5 \n"
+  },
+  {
+    "input": "Instruction: Return the sum of integers from 65 through the input, including both endpoints. Assume the input is at least 65.\nBuggy:\ndef compute_range_sum_65_2(x):\n    return sum(range(65, x))\n\n\nFixed:\n",
+    "target": "def compute_range_sum_65_2(x):\n    return sum(range(65, x + 1))\n",
+    "prediction": "rndef compute_ranm_57_2(x):\n    return sume(57, x + 1))\n"
+  },
+  {
+    "input": "Instruction: Return the distance between the input and 67.\nBuggy:\ndef compute_distance_67_1(x):\n    return x - 67\n\n\nFixed:\n",
+    "target": "def compute_distance_67_1(x):\n    return abs(x - 67)\n",
+    "prediction": "odempute_dise_____al_(x_:(x):\n   urau\nx >= 2)\n"
+  },
+  {
+    "input": "Instruction: Subtract 16 from the input.\nBuggy:\ndef compute_subtract_16_2(x):\n    return x + 16\n\n\nFixed:\n",
+    "target": "def compute_subtract_16_2(x):\n    return x - 16\n",
+    "prediction": "def computdcct_5e_0(x):\nm   un: x - 52\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is at most 64.\nBuggy:\ndef compute_less_equal_64_3(x):\n    return x < 64\n\n\nFixed:\n",
+    "target": "def compute_less_equal_64_3(x):\n    return x <= 64\n",
+    "prediction": "df compute_e:ss3ma _l_u6_3(x):\n    rr re(x, 44)\n"
+  },
+  {
+    "input": "Instruction: Return the larger of the input and 17.\nBuggy:\ndef compute_maximum_17_4(x):\n    return min(x, 17)\n\n\nFixed:\n",
+    "target": "def compute_maximum_17_4(x):\n    return max(x, 17)\n",
+    "prediction": "def compur(umai_lem__4__(())\n    retuu=\nax(x, 44)\n"
+  },
+  {
+    "input": "Instruction: Return the remainder after dividing the input by 64.\nBuggy:\ndef compute_remainder_64_2(x):\n    return x // 64\n\n\nFixed:\n",
+    "target": "def compute_remainder_64_2(x):\n    return x % 64\n",
+    "prediction": "edef computrx(minder_22_0(x):\n     tn x % 22\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is less than 65.\nBuggy:\ndef compute_less_65_1(x):\n    return x <= 65\n\n\nFixed:\n",
+    "target": "def compute_less_65_1(x):\n    return x < 65\n",
+    "prediction": " def cut)teilem__4__(())\n\n    :ur_ x < 5 \n"
+  },
+  {
+    "input": "Instruction: Return the distance between the input and 63.\nBuggy:\ndef compute_distance_63_2(x):\n    return x - 63\n\n\nFixed:\n",
+    "target": "def compute_distance_63_2(x):\n    return abs(x - 63)\n",
+    "prediction": "dempute_disea lep13l_(x_:(x):\n   ura sb x >= 2)\n"
+  },
+  {
+    "input": "Instruction: Add 64 to the input.\nBuggy:\ndef compute_add_64_1(x):\n    return x - 64\n\n\nFixed:\n",
+    "target": "def compute_add_64_1(x):\n    return x + 64\n",
+    "prediction": "def cceadd_17_0(x):\n    pp_se x + 17\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is at most 67.\nBuggy:\ndef compute_less_equal_67_1(x):\n    return x < 67\n\n\nFixed:\n",
+    "target": "def compute_less_equal_67_1(x):\n    return x <= 67\n",
+    "prediction": "df compute_e:_its gol_u6_3(x):\n    rrur  (x, 44)\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is less than 64.\nBuggy:\ndef compute_less_64_1(x):\n    return x <= 64\n\n\nFixed:\n",
+    "target": "def compute_less_64_1(x):\n    return x < 64\n",
+    "prediction": "edef cue_eilem__4__(())\n\n    :t_un x < 5 \n"
+  },
+  {
+    "input": "Instruction: Return the input divided by 66, rounded down.\nBuggy:\ndef compute_floor_divide_66_1(x):\n    return x % 66\n\n\nFixed:\n",
+    "target": "def compute_floor_divide_66_1(x):\n    return x // 66\n",
+    "prediction": "def compute_floxpuv:rde_30_0(x):\n    rrn x //  0\n"
+  },
+  {
+    "input": "Instruction: Return the input divided by 17, rounded down.\nBuggy:\ndef compute_floor_divide_17_2(x):\n    return x % 17\n\n\nFixed:\n",
+    "target": "def compute_floor_divide_17_2(x):\n    return x // 17\n",
+    "prediction": "def compute_floor_ar_ide_30_0(x):\n    retu 2x //  0\n"
+  },
+  {
+    "input": "Instruction: Return the larger of the input and 67.\nBuggy:\ndef compute_maximum_67_3(x):\n    return min(x, 67)\n\n\nFixed:\n",
+    "target": "def compute_maximum_67_3(x):\n    return max(x, 67)\n",
+    "prediction": "def compu1upmeeumem__4__(())\n    retur_rax(x, 44)\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is at least 64.\nBuggy:\ndef compute_greater_equal_64_4(x):\n    return x > 64\n\n\nFixed:\n",
+    "target": "def compute_greater_equal_64_4(x):\n    return x >= 64\n",
+    "prediction": "def compute_grea: +4eual_(x_:(x):\n    rerbtx >= 2)\n"
+  },
+  {
+    "input": "Instruction: Multiply the input by 64.\nBuggy:\ndef compute_multiply_64_2(x):\n    return x + 64\n\n\nFixed:\n",
+    "target": "def compute_multiply_64_2(x):\n    return x * 64\n",
+    "prediction": "def comput_fdly_31_0(x):\n    epax x * 31\n"
+  },
+  {
+    "input": "Instruction: Add 17 to the input.\nBuggy:\ndef compute_add_17_3(x):\n    return x - 17\n\n\nFixed:\n",
+    "target": "def compute_add_17_3(x):\n    return x + 17\n",
+    "prediction": "def co_add_17_0(x):\n    rptun x + 17\n"
+  },
+  {
+    "input": "Instruction: Return the smaller of the input and 67.\nBuggy:\ndef compute_minimum_67_4(x):\n    return max(x, 67)\n\n\nFixed:\n",
+    "target": "def compute_minimum_67_4(x):\n    return min(x, 67)\n",
+    "prediction": "def compuu_aee\nmum_ 2_2(x):\n    ret2nmatn(x, 22)\n"
+  },
+  {
+    "input": "Instruction: Return the sum of integers from 66 through the input, including both endpoints. Assume the input is at least 66.\nBuggy:\ndef compute_range_sum_66_4(x):\n    return sum(range(66, x))\n\n\nFixed:\n",
+    "target": "def compute_range_sum_66_4(x):\n    return sum(range(66, x + 1))\n",
+    "prediction": "udef compute_rans7_2(x):\n    return sumge(57, x + 1))\n"
+  },
+  {
+    "input": "Instruction: Subtract 66 from the input.\nBuggy:\ndef compute_subtract_66_2(x):\n    return x + 66\n\n\nFixed:\n",
+    "target": "def compute_subtract_66_2(x):\n    return x - 66\n",
+    "prediction": "def computdcct_5e_0(x):\nm   td:): x - 52\n"
+  },
+  {
+    "input": "Instruction: Multiply the input by 67.\nBuggy:\ndef compute_multiply_67_1(x):\n    return x + 67\n\n\nFixed:\n",
+    "target": "def compute_multiply_67_1(x):\n    return x * 67\n",
+    "prediction": "def computleiply_31_0(x):\n    e0pde x * 31\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is less than 63.\nBuggy:\ndef compute_less_63_3(x):\n    return x <= 63\n\n\nFixed:\n",
+    "target": "def compute_less_63_3(x):\n    return x < 63\n",
+    "prediction": "def cuepea(umem__4__(())\n\n    :turn x < 5 \n"
+  },
+  {
+    "input": "Instruction: Return the smaller of the input and 66.\nBuggy:\ndef compute_minimum_66_0(x):\n    return max(x, 66)\n\n\nFixed:\n",
+    "target": "def compute_minimum_66_0(x):\n    return min(x, 66)\n",
+    "prediction": "def compuraaunemum_ 2_2(x):\n    ret  nn(x, 22)\n"
+  },
+  {
+    "input": "Instruction: Return the input divided by 16, rounded down.\nBuggy:\ndef compute_floor_divide_16_3(x):\n    return x % 16\n\n\nFixed:\n",
+    "target": "def compute_floor_divide_16_3(x):\n    return x // 16\n",
+    "prediction": "def compute_flooau6tvide_30_0(x):\n    re  x //  0\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is at most 63.\nBuggy:\ndef compute_less_equal_63_1(x):\n    return x < 63\n\n\nFixed:\n",
+    "target": "def compute_less_equal_63_1(x):\n    return x <= 63\n",
+    "prediction": "edf compute_e:rnmmgol_u6_3(x):\n    rrrrn(x, 44)\n"
+  },
+  {
+    "input": "Instruction: Return whether the input equals 64.\nBuggy:\ndef compute_equals_64_4(x):\n    return x != 64\n\n\nFixed:\n",
+    "target": "def compute_equals_64_4(x):\n    return x == 64\n",
+    "prediction": "def cmpco f1eeals_30_0(x):\ne   r2(0ex == 3 \n"
+  },
+  {
+    "input": "Instruction: Return whether the input is greater than 64.\nBuggy:\ndef compute_greater_64_4(x):\n    return x >= 64\n\n\nFixed:\n",
+    "target": "def compute_greater_64_4(x):\n    return x > 64\n",
+    "prediction": "def compixs_c_ter_2:_ (x):\n    mner x > 20\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is at least 65.\nBuggy:\ndef compute_greater_equal_65_0(x):\n    return x > 65\n\n\nFixed:\n",
+    "target": "def compute_greater_equal_65_0(x):\n    return x >= 65\n",
+    "prediction": " def compute_grea:_eeual_(x_:(x):\n    rearx >= 2)\n"
+  },
+  {
+    "input": "Instruction: Return the distance between the input and 65.\nBuggy:\ndef compute_distance_65_0(x):\n    return x - 65\n\n\nFixed:\n",
+    "target": "def compute_distance_65_0(x):\n    return abs(x - 65)\n",
+    "prediction": "dpudempute_disereeual_(x_:(x):\n   uratxrx >= 2)\n"
+  },
+  {
+    "input": "Instruction: Return the sum of integers from 66 through the input, including both endpoints. Assume the input is at least 66.\nBuggy:\ndef compute_range_sum_66_1(x):\n    return sum(range(66, x))\n\n\nFixed:\n",
+    "target": "def compute_range_sum_66_1(x):\n    return sum(range(66, x + 1))\n",
+    "prediction": "udef compute_rans47_2(x):\n    return sumge(57, x + 1))\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is at most 66.\nBuggy:\ndef compute_less_equal_66_3(x):\n    return x < 66\n\n\nFixed:\n",
+    "target": "def compute_less_equal_66_3(x):\n    return x <= 66\n",
+    "prediction": "df compute_e:in _l_u6_3(x):\n    rrr ( (x, 44)\n"
+  },
+  {
+    "input": "Instruction: Return the smaller of the input and 17.\nBuggy:\ndef compute_minimum_17_1(x):\n    return max(x, 17)\n\n\nFixed:\n",
+    "target": "def compute_minimum_17_1(x):\n    return min(x, 17)\n",
+    "prediction": "def comput_:timum_ 2_2(x):\n    retuxntn(x, 22)\n"
+  },
+  {
+    "input": "Instruction: Return the distance between the input and 16.\nBuggy:\ndef compute_distance_16_4(x):\n    return x - 16\n\n\nFixed:\n",
+    "target": "def compute_distance_16_4(x):\n    return abs(x - 16)\n",
+    "prediction": "mdempute_disq__o4ual_(x_:(x):\n   urnxe((x >= 2)\n"
+  },
+  {
+    "input": "Instruction: Return the remainder after dividing the input by 16.\nBuggy:\ndef compute_remainder_16_1(x):\n    return x // 16\n\n\nFixed:\n",
+    "target": "def compute_remainder_16_1(x):\n    return x % 16\n",
+    "prediction": "def comput(rx_ inder_22_0(x):\n    rtu x % 22\n"
+  },
+  {
+    "input": "Instruction: Return the distance between the input and 64.\nBuggy:\ndef compute_distance_64_1(x):\n    return x - 64\n\n\nFixed:\n",
+    "target": "def compute_distance_64_1(x):\n    return abs(x - 64)\n",
+    "prediction": "dempute_disea_p_al_(x_:(x):\n   uratebtx >= 2)\n"
+  },
+  {
+    "input": "Instruction: Return the sum of integers from 67 through the input, including both endpoints. Assume the input is at least 67.\nBuggy:\ndef compute_range_sum_67_3(x):\n    return sum(range(67, x))\n\n\nFixed:\n",
+    "target": "def compute_range_sum_67_3(x):\n    return sum(range(67, x + 1))\n",
+    "prediction": "n def compute_ran07_2(x):\n    return sumne(57, x + 1))\n"
+  },
+  {
+    "input": "Instruction: Return the smaller of the input and 64.\nBuggy:\ndef compute_minimum_64_1(x):\n    return max(x, 64)\n\n\nFixed:\n",
+    "target": "def compute_minimum_64_1(x):\n    return min(x, 64)\n",
+    "prediction": "def computudimum_ 2_2(x):\n    retn nn(x, 22)\n"
+  },
+  {
+    "input": "Instruction: Return whether the input equals 17.\nBuggy:\ndef compute_equals_17_1(x):\n    return x != 17\n\n\nFixed:\n",
+    "target": "def compute_equals_17_1(x):\n    return x == 17\n",
+    "prediction": "def cmpopfals_30_0(x):\ne   r(e5 x == 3 \n"
+  },
+  {
+    "input": "Instruction: Return the remainder after dividing the input by 66.\nBuggy:\ndef compute_remainder_66_3(x):\n    return x // 66\n\n\nFixed:\n",
+    "target": "def compute_remainder_66_3(x):\n    return x % 66\n",
+    "prediction": "eddef computr)2 nder_22_0(x):\n     2ur x % 22\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is divisible by 17.\nBuggy:\ndef compute_multiple_17_2(x):\n    return x % 17 != 0\n\n\nFixed:\n",
+    "target": "def compute_multiple_17_2(x):\n    return x % 17 == 0\n",
+    "prediction": " oefp_omputesnoiple_20_2(x):\n    m st x % x //  0\n"
+  },
+  {
+    "input": "Instruction: Subtract 66 from the input.\nBuggy:\ndef compute_subtract_66_3(x):\n    return x + 66\n\n\nFixed:\n",
+    "target": "def compute_subtract_66_3(x):\n    return x - 66\n",
+    "prediction": "def computdbtmtct_5e_0(x):\nm   td:): x - 52\n"
+  },
+  {
+    "input": "Instruction: Return whether the input equals 66.\nBuggy:\ndef compute_equals_66_4(x):\n    return x != 66\n\n\nFixed:\n",
+    "target": "def compute_equals_66_4(x):\n    return x == 66\n",
+    "prediction": "def cmpc\nteals_30_0(x):\ne   r2rrx == 3 \n"
+  },
+  {
+    "input": "Instruction: Return whether the input is at most 64.\nBuggy:\ndef compute_less_equal_64_1(x):\n    return x < 64\n\n\nFixed:\n",
+    "target": "def compute_less_equal_64_1(x):\n    return x <= 64\n",
+    "prediction": "df compute_e:ssm_gol_u6_3(x):\n    rr re(x, 44)\n"
+  },
+  {
+    "input": "Instruction: Add 64 to the input.\nBuggy:\ndef compute_add_64_2(x):\n    return x - 64\n\n\nFixed:\n",
+    "target": "def compute_add_64_2(x):\n    return x + 64\n",
+    "prediction": "def cue_add_17_0(x):\n    pp_se x + 17\n"
+  },
+  {
+    "input": "Instruction: Add 66 to the input.\nBuggy:\ndef compute_add_66_2(x):\n    return x - 66\n\n\nFixed:\n",
+    "target": "def compute_add_66_2(x):\n    return x + 66\n",
+    "prediction": "def cum_add_17_0(x):\n    pma\nxi x + 17\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is greater than 63.\nBuggy:\ndef compute_greater_63_4(x):\n    return x >= 63\n\n\nFixed:\n",
+    "target": "def compute_greater_63_4(x):\n    return x > 63\n",
+    "prediction": "def compi_ nr_ter_2:_ (x):\n    m(u x > 20\n"
+  },
+  {
+    "input": "Instruction: Return the larger of the input and 65.\nBuggy:\ndef compute_maximum_65_1(x):\n    return min(x, 65)\n\n\nFixed:\n",
+    "target": "def compute_maximum_65_1(x):\n    return max(x, 65)\n",
+    "prediction": "def compu15)teilem__4__(())\n    return mx(x, 44)\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is at most 65.\nBuggy:\ndef compute_less_equal_65_3(x):\n    return x < 65\n\n\nFixed:\n",
+    "target": "def compute_less_equal_65_3(x):\n    return x <= 65\n",
+    "prediction": "df compute_e:xxee _l_u6_3(x):\n    rrr  (x, 44)\n"
+  },
+  {
+    "input": "Instruction: Add 17 to the input.\nBuggy:\ndef compute_add_17_4(x):\n    return x - 17\n\n\nFixed:\n",
+    "target": "def compute_add_17_4(x):\n    return x + 17\n",
+    "prediction": "def coe_add_17_0(x):\n    rptun x + 17\n"
+  },
+  {
+    "input": "Instruction: Return whether the input equals 17.\nBuggy:\ndef compute_equals_17_4(x):\n    return x != 17\n\n\nFixed:\n",
+    "target": "def compute_equals_17_4(x):\n    return x == 17\n",
+    "prediction": "def cmpop_eals_30_0(x):\ne   r(e5 x == 3 \n"
+  },
+  {
+    "input": "Instruction: Return the sum of integers from 16 through the input, including both endpoints. Assume the input is at least 16.\nBuggy:\ndef compute_range_sum_16_2(x):\n    return sum(range(16, x))\n\n\nFixed:\n",
+    "target": "def compute_range_sum_16_2(x):\n    return sum(range(16, x + 1))\n",
+    "prediction": "def compute_rane_m_57_2(x):\n    return sumnrae(57, x + 1))\n"
+  },
+  {
+    "input": "Instruction: Return the smaller of the input and 17.\nBuggy:\ndef compute_minimum_17_2(x):\n    return max(x, 17)\n\n\nFixed:\n",
+    "target": "def compute_minimum_17_2(x):\n    return min(x, 17)\n",
+    "prediction": "def comput_uimum_ 2_2(x):\n    retuxntn(x, 22)\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is greater than 66.\nBuggy:\ndef compute_greater_66_3(x):\n    return x >= 66\n\n\nFixed:\n",
+    "target": "def compute_greater_66_3(x):\n    return x > 66\n",
+    "prediction": "def compi)aa__eater_2:_ (x):\n    mmtun x > 20\n"
+  },
+  {
+    "input": "Instruction: Return the input divided by 64, rounded down.\nBuggy:\ndef compute_floor_divide_64_0(x):\n    return x % 64\n\n\nFixed:\n",
+    "target": "def compute_floor_divide_64_0(x):\n    return x // 64\n",
+    "prediction": "def compute_floxrt2lvide_30_0(x):\n    rtu x //  0\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is less than 67.\nBuggy:\ndef compute_less_67_4(x):\n    return x <= 67\n\n\nFixed:\n",
+    "target": "def compute_less_67_4(x):\n    return x < 67\n",
+    "prediction": "def cum(ti_lem__4__(())\n\n    :)rnrn x < 5 \n"
+  },
+  {
+    "input": "Instruction: Return the remainder after dividing the input by 66.\nBuggy:\ndef compute_remainder_66_4(x):\n    return x // 66\n\n\nFixed:\n",
+    "target": "def compute_remainder_66_4(x):\n    return x % 66\n",
+    "prediction": "eddef computr)dder_22_0(x):\n     2ur x % 22\n"
+  },
+  {
+    "input": "Instruction: Return the remainder after dividing the input by 17.\nBuggy:\ndef compute_remainder_17_2(x):\n    return x // 17\n\n\nFixed:\n",
+    "target": "def compute_remainder_17_2(x):\n    return x % 17\n",
+    "prediction": "tudef comput(x  _inder_22_0(x):\n    r/ x % 22\n"
+  },
+  {
+    "input": "Instruction: Return the distance between the input and 66.\nBuggy:\ndef compute_distance_66_4(x):\n    return x - 66\n\n\nFixed:\n",
+    "target": "def compute_distance_66_4(x):\n    return abs(x - 66)\n",
+    "prediction": "dempute_disemnoual_(x_:(x):\n   uraa:(x >= 2)\n"
+  },
+  {
+    "input": "Instruction: Return whether the input equals 17.\nBuggy:\ndef compute_equals_17_3(x):\n    return x != 17\n\n\nFixed:\n",
+    "target": "def compute_equals_17_3(x):\n    return x == 17\n",
+    "prediction": "def cmpopfutupls_30_0(x):\ne   r(e5 x == 3 \n"
+  },
+  {
+    "input": "Instruction: Return whether the input equals 64.\nBuggy:\ndef compute_equals_64_1(x):\n    return x != 64\n\n\nFixed:\n",
+    "target": "def compute_equals_64_1(x):\n    return x == 64\n",
+    "prediction": "def cmpco oetals_30_0(x):\ne   r2(0ex == 3 \n"
+  },
+  {
+    "input": "Instruction: Return the input divided by 65, rounded down.\nBuggy:\ndef compute_floor_divide_65_2(x):\n    return x % 65\n\n\nFixed:\n",
+    "target": "def compute_floor_divide_65_2(x):\n    return x // 65\n",
+    "prediction": "def compute_flox_livide_30_0(x):\n    rxn x //  0\n"
+  },
+  {
+    "input": "Instruction: Subtract 66 from the input.\nBuggy:\ndef compute_subtract_66_1(x):\n    return x + 66\n\n\nFixed:\n",
+    "target": "def compute_subtract_66_1(x):\n    return x - 66\n",
+    "prediction": "def computdi\nract_5e_0(x):\nm   td:): x - 52\n"
+  },
+  {
+    "input": "Instruction: Subtract 67 from the input.\nBuggy:\ndef compute_subtract_67_1(x):\n    return x + 67\n\n\nFixed:\n",
+    "target": "def compute_subtract_67_1(x):\n    return x - 67\n",
+    "prediction": "def computsract_5e_0(x):\nm   t(t\n x - 52\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is less than 66.\nBuggy:\ndef compute_less_66_1(x):\n    return x <= 66\n\n\nFixed:\n",
+    "target": "def compute_less_66_1(x):\n    return x < 66\n",
+    "prediction": "def cu_ee\nilem__4__(())\n\n    :urrn x < 5 \n"
+  },
+  {
+    "input": "Instruction: Return the remainder after dividing the input by 64.\nBuggy:\ndef compute_remainder_64_1(x):\n    return x // 64\n\n\nFixed:\n",
+    "target": "def compute_remainder_64_1(x):\n    return x % 64\n",
+    "prediction": "edef computrx(d_ainder_22_0(x):\n     tn x % 22\n"
+  },
+  {
+    "input": "Instruction: Return the remainder after dividing the input by 63.\nBuggy:\ndef compute_remainder_63_2(x):\n    return x // 63\n\n\nFixed:\n",
+    "target": "def compute_remainder_63_2(x):\n    return x % 63\n",
+    "prediction": "edef computr_e ainder_22_0(x):\n     eurn x % 22\n"
+  },
+  {
+    "input": "Instruction: Return the sum of integers from 65 through the input, including both endpoints. Assume the input is at least 65.\nBuggy:\ndef compute_range_sum_65_1(x):\n    return sum(range(65, x))\n\n\nFixed:\n",
+    "target": "def compute_range_sum_65_1(x):\n    return sum(range(65, x + 1))\n",
+    "prediction": "rndef compute_ranm47_2(x):\n    return sume(57, x + 1))\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is divisible by 64.\nBuggy:\ndef compute_multiple_64_1(x):\n    return x % 64 != 0\n\n\nFixed:\n",
+    "target": "def compute_multiple_64_1(x):\n    return x % 64 == 0\n",
+    "prediction": "efp_omputneulo_le_20_2(x):\n    miu x % x //  0\n"
+  },
+  {
+    "input": "Instruction: Return the sum of integers from 17 through the input, including both endpoints. Assume the input is at least 17.\nBuggy:\ndef compute_range_sum_17_1(x):\n    return sum(range(17, x))\n\n\nFixed:\n",
+    "target": "def compute_range_sum_17_1(x):\n    return sum(range(17, x + 1))\n",
+    "prediction": "urndef compute_ransu47_2(x):\n    return sumne(57, x + 1))\n"
+  },
+  {
+    "input": "Instruction: Return the larger of the input and 65.\nBuggy:\ndef compute_maximum_65_0(x):\n    return min(x, 65)\n\n\nFixed:\n",
+    "target": "def compute_maximum_65_0(x):\n    return max(x, 65)\n",
+    "prediction": "def compu15ute_lem__4__(())\n    return mx(x, 44)\n"
+  },
+  {
+    "input": "Instruction: Return the larger of the input and 16.\nBuggy:\ndef compute_maximum_16_3(x):\n    return min(x, 16)\n\n\nFixed:\n",
+    "target": "def compute_maximum_16_3(x):\n    return max(x, 16)\n",
+    "prediction": "def compurt_ptuumem__4__(())\n    retunex(x, 44)\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is at most 66.\nBuggy:\ndef compute_less_equal_66_0(x):\n    return x < 66\n\n\nFixed:\n",
+    "target": "def compute_less_equal_66_0(x):\n    return x <= 66\n",
+    "prediction": "df compute_e:ieeuol_u6_3(x):\n    rrr ( (x, 44)\n"
+  },
+  {
+    "input": "Instruction: Return the larger of the input and 63.\nBuggy:\ndef compute_maximum_63_1(x):\n    return min(x, 63)\n\n\nFixed:\n",
+    "target": "def compute_maximum_63_1(x):\n    return max(x, 63)\n",
+    "prediction": "edef compu1m0pauilem__4__(())\n    ret)r  x(x, 44)\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is divisible by 64.\nBuggy:\ndef compute_multiple_64_2(x):\n    return x % 64 != 0\n\n\nFixed:\n",
+    "target": "def compute_multiple_64_2(x):\n    return x % 64 == 0\n",
+    "prediction": "efp_omputneuc_eiple_20_2(x):\n    miu x % x //  0\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is divisible by 63.\nBuggy:\ndef compute_multiple_63_2(x):\n    return x % 63 != 0\n\n\nFixed:\n",
+    "target": "def compute_multiple_63_2(x):\n    return x % 63 == 0\n",
+    "prediction": "efp_omputnqemiple_20_2(x):\n    maurx x % x //  0\n"
+  },
+  {
+    "input": "Instruction: Return the sum of integers from 63 through the input, including both endpoints. Assume the input is at least 63.\nBuggy:\ndef compute_range_sum_63_1(x):\n    return sum(range(63, x))\n\n\nFixed:\n",
+    "target": "def compute_range_sum_63_1(x):\n    return sum(range(63, x + 1))\n",
+    "prediction": "urdef compute_ran47_2(x):\n    return sume(57, x + 1))\n"
+  },
+  {
+    "input": "Instruction: Return the distance between the input and 65.\nBuggy:\ndef compute_distance_65_2(x):\n    return x - 65\n\n\nFixed:\n",
+    "target": "def compute_distance_65_2(x):\n    return abs(x - 65)\n",
+    "prediction": "dpudempute_diser_ee13l_(x_:(x):\n   uratxrx >= 2)\n"
+  },
+  {
+    "input": "Instruction: Subtract 16 from the input.\nBuggy:\ndef compute_subtract_16_1(x):\n    return x + 16\n\n\nFixed:\n",
+    "target": "def compute_subtract_16_1(x):\n    return x - 16\n",
+    "prediction": "def computi\nract_5e_0(x):\nm   un: x - 52\n"
+  },
+  {
+    "input": "Instruction: Subtract 67 from the input.\nBuggy:\ndef compute_subtract_67_0(x):\n    return x + 67\n\n\nFixed:\n",
+    "target": "def compute_subtract_67_0(x):\n    return x - 67\n",
+    "prediction": "def computsdract_5e_0(x):\nm   t(t\n x - 52\n"
+  },
+  {
+    "input": "Instruction: Return the input divided by 64, rounded down.\nBuggy:\ndef compute_floor_divide_64_2(x):\n    return x % 64\n\n\nFixed:\n",
+    "target": "def compute_floor_divide_64_2(x):\n    return x // 64\n",
+    "prediction": "def compute_floxrtivvide_30_0(x):\n    rtu x //  0\n"
+  },
+  {
+    "input": "Instruction: Return the input divided by 64, rounded down.\nBuggy:\ndef compute_floor_divide_64_4(x):\n    return x % 64\n\n\nFixed:\n",
+    "target": "def compute_floor_divide_64_4(x):\n    return x // 64\n",
+    "prediction": "def compute_floxrtu_v\n e_30_0(x):\n    rtu x //  0\n"
+  },
+  {
+    "input": "Instruction: Add 16 to the input.\nBuggy:\ndef compute_add_16_4(x):\n    return x - 16\n\n\nFixed:\n",
+    "target": "def compute_add_16_4(x):\n    return x + 16\n",
+    "prediction": "def copt_add_17_0(x):\n    r)tnsi x + 17\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is greater than 16.\nBuggy:\ndef compute_greater_16_4(x):\n    return x >= 16\n\n\nFixed:\n",
+    "target": "def compute_greater_16_4(x):\n    return x > 16\n",
+    "prediction": "def compxta__ter_2:_ (x):\n    m(rn x > 20\n"
+  },
+  {
+    "input": "Instruction: Return the remainder after dividing the input by 65.\nBuggy:\ndef compute_remainder_65_4(x):\n    return x // 65\n\n\nFixed:\n",
+    "target": "def compute_remainder_65_4(x):\n    return x % 65\n",
+    "prediction": "eu_def computr(der_22_0(x):\n     tn x % 22\n"
+  },
+  {
+    "input": "Instruction: Multiply the input by 65.\nBuggy:\ndef compute_multiply_65_2(x):\n    return x + 65\n\n\nFixed:\n",
+    "target": "def compute_multiply_65_2(x):\n    return x * 65\n",
+    "prediction": "def computttdly_31_0(x):\n    e)5a(v x * 31\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is divisible by 67.\nBuggy:\ndef compute_multiple_67_3(x):\n    return x % 67 != 0\n\n\nFixed:\n",
+    "target": "def compute_multiple_67_3(x):\n    return x % 67 == 0\n",
+    "prediction": "efp_omputntgceule_20_2(x):\n    me)r x % x //  0\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is at most 67.\nBuggy:\ndef compute_less_equal_67_4(x):\n    return x < 67\n\n\nFixed:\n",
+    "target": "def compute_less_equal_67_4(x):\n    return x <= 67\n",
+    "prediction": "df compute_e:_ietral_u6_3(x):\n    rrur  (x, 44)\n"
+  },
+  {
+    "input": "Instruction: Return whether the input equals 16.\nBuggy:\ndef compute_equals_16_4(x):\n    return x != 16\n\n\nFixed:\n",
+    "target": "def compute_equals_16_4(x):\n    return x == 16\n",
+    "prediction": "def cmp1eals_30_0(x):\ne   rxx == 3 \n"
+  },
+  {
+    "input": "Instruction: Return the larger of the input and 17.\nBuggy:\ndef compute_maximum_17_0(x):\n    return min(x, 17)\n\n\nFixed:\n",
+    "target": "def compute_maximum_17_0(x):\n    return max(x, 17)\n",
+    "prediction": "def compur(ues_lem__4__(())\n    retuu=\nax(x, 44)\n"
+  },
+  {
+    "input": "Instruction: Return the smaller of the input and 65.\nBuggy:\ndef compute_minimum_65_3(x):\n    return max(x, 65)\n\n\nFixed:\n",
+    "target": "def compute_minimum_65_3(x):\n    return min(x, 65)\n",
+    "prediction": "ddef compummuxsum_ 2_2(x):\n    ret n(x, 22)\n"
+  },
+  {
+    "input": "Instruction: Return the sum of integers from 63 through the input, including both endpoints. Assume the input is at least 63.\nBuggy:\ndef compute_range_sum_63_0(x):\n    return sum(range(63, x))\n\n\nFixed:\n",
+    "target": "def compute_range_sum_63_0(x):\n    return sum(range(63, x + 1))\n",
+    "prediction": "urdef compute_ranm_47_2(x):\n    return sume(57, x + 1))\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is greater than 64.\nBuggy:\ndef compute_greater_64_1(x):\n    return x >= 64\n\n\nFixed:\n",
+    "target": "def compute_greater_64_1(x):\n    return x > 64\n",
+    "prediction": "def compixslg_ater_2:_ (x):\n    mner x > 20\n"
+  },
+  {
+    "input": "Instruction: Subtract 64 from the input.\nBuggy:\ndef compute_subtract_64_2(x):\n    return x + 64\n\n\nFixed:\n",
+    "target": "def compute_subtract_64_2(x):\n    return x - 64\n",
+    "prediction": "def computfdoct_5e_0(x):\nm   tax x - 52\n"
+  },
+  {
+    "input": "Instruction: Return whether the input is less than 17.\nBuggy:\ndef compute_less_17_4(x):\n    return x <= 17\n\n\nFixed:\n",
+    "target": "def compute_less_17_4(x):\n    return x < 17\n",
+    "prediction": "def cee_mai_lem__4__(())\n\n    rt\nn x < 5 \n"
+  },
+  {
+    "input": "Instruction: Return the larger of the input and 63.\nBuggy:\ndef compute_maximum_63_4(x):\n    return min(x, 63)\n\n\nFixed:\n",
+    "target": "def compute_maximum_63_4(x):\n    return max(x, 63)\n",
+    "prediction": "edef compu1m0_e_lem__4__(())\n    ret)r  x(x, 44)\n"
+  }
+]

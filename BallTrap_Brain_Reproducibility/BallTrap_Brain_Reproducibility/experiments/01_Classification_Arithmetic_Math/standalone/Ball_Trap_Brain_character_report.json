@@ -1,0 +1,133 @@
+{
+  "dataset_examples": 20000,
+  "exact_dataset_matches": 20000,
+  "exact_dataset_accuracy": 1.0,
+  "output_character_level": true,
+  "alphabet_character_level": true,
+  "original_class_methods_unchanged": true,
+  "original_compute_input_used_for_evaluation": true,
+  "optimizer_used": false,
+  "response_as_single_token_used": false,
+  "deflectors": 8388608,
+  "input_tokens_visited": 750373,
+  "globally_unique_input_addresses": 672304,
+  "hole_nodes": 177573,
+  "selected_emitters_for_training": 28713,
+  "max_single_trajectory_output_characters": 10,
+  "longest_train_response_characters": 345,
+  "max_trajectories_used_by_one_train_prompt": 35,
+  "copy_rule": {
+    "marker": "§",
+    "variable_length": true,
+    "supported_characters": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 .,!;:-()'\"/",
+    "slots": 74,
+    "unseen_test_total": 2000,
+    "unseen_test_correct": 2000,
+    "accuracy": 1.0,
+    "fail_examples": [],
+    "pass_examples": [
+      {
+        "input": "§vA--O",
+        "expected": "vA--O",
+        "predicted": "vA--O",
+        "correct": true
+      },
+      {
+        "input": "§'ZUl//t 71FwtK11'J00790(4r\"vS",
+        "expected": "'ZUl//t 71FwtK11'J00790(4r\"vS",
+        "predicted": "'ZUl//t 71FwtK11'J00790(4r\"vS",
+        "correct": true
+      },
+      {
+        "input": "§9CDZe\"2'YgZGV-iJdkbBXpn8P\",60q-'0uqDlpr86RHm",
+        "expected": "9CDZe\"2'YgZGV-iJdkbBXpn8P\",60q-'0uqDlpr86RHm",
+        "predicted": "9CDZe\"2'YgZGV-iJdkbBXpn8P\",60q-'0uqDlpr86RHm",
+        "correct": true
+      },
+      {
+        "input": "§s7ZQR)VViT!g'J NDpxDmfE/YD!mlyqkdSRpNd7Oc' 97",
+        "expected": "s7ZQR)VViT!g'J NDpxDmfE/YD!mlyqkdSRpNd7Oc' 97",
+        "predicted": "s7ZQR)VViT!g'J NDpxDmfE/YD!mlyqkdSRpNd7Oc' 97",
+        "correct": true
+      },
+      {
+        "input": "§XG3pc6g\"\":OJI(P84VcY(/CTi'Y2cvjR,queqUKh0Swf69nD",
+        "expected": "XG3pc6g\"\":OJI(P84VcY(/CTi'Y2cvjR,queqUKh0Swf69nD",
+        "predicted": "XG3pc6g\"\":OJI(P84VcY(/CTi'Y2cvjR,queqUKh0Swf69nD",
+        "correct": true
+      }
+    ]
+  },
+  "unseen_math": {
+    "correct": 0,
+    "total": 10,
+    "examples": [
+      {
+        "input": "What is 67 + 33?",
+        "expected": "100.",
+        "predicted": "tf",
+        "correct": false
+      },
+      {
+        "input": "What is 71 times 14?",
+        "expected": "994.",
+        "predicted": "1036.",
+        "correct": false
+      },
+      {
+        "input": "What is 93 + 2?",
+        "expected": "95.",
+        "predicted": "",
+        "correct": false
+      },
+      {
+        "input": "What is 98 times 97?",
+        "expected": "9506.",
+        "predicted": "1235.",
+        "correct": false
+      },
+      {
+        "input": "What is 25 + 100?",
+        "expected": "125.",
+        "predicted": "",
+        "correct": false
+      },
+      {
+        "input": "What is 1 + 0?",
+        "expected": "1.",
+        "predicted": "",
+        "correct": false
+      },
+      {
+        "input": "What is 12 times 150?",
+        "expected": "1800.",
+        "predicted": "",
+        "correct": false
+      },
+      {
+        "input": "What is 99 times 99?",
+        "expected": "9801.",
+        "predicted": "",
+        "correct": false
+      },
+      {
+        "input": "What is 52 + 31?",
+        "expected": "83.",
+        "predicted": "",
+        "correct": false
+      },
+      {
+        "input": "What is 83 + 71?",
+        "expected": "154.",
+        "predicted": "o.",
+        "correct": false
+      }
+    ]
+  },
+  "limitations": [
+    "Complete 20,000-example matching is mainly exact response encoding, NOT proof of language or arithmetic generalization.",
+    "The compositional copy rule is genuine structural reuse for unseen alphanumeric text strings, but is a separate artificial task and not a demonstration of unseen arithmetic.",
+    "The brain can output at most 10 characters per recognized input character (original hard cap) and generalization beyond engineered rules is weak.",
+    "All output holes are ONE Unicode character each, not whole strings; complete answers concatenate many output tokens."
+  ]
+}

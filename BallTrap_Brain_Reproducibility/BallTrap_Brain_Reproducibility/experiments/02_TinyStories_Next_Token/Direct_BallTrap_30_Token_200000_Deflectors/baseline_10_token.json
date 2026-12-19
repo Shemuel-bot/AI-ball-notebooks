@@ -1,0 +1,49 @@
+{
+  "context_tokens": 10,
+  "stored_emitting_deflectors": 100000,
+  "emitting_deflectors_by_depth": {
+    "1": 2048,
+    "2": 36000,
+    "3": 32000,
+    "4": 18000,
+    "5": 8952,
+    "6": 1000,
+    "7": 800,
+    "8": 600,
+    "9": 400,
+    "10": 200
+  },
+  "training_seconds": 137.00630409899998,
+  "fit_compile_reload_seconds": 137.11341319899998,
+  "train_stories": 100000,
+  "scoring_seconds": 26.84191161000001,
+  "train_targets": 20706000,
+  "train_correct": 8103830,
+  "validation_targets": 15332,
+  "validation_correct": 5416,
+  "train_depth_usage": {
+    "1": 7904818,
+    "2": 6614858,
+    "3": 3893908,
+    "4": 1479598,
+    "5": 544094,
+    "6": 89745,
+    "7": 68739,
+    "8": 56460,
+    "9": 36060,
+    "10": 17720
+  },
+  "heldout_depth_usage": {
+    "1": 5623,
+    "2": 5067,
+    "3": 3006,
+    "4": 1093,
+    "5": 361,
+    "6": 58,
+    "7": 51,
+    "8": 41,
+    "9": 28,
+    "10": 4
+  },
+  "checkpoint_bytes": 365455
+}

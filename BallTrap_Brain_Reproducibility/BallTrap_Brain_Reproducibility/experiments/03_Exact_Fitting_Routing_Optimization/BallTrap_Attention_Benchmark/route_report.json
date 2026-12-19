@@ -1,0 +1,11 @@
+{
+  "deflector_fit_seconds": 8.202537750999909,
+  "preparation_seconds": 29.19441191900023,
+  "elapsed_seconds": 38.382172400999934,
+  "trunk_emissions": 100000,
+  "specialist_emissions": 100000,
+  "specialist_stories": 95000,
+  "specialist_targets": 19665082,
+  "head_training_stories": 4000,
+  "head_dev_stories": 1000
+}

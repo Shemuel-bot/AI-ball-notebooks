@@ -1,0 +1,12 @@
+{"bits": [11, 18, 20, 22, 24], "support": [1, 2, 2, 3, 3], "correct": 35094, "targets": 109901}
+{"bits": [11, 18, 20, 22, 24], "support": [1, 2, 3, 4, 4], "correct": 35191, "targets": 109901}
+{"bits": [11, 18, 20, 22, 24], "support": [1, 1, 2, 2, 2], "correct": 34823, "targets": 109901}
+{"bits": [11, 19, 21, 23, 24], "support": [1, 2, 2, 3, 3], "correct": 35401, "targets": 109901}
+{"bits": [11, 19, 21, 23, 24], "support": [1, 2, 3, 4, 4], "correct": 35432, "targets": 109901}
+{"bits": [11, 19, 21, 23, 24], "support": [1, 1, 2, 2, 2], "correct": 35199, "targets": 109901}
+{"bits": [11, 20, 22, 23, 24], "support": [1, 2, 2, 3, 3], "correct": 35460, "targets": 109901}
+{"bits": [11, 20, 22, 23, 24], "support": [1, 2, 3, 4, 4], "correct": 35512, "targets": 109901}
+{"bits": [11, 20, 22, 23, 24], "support": [1, 1, 2, 2, 2], "correct": 35373, "targets": 109901}
+{"bits": [11, 21, 22, 23, 24], "support": [1, 2, 2, 3, 3], "correct": 34981, "targets": 109901}
+{"bits": [11, 21, 22, 23, 24], "support": [1, 2, 3, 4, 4], "correct": 35076, "targets": 109901}
+{"bits": [11, 21, 22, 23, 24], "support": [1, 1, 2, 2, 2], "correct": 34918, "targets": 109901}

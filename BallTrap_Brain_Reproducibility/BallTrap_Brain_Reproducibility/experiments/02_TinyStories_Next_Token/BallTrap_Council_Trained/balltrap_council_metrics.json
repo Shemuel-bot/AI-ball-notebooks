@@ -1,0 +1,125 @@
+{
+  "data": {
+    "source_file": "tiny_stories_val_1k.csv",
+    "n_stories": 1000,
+    "train_stories": 700,
+    "dev_stories": 150,
+    "test_stories": 150,
+    "train_targets": 127108,
+    "dev_targets": 27019,
+    "test_targets": 27124,
+    "input_vocabulary": 770,
+    "output_vocabulary": 3857,
+    "context_length_tokens": 6,
+    "local_D": 16384,
+    "tokenizer": "regex words and punctuation, lowercased",
+    "unknown_input_token": "<UNK>",
+    "split_seed": 20261119
+  },
+  "method": "Direct supervised deflector-table setting; original BallTrapBrain start_nodes/walk/compute_input, no HashTrainer",
+  "members": [
+    {
+      "name": "brain_1",
+      "order": 1,
+      "seed": 11,
+      "dev_accuracy": 0.22869092120359746,
+      "test_accuracy": 0.23665388585754313,
+      "test_coverage": 1.0,
+      "learned_buckets": 770,
+      "physical_deflectors": 98304
+    },
+    {
+      "name": "brain_2",
+      "order": 2,
+      "seed": 23,
+      "dev_accuracy": 0.2597801547059477,
+      "test_accuracy": 0.26994543577643415,
+      "test_coverage": 0.9772157498893969,
+      "learned_buckets": 10837,
+      "physical_deflectors": 98304
+    },
+    {
+      "name": "brain_3",
+      "order": 2,
+      "seed": 41,
+      "dev_accuracy": 0.25833672600762425,
+      "test_accuracy": 0.2680283144079044,
+      "test_coverage": 0.9785061200412919,
+      "learned_buckets": 10652,
+      "physical_deflectors": 98304
+    },
+    {
+      "name": "brain_4",
+      "order": 3,
+      "seed": 67,
+      "dev_accuracy": 0.19482586328139456,
+      "test_accuracy": 0.20314112962689868,
+      "test_coverage": 0.9869488276065477,
+      "learned_buckets": 15723,
+      "physical_deflectors": 98304
+    },
+    {
+      "name": "brain_5",
+      "order": 3,
+      "seed": 101,
+      "dev_accuracy": 0.1950109182427181,
+      "test_accuracy": 0.20258811384751513,
+      "test_coverage": 0.9887184781005751,
+      "learned_buckets": 15752,
+      "physical_deflectors": 98304
+    }
+  ],
+  "baselines": {
+    "global_most_frequent_token": ".",
+    "most_frequent_test_accuracy": 0.07277687656687803,
+    "unhashed_bigram_backoff_test_accuracy": 0.2883792950892199
+  },
+  "council": {
+    "dev_accuracy": 0.2811725082349458,
+    "test_accuracy": 0.2908125645185076,
+    "test_coverage_nonzero_voters": 1.0,
+    "high_agreement": {
+      "2": {
+        "fraction": 0.8860418817283586,
+        "accuracy": 0.3107393999916781
+      },
+      "3": {
+        "fraction": 0.5960772747382392,
+        "accuracy": 0.3896585848589807
+      },
+      "4": {
+        "fraction": 0.34316472496681905,
+        "accuracy": 0.484959174903309
+      },
+      "5": {
+        "fraction": 0.19208081403922725,
+        "accuracy": 0.5704414587332054
+      }
+    }
+  },
+  "training_seconds": 1.725414514541626,
+  "story_level_bootstrap_4000_draws": {
+    "best_brain": {
+      "point_difference_pp": 2.086712874207344,
+      "story_bootstrap_95_percent_CI_pp": [
+        1.8041837657368172,
+        2.357985521644884
+      ],
+      "bootstrap_probability_difference_positive": 1.0
+    },
+    "unhashed_bigram": {
+      "point_difference_pp": 0.24332694292877158,
+      "story_bootstrap_95_percent_CI_pp": [
+        -0.03997576051768641,
+        0.5512034996377739
+      ],
+      "bootstrap_probability_difference_positive": 0.949
+    }
+  },
+  "audit": {
+    "test_tokens_missing_from_train_output": 518,
+    "test_target_out_of_training_vocabulary_rate": 0.019097478248046012,
+    "test_story_count": 150,
+    "verifications": "saved tables re-evaluated; exact native output previously checked against 60 random individual examples"
+  }
+}

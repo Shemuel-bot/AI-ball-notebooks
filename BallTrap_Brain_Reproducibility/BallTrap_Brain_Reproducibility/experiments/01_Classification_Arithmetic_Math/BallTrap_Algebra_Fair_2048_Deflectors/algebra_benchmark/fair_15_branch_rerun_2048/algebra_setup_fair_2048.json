@@ -1,0 +1,44 @@
+{
+  "task": "solve synthetic one-variable linear equations",
+  "templates": [
+    "a*x+b=c",
+    "b+a*x=c",
+    "a*x-d=c",
+    "d-a*x=c"
+  ],
+  "train_coefficients": "nonzero integers with |a| <= 4",
+  "ood_coefficients": [
+    -6,
+    -5,
+    5,
+    6
+  ],
+  "solution_range": [
+    -12,
+    12
+  ],
+  "deflectors": 2048,
+  "radius": 6,
+  "prompt_tokens": 7,
+  "answer_classes": 25,
+  "vocab_size": 215,
+  "train_n": 12000,
+  "validation_n": 2000,
+  "iid_test_n": 2000,
+  "ood_test_n": 2000,
+  "branches": [
+    1,
+    2,
+    3,
+    15
+  ],
+  "seeds": [
+    66,
+    123,
+    456
+  ],
+  "gain_steps": 1000,
+  "direction_schedule": "100 warmup + 200 hard steps; then frozen",
+  "fair_initialization": "all multi-branch models use unique equal-sum integer signatures across the six active context positions; seen signed position-token gains are independent per branch, centered across branches, and RMS-scaled to match the prior initializer's aggregate gain energy; unseen token-position pairs remain zero",
+  "gain_init_scale": "per position-token across-branch RMS = sqrt(branches-1)/branches"
+}

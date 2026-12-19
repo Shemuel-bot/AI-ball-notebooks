@@ -1,0 +1,35 @@
+{
+  "rows": 500,
+  "exact_full_solution": 0,
+  "nonempty": 104,
+  "mean_bag_of_words_f1": 0.088071798934257,
+  "both_with_final_box": 104,
+  "last_boxed_string_matches": 5,
+  "last_boxed_examples": [
+    {
+      "index": 63,
+      "prediction_boxed": "10",
+      "reference_boxed": "10"
+    },
+    {
+      "index": 147,
+      "prediction_boxed": "16",
+      "reference_boxed": "16"
+    },
+    {
+      "index": 237,
+      "prediction_boxed": "22",
+      "reference_boxed": "22"
+    },
+    {
+      "index": 307,
+      "prediction_boxed": "(-\\infty,0]",
+      "reference_boxed": "(-\\infty, 0]"
+    },
+    {
+      "index": 339,
+      "prediction_boxed": "2k",
+      "reference_boxed": "2k"
+    }
+  ]
+}

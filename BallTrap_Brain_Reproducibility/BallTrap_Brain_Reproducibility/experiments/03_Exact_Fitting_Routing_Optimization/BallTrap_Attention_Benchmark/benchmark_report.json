@@ -1,0 +1,191 @@
+{
+  "heldout_targets": 15332,
+  "baseline_200000": {
+    "correct": 5261,
+    "native_seconds": 7.696221503999823
+  },
+  "shared_trunk_correct": 5244,
+  "oracle_correct": 5807,
+  "specialist_correct_when_trunk_wrong": 563,
+  "candidate_coverage_counts": [
+    15332,
+    1955,
+    1287,
+    862,
+    822
+  ],
+  "route_lags": [
+    3,
+    7,
+    15,
+    23
+  ],
+  "total_emissions": 200000,
+  "fit_routes": {
+    "deflector_fit_seconds": 8.202537750999909,
+    "preparation_seconds": 29.19441191900023,
+    "elapsed_seconds": 38.382172400999934,
+    "trunk_emissions": 100000,
+    "specialist_emissions": 100000,
+    "specialist_stories": 95000,
+    "specialist_targets": 19665082,
+    "head_training_stories": 4000,
+    "head_dev_stories": 1000
+  },
+  "heads": [
+    {
+      "context": 10,
+      "epochs": 4,
+      "best_epoch": 3,
+      "best_bias": 0.0,
+      "optimizer_seconds": 1.594106644999556,
+      "train_informative_targets": 47201,
+      "train_available_targets": 830915,
+      "dev_targets": 210003,
+      "dev_base_correct": 79720,
+      "dev_selected_correct": 81617,
+      "parameters": 36517,
+      "history": [
+        {
+          "epoch": 1,
+          "dev_correct": 81479,
+          "bias": 0.0
+        },
+        {
+          "epoch": 2,
+          "dev_correct": 81571,
+          "bias": 0.0
+        },
+        {
+          "epoch": 3,
+          "dev_correct": 81617,
+          "bias": 0.0
+        },
+        {
+          "epoch": 4,
+          "dev_correct": 81607,
+          "bias": 0.0
+        }
+      ],
+      "correct": 5431,
+      "native_seconds": 17.196070691000386,
+      "route_histogram": [
+        12127,
+        1863,
+        898,
+        236,
+        208
+      ],
+      "fixed_walks_correct_count": [
+        5244,
+        656,
+        443,
+        258,
+        232
+      ],
+      "changed_predictions": 1818,
+      "older_than_10_route_selected": 444
+    },
+    {
+      "context": 30,
+      "epochs": 4,
+      "best_epoch": 3,
+      "best_bias": 0.0,
+      "optimizer_seconds": 2.511903378000625,
+      "train_informative_targets": 47201,
+      "train_available_targets": 830915,
+      "dev_targets": 210003,
+      "dev_base_correct": 79720,
+      "dev_selected_correct": 81598,
+      "parameters": 37157,
+      "history": [
+        {
+          "epoch": 1,
+          "dev_correct": 81549,
+          "bias": 0.0
+        },
+        {
+          "epoch": 2,
+          "dev_correct": 81586,
+          "bias": 0.0
+        },
+        {
+          "epoch": 3,
+          "dev_correct": 81598,
+          "bias": 0.0
+        },
+        {
+          "epoch": 4,
+          "dev_correct": 81536,
+          "bias": 0.0
+        }
+      ],
+      "correct": 5441,
+      "native_seconds": 14.14853279900035,
+      "route_histogram": [
+        12107,
+        1888,
+        935,
+        205,
+        197
+      ],
+      "fixed_walks_correct_count": [
+        5244,
+        656,
+        443,
+        258,
+        232
+      ],
+      "changed_predictions": 1832,
+      "older_than_10_route_selected": 402
+    }
+  ],
+  "torch_threads": 4,
+  "uniform_control": {
+    "context": 30,
+    "uniform": true,
+    "epochs": 4,
+    "best_epoch": 3,
+    "best_bias": 0.0,
+    "optimizer_seconds": 1.4816040800001247,
+    "train_informative_targets": 47201,
+    "train_available_targets": 830915,
+    "dev_targets": 210003,
+    "dev_base_correct": 79720,
+    "dev_selected_correct": 81609,
+    "parameters": 37157,
+    "history": [
+      {
+        "epoch": 1,
+        "dev_correct": 81520,
+        "bias": 0.0
+      },
+      {
+        "epoch": 2,
+        "dev_correct": 81587,
+        "bias": 0.0
+      },
+      {
+        "epoch": 3,
+        "dev_correct": 81609,
+        "bias": 0.0
+      },
+      {
+        "epoch": 4,
+        "dev_correct": 81601,
+        "bias": 0.0
+      }
+    ],
+    "correct": 5445,
+    "native_seconds": 12.752498838000065,
+    "route_histogram": [
+      12118,
+      1887,
+      930,
+      193,
+      204
+    ],
+    "changed_predictions": 1819,
+    "older_than_10_route_selected": 397
+  }
+}

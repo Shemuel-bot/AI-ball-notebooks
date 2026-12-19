@@ -1,0 +1,168 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "n_training_qa": 32,
+  "n_para": 10,
+  "n_new": 9,
+  "number_of_english_training_sentences": 24,
+  "number_of_english_test_sentences": 80,
+  "command_training": 48,
+  "command_heldout": 48,
+  "command_paraphrase": 48,
+  "program_specs": {
+    "qa_seed_0": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(), count_mode=False), Pass(direction='forward', default=('REG',), rules=(), count_mode=False)))",
+      "nodes": 17,
+      "evaluations": 62154
+    },
+    "qa_seed_1": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(), count_mode=False), Pass(direction='forward', default=('REG',), rules=(), count_mode=False)))",
+      "nodes": 17,
+      "evaluations": 62154
+    },
+    "qa_seed_2": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(), count_mode=False), Pass(direction='forward', default=('REG',), rules=(), count_mode=False)))",
+      "nodes": 17,
+      "evaluations": 62154
+    },
+    "english_copy_seed_0": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(), count_mode=False),))",
+      "nodes": 9,
+      "evaluations": 1644
+    },
+    "english_uppercase_seed_0": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('UPPER',), rules=(), count_mode=False),))",
+      "nodes": 9,
+      "evaluations": 1548
+    },
+    "english_reverse_characters_seed_0": {
+      "spec": "Spec(passes=(Pass(direction='backward', default=('REG',), rules=(), count_mode=False),))",
+      "nodes": 9,
+      "evaluations": 1644
+    },
+    "english_remove_a_seed_0": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(Rule(condition='CHAR:a', action=()),), count_mode=False),))",
+      "nodes": 10,
+      "evaluations": 1644
+    },
+    "english_collapse_repeats_seed_0": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(Rule(condition='EQUAL_PREV', action=()),), count_mode=False),))",
+      "nodes": 10,
+      "evaluations": 1644
+    },
+    "english_reverse_words_seed_0": {
+      "spec": "Spec(passes=(Pass(direction='backward', default=('REG',), rules=(Rule(condition='CHAR:b', action=()), Rule(condition='PREV:c', action=())), count_mode=False),))",
+      "nodes": 11,
+      "evaluations": 62154
+    },
+    "english_remove_vowels_seed_0": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(Rule(condition='CHAR:a', action=()), Rule(condition='EQUAL_PREV', action=())), count_mode=False),))",
+      "nodes": 11,
+      "evaluations": 62154
+    },
+    "english_last_word_seed_0": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(Rule(condition='AT_START', action=()), Rule(condition='PREV:b', action=())), count_mode=False),))",
+      "nodes": 11,
+      "evaluations": 62154
+    },
+    "english_copy_seed_1": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(), count_mode=False),))",
+      "nodes": 9,
+      "evaluations": 1644
+    },
+    "english_uppercase_seed_1": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('UPPER',), rules=(), count_mode=False),))",
+      "nodes": 9,
+      "evaluations": 1548
+    },
+    "english_reverse_characters_seed_1": {
+      "spec": "Spec(passes=(Pass(direction='backward', default=('REG',), rules=(), count_mode=False),))",
+      "nodes": 9,
+      "evaluations": 1644
+    },
+    "english_remove_a_seed_1": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(Rule(condition='CHAR:a', action=()),), count_mode=False),))",
+      "nodes": 10,
+      "evaluations": 1644
+    },
+    "english_collapse_repeats_seed_1": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(Rule(condition='EQUAL_PREV', action=()),), count_mode=False),))",
+      "nodes": 10,
+      "evaluations": 1644
+    },
+    "english_reverse_words_seed_1": {
+      "spec": "Spec(passes=(Pass(direction='backward', default=('REG',), rules=(Rule(condition='CHAR:b', action=()), Rule(condition='PREV:c', action=())), count_mode=False),))",
+      "nodes": 11,
+      "evaluations": 62154
+    },
+    "english_remove_vowels_seed_1": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(Rule(condition='CHAR:a', action=()), Rule(condition='EQUAL_PREV', action=())), count_mode=False),))",
+      "nodes": 11,
+      "evaluations": 62154
+    },
+    "english_last_word_seed_1": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(Rule(condition='AT_START', action=()), Rule(condition='PREV:b', action=())), count_mode=False),))",
+      "nodes": 11,
+      "evaluations": 62154
+    },
+    "english_copy_seed_2": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(), count_mode=False),))",
+      "nodes": 9,
+      "evaluations": 1644
+    },
+    "english_uppercase_seed_2": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('UPPER',), rules=(), count_mode=False),))",
+      "nodes": 9,
+      "evaluations": 1548
+    },
+    "english_reverse_characters_seed_2": {
+      "spec": "Spec(passes=(Pass(direction='backward', default=('REG',), rules=(), count_mode=False),))",
+      "nodes": 9,
+      "evaluations": 1644
+    },
+    "english_remove_a_seed_2": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(Rule(condition='CHAR:a', action=()),), count_mode=False),))",
+      "nodes": 10,
+      "evaluations": 1644
+    },
+    "english_collapse_repeats_seed_2": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(Rule(condition='EQUAL_PREV', action=()),), count_mode=False),))",
+      "nodes": 10,
+      "evaluations": 1644
+    },
+    "english_reverse_words_seed_2": {
+      "spec": "Spec(passes=(Pass(direction='backward', default=('REG',), rules=(Rule(condition='CHAR:b', action=()), Rule(condition='PREV:c', action=())), count_mode=False),))",
+      "nodes": 11,
+      "evaluations": 62154
+    },
+    "english_remove_vowels_seed_2": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(Rule(condition='CHAR:a', action=()), Rule(condition='EQUAL_PREV', action=())), count_mode=False),))",
+      "nodes": 11,
+      "evaluations": 62154
+    },
+    "english_last_word_seed_2": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('REG',), rules=(Rule(condition='AT_START', action=()), Rule(condition='PREV:b', action=())), count_mode=False),))",
+      "nodes": 11,
+      "evaluations": 62154
+    },
+    "instructions_single_vm_seed_0": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('UPPER',), rules=(Rule(condition='FIRST:c', action=('REG',)), Rule(condition='AT_START', action=())), count_mode=False),))",
+      "nodes": 12,
+      "evaluations": 62154
+    },
+    "instructions_single_vm_seed_1": {
+      "spec": "Spec(passes=(Pass(direction='backward', default=('REG',), rules=(Rule(condition='AT_START', action=()),), count_mode=False),))",
+      "nodes": 10,
+      "evaluations": 62154
+    },
+    "instructions_single_vm_seed_2": {
+      "spec": "Spec(passes=(Pass(direction='forward', default=('UPPER',), rules=(Rule(condition='FIRST:c', action=('REG',)), Rule(condition='AT_START', action=())), count_mode=False),))",
+      "nodes": 12,
+      "evaluations": 62154
+    }
+  },
+  "run_seconds": 242.992
+}

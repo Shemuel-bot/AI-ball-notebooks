@@ -1,0 +1,25 @@
+[animal: dog]
+[theme: loyal dogs]
+[style: folk]
+[title: The Long Way Home]
+[verse]
+You meet me at the doorway with the whole day in your tail,
+A muddy-footed welcome and a nose against my hand.
+We take the long way home beneath the changing weather,
+You know the turns and every place where I can stand.
+[chorus]
+Run with me, good friend, where the open fields begin,
+Bring the whole wide morning tumbling in.
+When the road is long, when the light is low,
+You are the warmest way I know to go.
+[verse]
+The rain begins to tap the brim of every passing gutter,
+You shake the silver drops and ask me out once more.
+We follow all the sidewalks where the evening gathers slowly,
+Then leave our little footprints shining by the door.
+[chorus]
+Four paws on the path and your heart set free,
+Every mile is better with you next to me.
+Through the rain and the years, wherever we roam,
+You make the road back home.
+[end]

@@ -1,0 +1,16 @@
+{
+  "kind": "dogs",
+  "total_test_queries": 16000,
+  "hard_accuracy": 0.808,
+  "hard_initial_accuracy": 0.8075625,
+  "prob_accuracy": 0.80525,
+  "prior_accuracy": 0.78125,
+  "noisy_accuracy": 0.668125,
+  "foreground_recall": 0.3097142857142857,
+  "checkpoint": 50,
+  "train_images": 5552,
+  "val_images": 505,
+  "test_images": 504,
+  "train_queries": 360000,
+  "digit_shift_augmentation": false
+}

@@ -1,0 +1,47 @@
+{
+  "classifier": "StandardScaler + LogisticRegression on 24 one-hot PCA-quantile features",
+  "selected_C": 0.01,
+  "train_images": 15999,
+  "validation_images": 2000,
+  "test_images": 2000,
+  "validation_sweep": [
+    {
+      "C": 0.001,
+      "correct": 1515,
+      "n": 2000,
+      "accuracy": 0.7575
+    },
+    {
+      "C": 0.01,
+      "correct": 1521,
+      "n": 2000,
+      "accuracy": 0.7605
+    },
+    {
+      "C": 0.1,
+      "correct": 1521,
+      "n": 2000,
+      "accuracy": 0.7605
+    },
+    {
+      "C": 1,
+      "correct": 1521,
+      "n": 2000,
+      "accuracy": 0.7605
+    },
+    {
+      "C": 10,
+      "correct": 1521,
+      "n": 2000,
+      "accuracy": 0.7605
+    },
+    {
+      "C": 100,
+      "correct": 1521,
+      "n": 2000,
+      "accuracy": 0.7605
+    }
+  ],
+  "test_correct": 1496,
+  "test_accuracy": 0.748
+}

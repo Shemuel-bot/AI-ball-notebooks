@@ -1,0 +1,27 @@
+{
+  "model": "continuous relaxed Ball Trap; next-token word prediction, compiled to hard deflectors",
+  "tokenization": "whitespace-delimited words with newline tokens; punctuation stays attached",
+  "corpus": "1,200 original synthetic songs; 600 cat and 600 dog; no other animal topics",
+  "songs_train": 960,
+  "songs_validation": 120,
+  "songs_test": 120,
+  "train_word_examples": 190152,
+  "validation_word_examples": 23780,
+  "test_word_examples": 23704,
+  "word_vocabulary_size": 459,
+  "context_words": 32,
+  "hash_radius": 31,
+  "local_D": 1536,
+  "relaxed_exact_next_token_accuracy": 0.4404319946000675,
+  "hard_exact_next_token_accuracy": 0.5623945325683429,
+  "compiled_exact_next_token_accuracy": 0.5623945325683429,
+  "most_frequent_token_baseline": 0.12656091798852515,
+  "compiled_vs_hard_disagreements": 0,
+  "per_species_compiled_accuracy": {
+    "cat": 0.5855034722222222,
+    "dog": 0.5476946438431806
+  },
+  "validation_best_step": 460,
+  "training_seconds": 46.806217659000026,
+  "total_seconds": 75.74647729000003
+}

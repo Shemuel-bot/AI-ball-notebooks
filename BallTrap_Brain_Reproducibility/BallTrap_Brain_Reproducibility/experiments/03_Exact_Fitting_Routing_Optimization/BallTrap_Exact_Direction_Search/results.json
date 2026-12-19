@@ -1,0 +1,27 @@
+{
+  "stories": 1000000,
+  "targets": 210128027,
+  "unknown": 18089392,
+  "correct": 186939369,
+  "minimum_additional_emitters": 96283365,
+  "frozen_root_emitters": 2048,
+  "heldout_targets": 15332,
+  "heldout_correct": 4828,
+  "native_training_probes": 1463,
+  "partition_seconds": 18.015708982999058,
+  "fit_seconds": 100.8857938860001,
+  "workers": 3,
+  "optional_emitters_by_depth": {
+    "2": 176175,
+    "3": 1706754,
+    "4": 539318,
+    "5": 767134,
+    "6": 1133816,
+    "8": 3469079,
+    "10": 6193320,
+    "15": 31864990,
+    "20": 36326134,
+    "25": 12873174,
+    "30": 1233471
+  }
+}

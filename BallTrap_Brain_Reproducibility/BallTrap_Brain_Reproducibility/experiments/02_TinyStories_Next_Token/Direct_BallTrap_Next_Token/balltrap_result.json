@@ -1,0 +1,19 @@
+{
+  "training_seconds": 0.6559150229999204,
+  "fit_compile_reload_seconds": 1.2621234229999345,
+  "validation_and_training_scoring_seconds": 3.111302020000039,
+  "train_targets": 1067129,
+  "train_correct": 381903,
+  "train_sample_targets": 25000,
+  "train_sample_correct": 8894,
+  "validation_targets": 15332,
+  "validation_correct": 4373,
+  "active_fine_emissions": [
+    2048,
+    10986,
+    4065,
+    1716,
+    1761
+  ],
+  "checkpoint_bytes": 132764
+}

@@ -1,0 +1,1817 @@
+{
+  "training": "A2C policy-gradient updates through cubic-spline soft hash routing",
+  "reward": "+1 brick, +20 win, -5 lost life, -0.002/frame, +0.3 paddle hit, plus 0.2 scaled potential difference",
+  "demonstration_states": 81600,
+  "rl_training_games": 10000,
+  "games_per_iteration": 50,
+  "rl_iterations": 200,
+  "demonstration_validation_states": 14400,
+  "test_seeds": 100,
+  "teacher_mean_bricks": 15.0,
+  "random_mean_bricks": 4.38,
+  "final_relaxed_mean_bricks": 7.34,
+  "final_relaxed_win_rate": 0.0,
+  "compiled_mean_bricks": 4.47,
+  "iterations": [
+    {
+      "iteration": 1,
+      "rollout_states": 5406,
+      "mean_return": -1.3834210141778875,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 2,
+      "rollout_states": 6306,
+      "mean_return": -1.2763345750644561,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 3,
+      "rollout_states": 6002,
+      "mean_return": -1.4265321944071458,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 4,
+      "rollout_states": 6858,
+      "mean_return": -1.2804711232665946,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 5,
+      "rollout_states": 6676,
+      "mean_return": -1.3914434976304135,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 6,
+      "rollout_states": 7154,
+      "mean_return": -1.3875573286106002,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 7,
+      "rollout_states": 7892,
+      "mean_return": -1.3320337529100796,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 8,
+      "rollout_states": 7582,
+      "mean_return": -1.3882377092037272,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 9,
+      "rollout_states": 8340,
+      "mean_return": -1.359592378675894,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 10,
+      "rollout_states": 7608,
+      "mean_return": -1.46103612381597,
+      "evaluation_games": 25,
+      "test_mean_bricks": 7.0,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 11,
+      "rollout_states": 8366,
+      "mean_return": -1.4294119974674087,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 12,
+      "rollout_states": 8156,
+      "mean_return": -1.5244280065753384,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 13,
+      "rollout_states": 8324,
+      "mean_return": -1.5051156502848,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 14,
+      "rollout_states": 7952,
+      "mean_return": -1.5861616695472112,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 15,
+      "rollout_states": 8338,
+      "mean_return": -1.5912301646217173,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 16,
+      "rollout_states": 8440,
+      "mean_return": -1.6081756473619189,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 17,
+      "rollout_states": 8448,
+      "mean_return": -1.6628450546193916,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 18,
+      "rollout_states": 8572,
+      "mean_return": -1.700130894050231,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 19,
+      "rollout_states": 8456,
+      "mean_return": -1.7421200044216245,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 20,
+      "rollout_states": 8334,
+      "mean_return": -1.8111769640191775,
+      "evaluation_games": 25,
+      "test_mean_bricks": 6.92,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 21,
+      "rollout_states": 8398,
+      "mean_return": -1.8215633969769311,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 22,
+      "rollout_states": 8138,
+      "mean_return": -1.8452449648260885,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 23,
+      "rollout_states": 7912,
+      "mean_return": -1.906656287626529,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 24,
+      "rollout_states": 9060,
+      "mean_return": -1.8257481632207158,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 25,
+      "rollout_states": 8716,
+      "mean_return": -1.9065831822507218,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 26,
+      "rollout_states": 8222,
+      "mean_return": -1.9741170759192657,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 27,
+      "rollout_states": 8264,
+      "mean_return": -2.0408724901176223,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 28,
+      "rollout_states": 8816,
+      "mean_return": -2.060883317364288,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 29,
+      "rollout_states": 8692,
+      "mean_return": -2.052814161476537,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 30,
+      "rollout_states": 8860,
+      "mean_return": -2.069019423612423,
+      "evaluation_games": 25,
+      "test_mean_bricks": 7.12,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 31,
+      "rollout_states": 9128,
+      "mean_return": -2.101267579589585,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 32,
+      "rollout_states": 8750,
+      "mean_return": -2.1837913976366323,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 33,
+      "rollout_states": 8900,
+      "mean_return": -2.1580234720067413,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 34,
+      "rollout_states": 8512,
+      "mean_return": -2.2369192139337497,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 35,
+      "rollout_states": 8730,
+      "mean_return": -2.2874684225708943,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 36,
+      "rollout_states": 9242,
+      "mean_return": -2.251821370963941,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 37,
+      "rollout_states": 8854,
+      "mean_return": -2.3061414560693803,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 38,
+      "rollout_states": 8944,
+      "mean_return": -2.344698776747541,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 39,
+      "rollout_states": 9578,
+      "mean_return": -2.3166320731632126,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 40,
+      "rollout_states": 9048,
+      "mean_return": -2.4132344092154816,
+      "evaluation_games": 25,
+      "test_mean_bricks": 6.96,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 41,
+      "rollout_states": 8672,
+      "mean_return": -2.4490555740413016,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 42,
+      "rollout_states": 7734,
+      "mean_return": -2.5323413822421004,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 43,
+      "rollout_states": 9196,
+      "mean_return": -2.4726376238671928,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 44,
+      "rollout_states": 9088,
+      "mean_return": -2.5076089868469293,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 45,
+      "rollout_states": 9084,
+      "mean_return": -2.5345966528290065,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 46,
+      "rollout_states": 8654,
+      "mean_return": -2.6233897942545408,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 47,
+      "rollout_states": 9176,
+      "mean_return": -2.5824710137005034,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 48,
+      "rollout_states": 9140,
+      "mean_return": -2.6468125759719423,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 49,
+      "rollout_states": 8266,
+      "mean_return": -2.700722025950407,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 50,
+      "rollout_states": 9154,
+      "mean_return": -2.6649197201930175,
+      "evaluation_games": 25,
+      "test_mean_bricks": 6.92,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 51,
+      "rollout_states": 8722,
+      "mean_return": -2.6815933909223078,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 52,
+      "rollout_states": 9120,
+      "mean_return": -2.719792426133965,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 53,
+      "rollout_states": 6738,
+      "mean_return": -2.9065795379260955,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 54,
+      "rollout_states": 9578,
+      "mean_return": -2.687589716492589,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 55,
+      "rollout_states": 9610,
+      "mean_return": -2.6600389437964633,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 56,
+      "rollout_states": 8538,
+      "mean_return": -2.7632188840056875,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 57,
+      "rollout_states": 8990,
+      "mean_return": -2.7783295528669587,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 58,
+      "rollout_states": 9546,
+      "mean_return": -2.774042900326762,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 59,
+      "rollout_states": 9942,
+      "mean_return": -2.738796966289514,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 60,
+      "rollout_states": 8672,
+      "mean_return": -2.885154470956461,
+      "evaluation_games": 25,
+      "test_mean_bricks": 7.2,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 61,
+      "rollout_states": 9544,
+      "mean_return": -2.825047469136777,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 62,
+      "rollout_states": 10004,
+      "mean_return": -2.7854581016459754,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 63,
+      "rollout_states": 9182,
+      "mean_return": -2.8766647476183156,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 64,
+      "rollout_states": 8802,
+      "mean_return": -2.9715415287111098,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 65,
+      "rollout_states": 9104,
+      "mean_return": -2.968272390911574,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 66,
+      "rollout_states": 8016,
+      "mean_return": -3.107677635563937,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 67,
+      "rollout_states": 10026,
+      "mean_return": -2.9105864237139456,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 68,
+      "rollout_states": 9192,
+      "mean_return": -3.0099955146201087,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 69,
+      "rollout_states": 9160,
+      "mean_return": -3.047730486019996,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 70,
+      "rollout_states": 8496,
+      "mean_return": -3.1416476734784755,
+      "evaluation_games": 25,
+      "test_mean_bricks": 7.08,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 71,
+      "rollout_states": 9718,
+      "mean_return": -3.01450999547448,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 72,
+      "rollout_states": 9066,
+      "mean_return": -3.1138581982184803,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 73,
+      "rollout_states": 9438,
+      "mean_return": -3.0958302623901313,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 74,
+      "rollout_states": 10138,
+      "mean_return": -3.0251860785894475,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 75,
+      "rollout_states": 9644,
+      "mean_return": -3.070709819173188,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 76,
+      "rollout_states": 9256,
+      "mean_return": -3.1042715581015483,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 77,
+      "rollout_states": 9534,
+      "mean_return": -3.105368169219908,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 78,
+      "rollout_states": 8744,
+      "mean_return": -3.2520532287676738,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 79,
+      "rollout_states": 9134,
+      "mean_return": -3.2150634339612174,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 80,
+      "rollout_states": 9466,
+      "mean_return": -3.2145095428657116,
+      "evaluation_games": 25,
+      "test_mean_bricks": 7.0,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 81,
+      "rollout_states": 9702,
+      "mean_return": -3.2105994953265777,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 82,
+      "rollout_states": 9242,
+      "mean_return": -3.2618095592035194,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 83,
+      "rollout_states": 9670,
+      "mean_return": -3.2357410778495326,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 84,
+      "rollout_states": 9020,
+      "mean_return": -3.3065921571715013,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 85,
+      "rollout_states": 9774,
+      "mean_return": -3.2691686693307265,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 86,
+      "rollout_states": 9834,
+      "mean_return": -3.2302027041348946,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 87,
+      "rollout_states": 9150,
+      "mean_return": -3.3440601322874803,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 88,
+      "rollout_states": 9316,
+      "mean_return": -3.3472857957555497,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 89,
+      "rollout_states": 8358,
+      "mean_return": -3.383758516718743,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 90,
+      "rollout_states": 9034,
+      "mean_return": -3.3429680062265312,
+      "evaluation_games": 25,
+      "test_mean_bricks": 7.4,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 91,
+      "rollout_states": 9562,
+      "mean_return": -3.3744527314851607,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 92,
+      "rollout_states": 10186,
+      "mean_return": -3.3317363379423792,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 93,
+      "rollout_states": 10574,
+      "mean_return": -3.2708620007802804,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 94,
+      "rollout_states": 7578,
+      "mean_return": -3.528856176213484,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 95,
+      "rollout_states": 10620,
+      "mean_return": -3.258340350660124,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 96,
+      "rollout_states": 10016,
+      "mean_return": -3.3569488825117255,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 97,
+      "rollout_states": 9572,
+      "mean_return": -3.4364526381016596,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 98,
+      "rollout_states": 9528,
+      "mean_return": -3.428614786940184,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 99,
+      "rollout_states": 10032,
+      "mean_return": -3.3831328691753546,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 100,
+      "rollout_states": 10674,
+      "mean_return": -3.298753476672042,
+      "evaluation_games": 25,
+      "test_mean_bricks": 6.96,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 101,
+      "rollout_states": 9118,
+      "mean_return": -3.430912340391409,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 102,
+      "rollout_states": 9278,
+      "mean_return": -3.442688250869077,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 103,
+      "rollout_states": 10440,
+      "mean_return": -3.3447363939263552,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 104,
+      "rollout_states": 9474,
+      "mean_return": -3.4627976639990723,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 105,
+      "rollout_states": 9172,
+      "mean_return": -3.5058849573092923,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 106,
+      "rollout_states": 10242,
+      "mean_return": -3.440794910586448,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 107,
+      "rollout_states": 10614,
+      "mean_return": -3.383129236846562,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 108,
+      "rollout_states": 10782,
+      "mean_return": -3.403787550378028,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 109,
+      "rollout_states": 10704,
+      "mean_return": -3.4111216499907284,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 110,
+      "rollout_states": 11090,
+      "mean_return": -3.3923164104006203,
+      "evaluation_games": 25,
+      "test_mean_bricks": 7.68,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 111,
+      "rollout_states": 9780,
+      "mean_return": -3.500620376292465,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 112,
+      "rollout_states": 10238,
+      "mean_return": -3.487704933029507,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 113,
+      "rollout_states": 9732,
+      "mean_return": -3.4692466986159234,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 114,
+      "rollout_states": 7722,
+      "mean_return": -3.6807551328962376,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 115,
+      "rollout_states": 10650,
+      "mean_return": -3.4439116507401706,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 116,
+      "rollout_states": 9026,
+      "mean_return": -3.560697316435586,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 117,
+      "rollout_states": 9566,
+      "mean_return": -3.5086533145499605,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 118,
+      "rollout_states": 10538,
+      "mean_return": -3.4922103881594886,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 119,
+      "rollout_states": 7676,
+      "mean_return": -3.6588825219912136,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 120,
+      "rollout_states": 10480,
+      "mean_return": -3.4996477681273124,
+      "evaluation_games": 25,
+      "test_mean_bricks": 7.64,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 121,
+      "rollout_states": 10434,
+      "mean_return": -3.4877487357132817,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 122,
+      "rollout_states": 6908,
+      "mean_return": -3.8062156855043248,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 123,
+      "rollout_states": 10146,
+      "mean_return": -3.509988593634259,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 124,
+      "rollout_states": 10272,
+      "mean_return": -3.563506770614121,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 125,
+      "rollout_states": 9726,
+      "mean_return": -3.589958036763733,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 126,
+      "rollout_states": 10112,
+      "mean_return": -3.5863972014610788,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 127,
+      "rollout_states": 8894,
+      "mean_return": -3.6601253053905722,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 128,
+      "rollout_states": 9734,
+      "mean_return": -3.565563388127853,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 129,
+      "rollout_states": 10102,
+      "mean_return": -3.6090893143702107,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 130,
+      "rollout_states": 8642,
+      "mean_return": -3.729610095993933,
+      "evaluation_games": 25,
+      "test_mean_bricks": 6.36,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 131,
+      "rollout_states": 6996,
+      "mean_return": -3.83587391218107,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 132,
+      "rollout_states": 10176,
+      "mean_return": -3.6420955662583108,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 133,
+      "rollout_states": 10162,
+      "mean_return": -3.6350306857242436,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 134,
+      "rollout_states": 9968,
+      "mean_return": -3.6359847470317264,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 135,
+      "rollout_states": 9640,
+      "mean_return": -3.662294755373492,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 136,
+      "rollout_states": 8776,
+      "mean_return": -3.6757116102344174,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 137,
+      "rollout_states": 9184,
+      "mean_return": -3.6462296875627476,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 138,
+      "rollout_states": 10002,
+      "mean_return": -3.6203743167669513,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 139,
+      "rollout_states": 9698,
+      "mean_return": -3.670214852814651,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 140,
+      "rollout_states": 8772,
+      "mean_return": -3.759344355185159,
+      "evaluation_games": 25,
+      "test_mean_bricks": 6.44,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 141,
+      "rollout_states": 8764,
+      "mean_return": -3.733642279691091,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 142,
+      "rollout_states": 9648,
+      "mean_return": -3.6494455992698276,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 143,
+      "rollout_states": 9050,
+      "mean_return": -3.763372086531139,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 144,
+      "rollout_states": 9640,
+      "mean_return": -3.783327734306386,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 145,
+      "rollout_states": 10284,
+      "mean_return": -3.6574440014767573,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 146,
+      "rollout_states": 9216,
+      "mean_return": -3.7512880697949265,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 147,
+      "rollout_states": 10072,
+      "mean_return": -3.6967496002919473,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 148,
+      "rollout_states": 10114,
+      "mean_return": -3.7022904062790523,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 149,
+      "rollout_states": 9848,
+      "mean_return": -3.714411167213595,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 150,
+      "rollout_states": 7742,
+      "mean_return": -3.853528466056643,
+      "evaluation_games": 25,
+      "test_mean_bricks": 7.32,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 151,
+      "rollout_states": 9678,
+      "mean_return": -3.6806986799731822,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 152,
+      "rollout_states": 9742,
+      "mean_return": -3.7532139509832763,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 153,
+      "rollout_states": 10458,
+      "mean_return": -3.691397719265006,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 154,
+      "rollout_states": 10174,
+      "mean_return": -3.741766146086416,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 155,
+      "rollout_states": 10314,
+      "mean_return": -3.681404317142558,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 156,
+      "rollout_states": 9774,
+      "mean_return": -3.689226344657065,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 157,
+      "rollout_states": 7906,
+      "mean_return": -3.9264575348485953,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 158,
+      "rollout_states": 10146,
+      "mean_return": -3.6807622817852867,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 159,
+      "rollout_states": 9678,
+      "mean_return": -3.7355490643654754,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 160,
+      "rollout_states": 7988,
+      "mean_return": -3.8963580792127823,
+      "evaluation_games": 25,
+      "test_mean_bricks": 7.28,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 161,
+      "rollout_states": 9776,
+      "mean_return": -3.7660520488509097,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 162,
+      "rollout_states": 10330,
+      "mean_return": -3.779500370697982,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 163,
+      "rollout_states": 10362,
+      "mean_return": -3.732961064201326,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 164,
+      "rollout_states": 10314,
+      "mean_return": -3.7364303850207943,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 165,
+      "rollout_states": 9952,
+      "mean_return": -3.762664305938431,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 166,
+      "rollout_states": 9702,
+      "mean_return": -3.776066754614957,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 167,
+      "rollout_states": 9618,
+      "mean_return": -3.7698367604804943,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 168,
+      "rollout_states": 9102,
+      "mean_return": -3.8590697786213277,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 169,
+      "rollout_states": 9364,
+      "mean_return": -3.8708918577695486,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 170,
+      "rollout_states": 10320,
+      "mean_return": -3.757132691276937,
+      "evaluation_games": 25,
+      "test_mean_bricks": 7.2,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 171,
+      "rollout_states": 9982,
+      "mean_return": -3.7656777320328034,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 172,
+      "rollout_states": 7692,
+      "mean_return": -3.9839668538497004,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 173,
+      "rollout_states": 10160,
+      "mean_return": -3.8036300795421742,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 174,
+      "rollout_states": 8946,
+      "mean_return": -3.9043506024908665,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 175,
+      "rollout_states": 9328,
+      "mean_return": -3.8843838273466487,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 176,
+      "rollout_states": 10010,
+      "mean_return": -3.8254955791373817,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 177,
+      "rollout_states": 9990,
+      "mean_return": -3.8524860501416875,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 178,
+      "rollout_states": 10146,
+      "mean_return": -3.832570800619036,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 179,
+      "rollout_states": 8668,
+      "mean_return": -3.973474635454251,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 180,
+      "rollout_states": 9530,
+      "mean_return": -3.8668310420209706,
+      "evaluation_games": 25,
+      "test_mean_bricks": 7.28,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 181,
+      "rollout_states": 9132,
+      "mean_return": -3.916233544443868,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 182,
+      "rollout_states": 10196,
+      "mean_return": -3.7830077171884287,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 183,
+      "rollout_states": 10796,
+      "mean_return": -3.8183458627506583,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 184,
+      "rollout_states": 9462,
+      "mean_return": -3.875307796002641,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 185,
+      "rollout_states": 7076,
+      "mean_return": -4.058518533588526,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 186,
+      "rollout_states": 10214,
+      "mean_return": -3.839390074458861,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 187,
+      "rollout_states": 9470,
+      "mean_return": -3.8825179706755786,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 188,
+      "rollout_states": 9998,
+      "mean_return": -3.8375852308042835,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 189,
+      "rollout_states": 10292,
+      "mean_return": -3.836246545006846,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 190,
+      "rollout_states": 10050,
+      "mean_return": -3.8334461425648656,
+      "evaluation_games": 25,
+      "test_mean_bricks": 7.68,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 191,
+      "rollout_states": 10566,
+      "mean_return": -3.808227794289764,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 192,
+      "rollout_states": 10084,
+      "mean_return": -3.8522314937125834,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 193,
+      "rollout_states": 10028,
+      "mean_return": -3.8661524372285148,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 194,
+      "rollout_states": 10226,
+      "mean_return": -3.862010829375365,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 195,
+      "rollout_states": 9180,
+      "mean_return": -3.938561438395187,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 196,
+      "rollout_states": 10276,
+      "mean_return": -3.8158159247379926,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 197,
+      "rollout_states": 10708,
+      "mean_return": -3.802197769360058,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 198,
+      "rollout_states": 10806,
+      "mean_return": -3.7836184595678235,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 199,
+      "rollout_states": 9988,
+      "mean_return": -3.850848339774467,
+      "evaluation_games": 0,
+      "test_mean_bricks": null,
+      "test_mean_lives": null,
+      "test_win_rate": null
+    },
+    {
+      "iteration": 200,
+      "rollout_states": 10438,
+      "mean_return": -3.803838343662379,
+      "evaluation_games": 100,
+      "test_mean_bricks": 7.34,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    }
+  ]
+}

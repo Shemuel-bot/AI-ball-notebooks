@@ -1,0 +1,60 @@
+{
+  "classifier": "StandardScaler + LogisticRegression",
+  "selected_C": 0.001,
+  "training_images_before_validation_refit": 15999,
+  "validation_images": 2000,
+  "final_fit_images": 15999,
+  "test_images": 2000,
+  "validation_sweep": [
+    {
+      "C": 0.001,
+      "correct": 1658,
+      "n": 2000,
+      "accuracy": 0.829
+    },
+    {
+      "C": 0.01,
+      "correct": 1648,
+      "n": 2000,
+      "accuracy": 0.824
+    },
+    {
+      "C": 0.1,
+      "correct": 1649,
+      "n": 2000,
+      "accuracy": 0.8245
+    },
+    {
+      "C": 1,
+      "correct": 1644,
+      "n": 2000,
+      "accuracy": 0.822
+    },
+    {
+      "C": 10,
+      "correct": 1644,
+      "n": 2000,
+      "accuracy": 0.822
+    },
+    {
+      "C": 100,
+      "correct": 1644,
+      "n": 2000,
+      "accuracy": 0.822
+    }
+  ],
+  "test_accuracy": 0.835,
+  "test_balanced_accuracy": 0.835,
+  "test_confusion_matrix_rows_true_cat_dog_cols_pred_cat_dog": [
+    [
+      851,
+      149
+    ],
+    [
+      181,
+      819
+    ]
+  ],
+  "test_cat_recall": 0.851,
+  "test_dog_recall": 0.819
+}

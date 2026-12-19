@@ -1,0 +1,2735 @@
+{
+  "fewshot": [
+    {
+      "task": "copy",
+      "seed": 0,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 0,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 0,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 0,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 0,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 0,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 0,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 1,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 1,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 1,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 1,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 1,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 1,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 1,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 2,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 2,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 2,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 2,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 2,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 2,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 2,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 3,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 3,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 3,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 3,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 3,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 3,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 3,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 4,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 4,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 4,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 4,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 4,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 4,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "copy",
+      "seed": 4,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 0,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 0,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 0,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 0,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 0,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 0,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 0,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 1,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 1,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 1,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 1,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 1,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 1,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 1,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 2,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 2,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 2,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 2,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 2,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 2,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 2,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 3,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 3,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 3,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 3,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 3,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 3,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 3,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 4,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 4,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 4,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 4,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 4,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 4,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 4,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 0,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 0,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 0,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 0,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 0,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 0,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 0,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 1,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 1,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 1,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 1,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 1,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 1,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 1,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 2,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 2,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 2,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 2,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 2,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 2,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 2,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 3,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 3,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 3,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 3,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 3,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 3,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 3,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 4,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 4,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 4,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 4,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 4,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 4,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "seed": 4,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 0,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 0,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 0,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 0,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 0,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 0,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 0,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 1,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 1,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 1,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 1,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 1,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 1,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 1,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 2,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 2,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 2,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 2,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 2,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 2,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 2,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 3,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 3,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 3,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 3,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 3,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 3,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 3,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 4,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 4,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 4,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 4,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 4,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 4,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "seed": 4,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 0,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 0,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 0,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 0,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 0,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 0,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 0,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 1,
+      "train_examples": 1,
+      "accuracy": 0.9833333333333333,
+      "edit_loss": 0.016666666666666666,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 1,
+      "train_examples": 2,
+      "accuracy": 0.9833333333333333,
+      "edit_loss": 0.016666666666666666,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 1,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 1,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 1,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 1,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 1,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 2,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 2,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 2,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 2,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 2,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 2,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 2,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 3,
+      "train_examples": 1,
+      "accuracy": 0.125,
+      "edit_loss": 0.875,
+      "selected": "scan[forward;('EMIT_UPPER',);None;filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 3,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 3,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 3,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 3,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 3,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 3,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 4,
+      "train_examples": 1,
+      "accuracy": 0.9166666666666666,
+      "edit_loss": 0.08333333333333333,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 4,
+      "train_examples": 2,
+      "accuracy": 0.9166666666666666,
+      "edit_loss": 0.08333333333333333,
+      "selected": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 4,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 4,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 4,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 4,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "seed": 4,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "count_a",
+      "seed": 0,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 0,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 0,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 0,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 0,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 0,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 0,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 1,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 1,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 1,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 1,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 1,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 1,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 1,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 2,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 2,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 2,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 2,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 2,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 2,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 2,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 3,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 3,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 3,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 3,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 3,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 3,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 3,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 4,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 4,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 4,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 4,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 4,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 4,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 4,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[a]"
+    },
+    {
+      "task": "count_b",
+      "seed": 0,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 0,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 0,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 0,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 0,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 0,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 0,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 1,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 1,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 1,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 1,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 1,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 1,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 1,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 2,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 2,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 2,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 2,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 2,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 2,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 2,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 3,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 3,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 3,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 3,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 3,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 3,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 3,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 4,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 4,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 4,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 4,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 4,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 4,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "count_b",
+      "seed": 4,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "count[b]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 0,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 0,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 0,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 0,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 0,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 0,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 0,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 1,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 1,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 1,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 1,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 1,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 1,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 1,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 2,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 2,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 2,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 2,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 2,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 2,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 2,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 3,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 3,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 3,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 3,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 3,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 3,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 3,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 4,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 4,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 4,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 4,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 4,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 4,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "seed": 4,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 0,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 0,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 0,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 0,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 0,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 0,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 0,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 1,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 1,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 1,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 1,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 1,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 1,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 1,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 2,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 2,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 2,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 2,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 2,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 2,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 2,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 3,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 3,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 3,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 3,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 3,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 3,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 3,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 4,
+      "train_examples": 1,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 4,
+      "train_examples": 2,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 4,
+      "train_examples": 4,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 4,
+      "train_examples": 8,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 4,
+      "train_examples": 16,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 4,
+      "train_examples": 32,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 4,
+      "train_examples": 64,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "selected": "rle[character_count]"
+    }
+  ],
+  "shuffled_control": [
+    {
+      "task": "reverse",
+      "seed": 0,
+      "accuracy": 0.0375,
+      "edit_loss": 0.5954166666666668,
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 1,
+      "accuracy": 0.0,
+      "edit_loss": 0.5587500000000002,
+      "program": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "seed": 2,
+      "accuracy": 0.0125,
+      "edit_loss": 0.6300000000000001,
+      "program": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "count_a",
+      "seed": 0,
+      "accuracy": 0.3875,
+      "edit_loss": 0.6125,
+      "program": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 1,
+      "accuracy": 0.4,
+      "edit_loss": 0.6,
+      "program": "count[a]"
+    },
+    {
+      "task": "count_a",
+      "seed": 2,
+      "accuracy": 0.2875,
+      "edit_loss": 0.7125,
+      "program": "count[a]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 0,
+      "accuracy": 0.0375,
+      "edit_loss": 0.5369791666666666,
+      "program": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 1,
+      "accuracy": 0.0125,
+      "edit_loss": 0.5673958333333332,
+      "program": "rle[character_count]"
+    },
+    {
+      "task": "run_length_encode",
+      "seed": 2,
+      "accuracy": 0.0125,
+      "edit_loss": 0.5870833333333334,
+      "program": "rle[character_count]"
+    }
+  ],
+  "alphabet_shift": [
+    {
+      "task": "copy",
+      "new_chars": "de",
+      "n_test": 100,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "prog": "scan[forward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "reverse",
+      "new_chars": "de",
+      "n_test": 100,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "prog": "scan[backward;('EMIT_LOWER',);None;filter=None]"
+    },
+    {
+      "task": "duplicate",
+      "new_chars": "de",
+      "n_test": 100,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "prog": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]"
+    },
+    {
+      "task": "prev_b_cap_second",
+      "new_chars": "de",
+      "n_test": 100,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "prog": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]"
+    },
+    {
+      "task": "first_c_upper",
+      "new_chars": "de",
+      "n_test": 100,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "prog": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]"
+    },
+    {
+      "task": "count_a",
+      "new_chars": "de",
+      "n_test": 100,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "prog": "count[a]"
+    },
+    {
+      "task": "count_b",
+      "new_chars": "de",
+      "n_test": 100,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "prog": "count[b]"
+    },
+    {
+      "task": "copy_then_reverse",
+      "new_chars": "de",
+      "n_test": 100,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "prog": "stack[copy_and_reverse]"
+    },
+    {
+      "task": "run_length_encode",
+      "new_chars": "de",
+      "n_test": 100,
+      "accuracy": 1.0,
+      "edit_loss": 0.0,
+      "prog": "rle[character_count]"
+    }
+  ],
+  "natural_language": [
+    {
+      "stage": "controller",
+      "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+      "train_exact": 0.0,
+      "test_exact": 0.0,
+      "train_edit_loss": 0.7166043328063154,
+      "test_edit_loss": 0.6924935982780643,
+      "examples": [
+        {
+          "input": "hi there",
+          "expected": "hello! how can i help?",
+          "output": "hi there"
+        },
+        {
+          "input": "thanks a lot",
+          "expected": "you're welcome!",
+          "output": "thanks a lot"
+        },
+        {
+          "input": "good evening",
+          "expected": "good evening! how can i help?",
+          "output": "good evening"
+        },
+        {
+          "input": "name the capital of france",
+          "expected": "paris is the capital of france.",
+          "output": "name the capital of france"
+        },
+        {
+          "input": "which ocean is the biggest?",
+          "expected": "the pacific ocean is the largest ocean.",
+          "output": "which ocean is the biggest?"
+        }
+      ]
+    },
+    {
+      "stage": "memory",
+      "program": "stack[copy_and_reverse]",
+      "train_exact": 0.0,
+      "test_exact": 0.0,
+      "train_edit_loss": 0.7065687687736325,
+      "test_edit_loss": 0.7224758811218216,
+      "examples": [
+        {
+          "input": "hi there",
+          "expected": "hello! how can i help?",
+          "output": "hi thereereht ih"
+        },
+        {
+          "input": "thanks a lot",
+          "expected": "you're welcome!",
+          "output": "thanks a lottol a sknaht"
+        },
+        {
+          "input": "good evening",
+          "expected": "good evening! how can i help?",
+          "output": "good eveninggnineve doog"
+        },
+        {
+          "input": "name the capital of france",
+          "expected": "paris is the capital of france.",
+          "output": "name the capital of franceecnarf fo latipac eht eman"
+        },
+        {
+          "input": "which ocean is the biggest?",
+          "expected": "the pacific ocean is the largest ocean.",
+          "output": "which ocean is the biggest??tseggib eht si naeco hcihw"
+        }
+      ]
+    }
+  ]
+}

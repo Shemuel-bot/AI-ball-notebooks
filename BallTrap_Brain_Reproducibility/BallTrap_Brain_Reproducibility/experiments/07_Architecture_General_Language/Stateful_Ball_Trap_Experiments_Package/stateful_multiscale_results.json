@@ -1,0 +1,3912 @@
+{
+  "metadata": {
+    "architecture": "Context C plus one active stateful deflector controller and input tape",
+    "description": "Program graph grammar induction from whole-output examples; no next-token objective",
+    "training_sizes": [
+      210,
+      210,
+      210
+    ],
+    "test_sizes": [
+      180,
+      180,
+      180
+    ],
+    "candidate_programs": {
+      "C_shared_controller": 42,
+      "C_shared_memory": 50
+    },
+    "alphabet": "abc",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "runtime_seconds": 3.181,
+    "limitations": "Graph loop templates manually supplied; only limited algorithm grammar searched; synthetic character tasks"
+  },
+  "rows": [
+    {
+      "seed": 0,
+      "task": "copy",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 149
+    },
+    {
+      "seed": 0,
+      "task": "copy",
+      "stage": "C_shared_controller",
+      "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 6
+    },
+    {
+      "seed": 0,
+      "task": "copy",
+      "stage": "C_shared_memory",
+      "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 6
+    },
+    {
+      "seed": 0,
+      "task": "reverse",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.12381,
+      "test_accuracy": 0.005556,
+      "train_edit_loss": 0.344762,
+      "test_edit_loss": 0.494577,
+      "node_count": 149
+    },
+    {
+      "seed": 0,
+      "task": "reverse",
+      "stage": "C_shared_controller",
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 6
+    },
+    {
+      "seed": 0,
+      "task": "reverse",
+      "stage": "C_shared_memory",
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 6
+    },
+    {
+      "seed": 0,
+      "task": "duplicate",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 149
+    },
+    {
+      "seed": 0,
+      "task": "duplicate",
+      "stage": "C_shared_controller",
+      "program": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 7
+    },
+    {
+      "seed": 0,
+      "task": "duplicate",
+      "stage": "C_shared_memory",
+      "program": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 7
+    },
+    {
+      "seed": 0,
+      "task": "prev_b_cap_second",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 149
+    },
+    {
+      "seed": 0,
+      "task": "prev_b_cap_second",
+      "stage": "C_shared_controller",
+      "program": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 9
+    },
+    {
+      "seed": 0,
+      "task": "prev_b_cap_second",
+      "stage": "C_shared_memory",
+      "program": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 9
+    },
+    {
+      "seed": 0,
+      "task": "first_c_upper",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 149
+    },
+    {
+      "seed": 0,
+      "task": "first_c_upper",
+      "stage": "C_shared_controller",
+      "program": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 8
+    },
+    {
+      "seed": 0,
+      "task": "first_c_upper",
+      "stage": "C_shared_memory",
+      "program": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 8
+    },
+    {
+      "seed": 0,
+      "task": "count_a",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 1.0,
+      "test_edit_loss": 1.0,
+      "node_count": 0
+    },
+    {
+      "seed": 0,
+      "task": "count_a",
+      "stage": "C_shared_controller",
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 1.0,
+      "test_edit_loss": 1.0,
+      "node_count": 6
+    },
+    {
+      "seed": 0,
+      "task": "count_a",
+      "stage": "C_shared_memory",
+      "program": "count[a]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 8
+    },
+    {
+      "seed": 0,
+      "task": "count_b",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 1.0,
+      "test_edit_loss": 1.0,
+      "node_count": 0
+    },
+    {
+      "seed": 0,
+      "task": "count_b",
+      "stage": "C_shared_controller",
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 1.0,
+      "test_edit_loss": 1.0,
+      "node_count": 6
+    },
+    {
+      "seed": 0,
+      "task": "count_b",
+      "stage": "C_shared_memory",
+      "program": "count[b]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 8
+    },
+    {
+      "seed": 0,
+      "task": "copy_then_reverse",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.085714,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 0.237579,
+      "test_edit_loss": 0.398694,
+      "node_count": 149
+    },
+    {
+      "seed": 0,
+      "task": "copy_then_reverse",
+      "stage": "C_shared_controller",
+      "program": "scan[backward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.033333,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 0.480119,
+      "test_edit_loss": 0.520051,
+      "node_count": 7
+    },
+    {
+      "seed": 0,
+      "task": "copy_then_reverse",
+      "stage": "C_shared_memory",
+      "program": "stack[copy_and_reverse]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 10
+    },
+    {
+      "seed": 0,
+      "task": "run_length_encode",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 1.0,
+      "test_edit_loss": 1.0,
+      "node_count": 0
+    },
+    {
+      "seed": 0,
+      "task": "run_length_encode",
+      "stage": "C_shared_controller",
+      "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 0.530635,
+      "test_edit_loss": 0.536916,
+      "node_count": 6
+    },
+    {
+      "seed": 0,
+      "task": "run_length_encode",
+      "stage": "C_shared_memory",
+      "program": "rle[character_count]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 11
+    },
+    {
+      "seed": 1,
+      "task": "copy",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.966667,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.004189,
+      "node_count": 145
+    },
+    {
+      "seed": 1,
+      "task": "copy",
+      "stage": "C_shared_controller",
+      "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 6
+    },
+    {
+      "seed": 1,
+      "task": "copy",
+      "stage": "C_shared_memory",
+      "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 6
+    },
+    {
+      "seed": 1,
+      "task": "reverse",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.109524,
+      "test_accuracy": 0.005556,
+      "train_edit_loss": 0.357302,
+      "test_edit_loss": 0.469026,
+      "node_count": 145
+    },
+    {
+      "seed": 1,
+      "task": "reverse",
+      "stage": "C_shared_controller",
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 6
+    },
+    {
+      "seed": 1,
+      "task": "reverse",
+      "stage": "C_shared_memory",
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 6
+    },
+    {
+      "seed": 1,
+      "task": "duplicate",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.966667,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.004189,
+      "node_count": 145
+    },
+    {
+      "seed": 1,
+      "task": "duplicate",
+      "stage": "C_shared_controller",
+      "program": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 7
+    },
+    {
+      "seed": 1,
+      "task": "duplicate",
+      "stage": "C_shared_memory",
+      "program": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 7
+    },
+    {
+      "seed": 1,
+      "task": "prev_b_cap_second",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.966667,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.004189,
+      "node_count": 145
+    },
+    {
+      "seed": 1,
+      "task": "prev_b_cap_second",
+      "stage": "C_shared_controller",
+      "program": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 9
+    },
+    {
+      "seed": 1,
+      "task": "prev_b_cap_second",
+      "stage": "C_shared_memory",
+      "program": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 9
+    },
+    {
+      "seed": 1,
+      "task": "first_c_upper",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.966667,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.004189,
+      "node_count": 145
+    },
+    {
+      "seed": 1,
+      "task": "first_c_upper",
+      "stage": "C_shared_controller",
+      "program": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 8
+    },
+    {
+      "seed": 1,
+      "task": "first_c_upper",
+      "stage": "C_shared_memory",
+      "program": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 8
+    },
+    {
+      "seed": 1,
+      "task": "count_a",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 1.0,
+      "test_edit_loss": 1.0,
+      "node_count": 0
+    },
+    {
+      "seed": 1,
+      "task": "count_a",
+      "stage": "C_shared_controller",
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 1.0,
+      "test_edit_loss": 1.0,
+      "node_count": 6
+    },
+    {
+      "seed": 1,
+      "task": "count_a",
+      "stage": "C_shared_memory",
+      "program": "count[a]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 8
+    },
+    {
+      "seed": 1,
+      "task": "count_b",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 1.0,
+      "test_edit_loss": 1.0,
+      "node_count": 0
+    },
+    {
+      "seed": 1,
+      "task": "count_b",
+      "stage": "C_shared_controller",
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 1.0,
+      "test_edit_loss": 1.0,
+      "node_count": 6
+    },
+    {
+      "seed": 1,
+      "task": "count_b",
+      "stage": "C_shared_memory",
+      "program": "count[b]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 8
+    },
+    {
+      "seed": 1,
+      "task": "copy_then_reverse",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.080952,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 0.237659,
+      "test_edit_loss": 0.394152,
+      "node_count": 145
+    },
+    {
+      "seed": 1,
+      "task": "copy_then_reverse",
+      "stage": "C_shared_controller",
+      "program": "scan[backward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.028571,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 0.481627,
+      "test_edit_loss": 0.507396,
+      "node_count": 7
+    },
+    {
+      "seed": 1,
+      "task": "copy_then_reverse",
+      "stage": "C_shared_memory",
+      "program": "stack[copy_and_reverse]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 10
+    },
+    {
+      "seed": 1,
+      "task": "run_length_encode",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 1.0,
+      "test_edit_loss": 1.0,
+      "node_count": 0
+    },
+    {
+      "seed": 1,
+      "task": "run_length_encode",
+      "stage": "C_shared_controller",
+      "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 0.52754,
+      "test_edit_loss": 0.534524,
+      "node_count": 6
+    },
+    {
+      "seed": 1,
+      "task": "run_length_encode",
+      "stage": "C_shared_memory",
+      "program": "rle[character_count]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 11
+    },
+    {
+      "seed": 2,
+      "task": "copy",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 147
+    },
+    {
+      "seed": 2,
+      "task": "copy",
+      "stage": "C_shared_controller",
+      "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 6
+    },
+    {
+      "seed": 2,
+      "task": "copy",
+      "stage": "C_shared_memory",
+      "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 6
+    },
+    {
+      "seed": 2,
+      "task": "reverse",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.104762,
+      "test_accuracy": 0.005556,
+      "train_edit_loss": 0.344127,
+      "test_edit_loss": 0.496384,
+      "node_count": 147
+    },
+    {
+      "seed": 2,
+      "task": "reverse",
+      "stage": "C_shared_controller",
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 6
+    },
+    {
+      "seed": 2,
+      "task": "reverse",
+      "stage": "C_shared_memory",
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 6
+    },
+    {
+      "seed": 2,
+      "task": "duplicate",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 147
+    },
+    {
+      "seed": 2,
+      "task": "duplicate",
+      "stage": "C_shared_controller",
+      "program": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 7
+    },
+    {
+      "seed": 2,
+      "task": "duplicate",
+      "stage": "C_shared_memory",
+      "program": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 7
+    },
+    {
+      "seed": 2,
+      "task": "prev_b_cap_second",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 147
+    },
+    {
+      "seed": 2,
+      "task": "prev_b_cap_second",
+      "stage": "C_shared_controller",
+      "program": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 9
+    },
+    {
+      "seed": 2,
+      "task": "prev_b_cap_second",
+      "stage": "C_shared_memory",
+      "program": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 9
+    },
+    {
+      "seed": 2,
+      "task": "first_c_upper",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 147
+    },
+    {
+      "seed": 2,
+      "task": "first_c_upper",
+      "stage": "C_shared_controller",
+      "program": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 8
+    },
+    {
+      "seed": 2,
+      "task": "first_c_upper",
+      "stage": "C_shared_memory",
+      "program": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 8
+    },
+    {
+      "seed": 2,
+      "task": "count_a",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 1.0,
+      "test_edit_loss": 1.0,
+      "node_count": 0
+    },
+    {
+      "seed": 2,
+      "task": "count_a",
+      "stage": "C_shared_controller",
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 1.0,
+      "test_edit_loss": 1.0,
+      "node_count": 6
+    },
+    {
+      "seed": 2,
+      "task": "count_a",
+      "stage": "C_shared_memory",
+      "program": "count[a]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 8
+    },
+    {
+      "seed": 2,
+      "task": "count_b",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 1.0,
+      "test_edit_loss": 1.0,
+      "node_count": 0
+    },
+    {
+      "seed": 2,
+      "task": "count_b",
+      "stage": "C_shared_controller",
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 1.0,
+      "test_edit_loss": 1.0,
+      "node_count": 6
+    },
+    {
+      "seed": 2,
+      "task": "count_b",
+      "stage": "C_shared_memory",
+      "program": "count[b]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 8
+    },
+    {
+      "seed": 2,
+      "task": "copy_then_reverse",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.090476,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 0.24123,
+      "test_edit_loss": 0.400397,
+      "node_count": 147
+    },
+    {
+      "seed": 2,
+      "task": "copy_then_reverse",
+      "stage": "C_shared_controller",
+      "program": "scan[backward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.02381,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 0.484802,
+      "test_edit_loss": 0.515978,
+      "node_count": 7
+    },
+    {
+      "seed": 2,
+      "task": "copy_then_reverse",
+      "stage": "C_shared_memory",
+      "program": "stack[copy_and_reverse]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 10
+    },
+    {
+      "seed": 2,
+      "task": "run_length_encode",
+      "stage": "C_context_only",
+      "program": "C independent routes",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 1.0,
+      "test_edit_loss": 1.0,
+      "node_count": 0
+    },
+    {
+      "seed": 2,
+      "task": "run_length_encode",
+      "stage": "C_shared_controller",
+      "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 0.0,
+      "test_accuracy": 0.0,
+      "train_edit_loss": 0.529762,
+      "test_edit_loss": 0.53483,
+      "node_count": 6
+    },
+    {
+      "seed": 2,
+      "task": "run_length_encode",
+      "stage": "C_shared_memory",
+      "program": "rle[character_count]",
+      "n_train": 210,
+      "n_test": 180,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_edit_loss": 0.0,
+      "test_edit_loss": 0.0,
+      "node_count": 11
+    }
+  ],
+  "language_source": {
+    "available": true,
+    "type": "<class 'list'>",
+    "length": 51
+  },
+  "traces": {
+    "copy": {
+      "program": "scan[forward;('EMIT_LOWER',);None;filter=None]",
+      "nodes": {
+        "0": {
+          "op": "SET_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 2,
+          "alt": 5
+        },
+        "2": {
+          "op": "READ",
+          "arg": null,
+          "next": 3,
+          "alt": null
+        },
+        "3": {
+          "op": "EMIT_LOWER",
+          "arg": null,
+          "next": 4,
+          "alt": null
+        },
+        "4": {
+          "op": "MOVE_RIGHT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "5": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      },
+      "trace_input": "aaaaac",
+      "trace": [
+        [
+          0,
+          "SET_LEFT",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          1,
+          "IF_VALID",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          2,
+          "READ",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          0,
+          "a",
+          0,
+          ""
+        ],
+        [
+          4,
+          "MOVE_RIGHT",
+          0,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          1,
+          "IF_VALID",
+          1,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          2,
+          "READ",
+          1,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          1,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          4,
+          "MOVE_RIGHT",
+          1,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          2,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          2,
+          "READ",
+          2,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          2,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          4,
+          "MOVE_RIGHT",
+          2,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          3,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          2,
+          "READ",
+          3,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          3,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          4,
+          "MOVE_RIGHT",
+          3,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          4,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          2,
+          "READ",
+          4,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          4,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          4,
+          "MOVE_RIGHT",
+          4,
+          "a",
+          0,
+          "aaaaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          5,
+          "a",
+          0,
+          "aaaaa"
+        ],
+        [
+          2,
+          "READ",
+          5,
+          "a",
+          0,
+          "aaaaa"
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          5,
+          "c",
+          0,
+          "aaaaa"
+        ],
+        [
+          4,
+          "MOVE_RIGHT",
+          5,
+          "c",
+          0,
+          "aaaaac"
+        ],
+        [
+          1,
+          "IF_VALID",
+          6,
+          "c",
+          0,
+          "aaaaac"
+        ],
+        [
+          5,
+          "HALT",
+          6,
+          "c",
+          0,
+          "aaaaac"
+        ]
+      ]
+    },
+    "reverse": {
+      "program": "scan[backward;('EMIT_LOWER',);None;filter=None]",
+      "nodes": {
+        "0": {
+          "op": "SET_RIGHT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 2,
+          "alt": 5
+        },
+        "2": {
+          "op": "READ",
+          "arg": null,
+          "next": 3,
+          "alt": null
+        },
+        "3": {
+          "op": "EMIT_LOWER",
+          "arg": null,
+          "next": 4,
+          "alt": null
+        },
+        "4": {
+          "op": "MOVE_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "5": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      },
+      "trace_input": "aaaaac",
+      "trace": [
+        [
+          0,
+          "SET_RIGHT",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          1,
+          "IF_VALID",
+          5,
+          "",
+          0,
+          ""
+        ],
+        [
+          2,
+          "READ",
+          5,
+          "",
+          0,
+          ""
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          5,
+          "c",
+          0,
+          ""
+        ],
+        [
+          4,
+          "MOVE_LEFT",
+          5,
+          "c",
+          0,
+          "c"
+        ],
+        [
+          1,
+          "IF_VALID",
+          4,
+          "c",
+          0,
+          "c"
+        ],
+        [
+          2,
+          "READ",
+          4,
+          "c",
+          0,
+          "c"
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          4,
+          "a",
+          0,
+          "c"
+        ],
+        [
+          4,
+          "MOVE_LEFT",
+          4,
+          "a",
+          0,
+          "ca"
+        ],
+        [
+          1,
+          "IF_VALID",
+          3,
+          "a",
+          0,
+          "ca"
+        ],
+        [
+          2,
+          "READ",
+          3,
+          "a",
+          0,
+          "ca"
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          3,
+          "a",
+          0,
+          "ca"
+        ],
+        [
+          4,
+          "MOVE_LEFT",
+          3,
+          "a",
+          0,
+          "caa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          2,
+          "a",
+          0,
+          "caa"
+        ],
+        [
+          2,
+          "READ",
+          2,
+          "a",
+          0,
+          "caa"
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          2,
+          "a",
+          0,
+          "caa"
+        ],
+        [
+          4,
+          "MOVE_LEFT",
+          2,
+          "a",
+          0,
+          "caaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          1,
+          "a",
+          0,
+          "caaa"
+        ],
+        [
+          2,
+          "READ",
+          1,
+          "a",
+          0,
+          "caaa"
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          1,
+          "a",
+          0,
+          "caaa"
+        ],
+        [
+          4,
+          "MOVE_LEFT",
+          1,
+          "a",
+          0,
+          "caaaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          0,
+          "a",
+          0,
+          "caaaa"
+        ],
+        [
+          2,
+          "READ",
+          0,
+          "a",
+          0,
+          "caaaa"
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          0,
+          "a",
+          0,
+          "caaaa"
+        ],
+        [
+          4,
+          "MOVE_LEFT",
+          0,
+          "a",
+          0,
+          "caaaaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          -1,
+          "a",
+          0,
+          "caaaaa"
+        ],
+        [
+          5,
+          "HALT",
+          -1,
+          "a",
+          0,
+          "caaaaa"
+        ]
+      ]
+    },
+    "duplicate": {
+      "program": "scan[forward;('EMIT_LOWER', 'EMIT_LOWER');None;filter=None]",
+      "nodes": {
+        "0": {
+          "op": "SET_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 2,
+          "alt": 6
+        },
+        "2": {
+          "op": "READ",
+          "arg": null,
+          "next": 3,
+          "alt": null
+        },
+        "3": {
+          "op": "EMIT_LOWER",
+          "arg": null,
+          "next": 4,
+          "alt": null
+        },
+        "4": {
+          "op": "EMIT_LOWER",
+          "arg": null,
+          "next": 5,
+          "alt": null
+        },
+        "5": {
+          "op": "MOVE_RIGHT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "6": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      },
+      "trace_input": "aaaaac",
+      "trace": [
+        [
+          0,
+          "SET_LEFT",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          1,
+          "IF_VALID",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          2,
+          "READ",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          0,
+          "a",
+          0,
+          ""
+        ],
+        [
+          4,
+          "EMIT_LOWER",
+          0,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          0,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          1,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          2,
+          "READ",
+          1,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          1,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          4,
+          "EMIT_LOWER",
+          1,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          1,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          2,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          2,
+          "READ",
+          2,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          2,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          4,
+          "EMIT_LOWER",
+          2,
+          "a",
+          0,
+          "aaaaa"
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          2,
+          "a",
+          0,
+          "aaaaaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          3,
+          "a",
+          0,
+          "aaaaaa"
+        ],
+        [
+          2,
+          "READ",
+          3,
+          "a",
+          0,
+          "aaaaaa"
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          3,
+          "a",
+          0,
+          "aaaaaa"
+        ],
+        [
+          4,
+          "EMIT_LOWER",
+          3,
+          "a",
+          0,
+          "aaaaaaa"
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          3,
+          "a",
+          0,
+          "aaaaaaaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          4,
+          "a",
+          0,
+          "aaaaaaaa"
+        ],
+        [
+          2,
+          "READ",
+          4,
+          "a",
+          0,
+          "aaaaaaaa"
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          4,
+          "a",
+          0,
+          "aaaaaaaa"
+        ],
+        [
+          4,
+          "EMIT_LOWER",
+          4,
+          "a",
+          0,
+          "aaaaaaaaa"
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          4,
+          "a",
+          0,
+          "aaaaaaaaaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          5,
+          "a",
+          0,
+          "aaaaaaaaaa"
+        ],
+        [
+          2,
+          "READ",
+          5,
+          "a",
+          0,
+          "aaaaaaaaaa"
+        ],
+        [
+          3,
+          "EMIT_LOWER",
+          5,
+          "c",
+          0,
+          "aaaaaaaaaa"
+        ],
+        [
+          4,
+          "EMIT_LOWER",
+          5,
+          "c",
+          0,
+          "aaaaaaaaaac"
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          5,
+          "c",
+          0,
+          "aaaaaaaaaacc"
+        ],
+        [
+          1,
+          "IF_VALID",
+          6,
+          "c",
+          0,
+          "aaaaaaaaaacc"
+        ],
+        [
+          6,
+          "HALT",
+          6,
+          "c",
+          0,
+          "aaaaaaaaaacc"
+        ]
+      ]
+    },
+    "prev_b_cap_second": {
+      "program": "scan[forward;('EMIT_REG', 'EMIT_UPPER');('PREV', 'b');filter=None]",
+      "nodes": {
+        "0": {
+          "op": "SET_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 2,
+          "alt": 8
+        },
+        "2": {
+          "op": "READ",
+          "arg": null,
+          "next": 6,
+          "alt": null
+        },
+        "3": {
+          "op": "IF_PREV_EQ",
+          "arg": "b",
+          "next": 4,
+          "alt": 5
+        },
+        "4": {
+          "op": "EMIT_UPPER",
+          "arg": null,
+          "next": 7,
+          "alt": null
+        },
+        "5": {
+          "op": "EMIT_REG",
+          "arg": null,
+          "next": 7,
+          "alt": null
+        },
+        "6": {
+          "op": "EMIT_REG",
+          "arg": null,
+          "next": 3,
+          "alt": null
+        },
+        "7": {
+          "op": "MOVE_RIGHT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "8": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      },
+      "trace_input": "aaaaac",
+      "trace": [
+        [
+          0,
+          "SET_LEFT",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          1,
+          "IF_VALID",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          2,
+          "READ",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          6,
+          "EMIT_REG",
+          0,
+          "a",
+          0,
+          ""
+        ],
+        [
+          3,
+          "IF_PREV_EQ",
+          0,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          5,
+          "EMIT_REG",
+          0,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          7,
+          "MOVE_RIGHT",
+          0,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          1,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          2,
+          "READ",
+          1,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          6,
+          "EMIT_REG",
+          1,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          3,
+          "IF_PREV_EQ",
+          1,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          5,
+          "EMIT_REG",
+          1,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          7,
+          "MOVE_RIGHT",
+          1,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          2,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          2,
+          "READ",
+          2,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          6,
+          "EMIT_REG",
+          2,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          3,
+          "IF_PREV_EQ",
+          2,
+          "a",
+          0,
+          "aaaaa"
+        ],
+        [
+          5,
+          "EMIT_REG",
+          2,
+          "a",
+          0,
+          "aaaaa"
+        ],
+        [
+          7,
+          "MOVE_RIGHT",
+          2,
+          "a",
+          0,
+          "aaaaaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          3,
+          "a",
+          0,
+          "aaaaaa"
+        ],
+        [
+          2,
+          "READ",
+          3,
+          "a",
+          0,
+          "aaaaaa"
+        ],
+        [
+          6,
+          "EMIT_REG",
+          3,
+          "a",
+          0,
+          "aaaaaa"
+        ],
+        [
+          3,
+          "IF_PREV_EQ",
+          3,
+          "a",
+          0,
+          "aaaaaaa"
+        ],
+        [
+          5,
+          "EMIT_REG",
+          3,
+          "a",
+          0,
+          "aaaaaaa"
+        ],
+        [
+          7,
+          "MOVE_RIGHT",
+          3,
+          "a",
+          0,
+          "aaaaaaaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          4,
+          "a",
+          0,
+          "aaaaaaaa"
+        ],
+        [
+          2,
+          "READ",
+          4,
+          "a",
+          0,
+          "aaaaaaaa"
+        ],
+        [
+          6,
+          "EMIT_REG",
+          4,
+          "a",
+          0,
+          "aaaaaaaa"
+        ],
+        [
+          3,
+          "IF_PREV_EQ",
+          4,
+          "a",
+          0,
+          "aaaaaaaaa"
+        ],
+        [
+          5,
+          "EMIT_REG",
+          4,
+          "a",
+          0,
+          "aaaaaaaaa"
+        ],
+        [
+          7,
+          "MOVE_RIGHT",
+          4,
+          "a",
+          0,
+          "aaaaaaaaaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          5,
+          "a",
+          0,
+          "aaaaaaaaaa"
+        ],
+        [
+          2,
+          "READ",
+          5,
+          "a",
+          0,
+          "aaaaaaaaaa"
+        ],
+        [
+          6,
+          "EMIT_REG",
+          5,
+          "c",
+          0,
+          "aaaaaaaaaa"
+        ],
+        [
+          3,
+          "IF_PREV_EQ",
+          5,
+          "c",
+          0,
+          "aaaaaaaaaac"
+        ],
+        [
+          5,
+          "EMIT_REG",
+          5,
+          "c",
+          0,
+          "aaaaaaaaaac"
+        ],
+        [
+          7,
+          "MOVE_RIGHT",
+          5,
+          "c",
+          0,
+          "aaaaaaaaaacc"
+        ],
+        [
+          1,
+          "IF_VALID",
+          6,
+          "c",
+          0,
+          "aaaaaaaaaacc"
+        ],
+        [
+          8,
+          "HALT",
+          6,
+          "c",
+          0,
+          "aaaaaaaaaacc"
+        ]
+      ]
+    },
+    "first_c_upper": {
+      "program": "scan[forward;('EMIT_UPPER',);('FIRST', 'c');filter=None]",
+      "nodes": {
+        "0": {
+          "op": "SET_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 2,
+          "alt": 7
+        },
+        "2": {
+          "op": "READ",
+          "arg": null,
+          "next": 3,
+          "alt": null
+        },
+        "3": {
+          "op": "IF_FIRST_EQ",
+          "arg": "c",
+          "next": 4,
+          "alt": 5
+        },
+        "4": {
+          "op": "EMIT_UPPER",
+          "arg": null,
+          "next": 6,
+          "alt": null
+        },
+        "5": {
+          "op": "EMIT_REG",
+          "arg": null,
+          "next": 6,
+          "alt": null
+        },
+        "6": {
+          "op": "MOVE_RIGHT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "7": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      },
+      "trace_input": "aaaaac",
+      "trace": [
+        [
+          0,
+          "SET_LEFT",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          1,
+          "IF_VALID",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          2,
+          "READ",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          3,
+          "IF_FIRST_EQ",
+          0,
+          "a",
+          0,
+          ""
+        ],
+        [
+          5,
+          "EMIT_REG",
+          0,
+          "a",
+          0,
+          ""
+        ],
+        [
+          6,
+          "MOVE_RIGHT",
+          0,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          1,
+          "IF_VALID",
+          1,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          2,
+          "READ",
+          1,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          3,
+          "IF_FIRST_EQ",
+          1,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          5,
+          "EMIT_REG",
+          1,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          6,
+          "MOVE_RIGHT",
+          1,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          2,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          2,
+          "READ",
+          2,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          3,
+          "IF_FIRST_EQ",
+          2,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          5,
+          "EMIT_REG",
+          2,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          6,
+          "MOVE_RIGHT",
+          2,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          3,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          2,
+          "READ",
+          3,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          3,
+          "IF_FIRST_EQ",
+          3,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          5,
+          "EMIT_REG",
+          3,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          6,
+          "MOVE_RIGHT",
+          3,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          4,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          2,
+          "READ",
+          4,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          3,
+          "IF_FIRST_EQ",
+          4,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          5,
+          "EMIT_REG",
+          4,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          6,
+          "MOVE_RIGHT",
+          4,
+          "a",
+          0,
+          "aaaaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          5,
+          "a",
+          0,
+          "aaaaa"
+        ],
+        [
+          2,
+          "READ",
+          5,
+          "a",
+          0,
+          "aaaaa"
+        ],
+        [
+          3,
+          "IF_FIRST_EQ",
+          5,
+          "c",
+          0,
+          "aaaaa"
+        ],
+        [
+          5,
+          "EMIT_REG",
+          5,
+          "c",
+          0,
+          "aaaaa"
+        ],
+        [
+          6,
+          "MOVE_RIGHT",
+          5,
+          "c",
+          0,
+          "aaaaac"
+        ],
+        [
+          1,
+          "IF_VALID",
+          6,
+          "c",
+          0,
+          "aaaaac"
+        ],
+        [
+          7,
+          "HALT",
+          6,
+          "c",
+          0,
+          "aaaaac"
+        ]
+      ]
+    },
+    "count_a": {
+      "program": "count[a]",
+      "nodes": {
+        "0": {
+          "op": "SET_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "SET_COUNT_ZERO",
+          "arg": null,
+          "next": 2,
+          "alt": null
+        },
+        "2": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 3,
+          "alt": 6
+        },
+        "3": {
+          "op": "IF_CHAR_EQ",
+          "arg": "a",
+          "next": 4,
+          "alt": 5
+        },
+        "4": {
+          "op": "INC_COUNT",
+          "arg": null,
+          "next": 5,
+          "alt": null
+        },
+        "5": {
+          "op": "MOVE_RIGHT",
+          "arg": null,
+          "next": 2,
+          "alt": null
+        },
+        "6": {
+          "op": "EMIT_COUNT",
+          "arg": null,
+          "next": 7,
+          "alt": null
+        },
+        "7": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      },
+      "trace_input": "aaaaac",
+      "trace": [
+        [
+          0,
+          "SET_LEFT",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          1,
+          "SET_COUNT_ZERO",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          2,
+          "IF_VALID",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          3,
+          "IF_CHAR_EQ",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          4,
+          "INC_COUNT",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          0,
+          "",
+          1,
+          ""
+        ],
+        [
+          2,
+          "IF_VALID",
+          1,
+          "",
+          1,
+          ""
+        ],
+        [
+          3,
+          "IF_CHAR_EQ",
+          1,
+          "",
+          1,
+          ""
+        ],
+        [
+          4,
+          "INC_COUNT",
+          1,
+          "",
+          1,
+          ""
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          1,
+          "",
+          2,
+          ""
+        ],
+        [
+          2,
+          "IF_VALID",
+          2,
+          "",
+          2,
+          ""
+        ],
+        [
+          3,
+          "IF_CHAR_EQ",
+          2,
+          "",
+          2,
+          ""
+        ],
+        [
+          4,
+          "INC_COUNT",
+          2,
+          "",
+          2,
+          ""
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          2,
+          "",
+          3,
+          ""
+        ],
+        [
+          2,
+          "IF_VALID",
+          3,
+          "",
+          3,
+          ""
+        ],
+        [
+          3,
+          "IF_CHAR_EQ",
+          3,
+          "",
+          3,
+          ""
+        ],
+        [
+          4,
+          "INC_COUNT",
+          3,
+          "",
+          3,
+          ""
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          3,
+          "",
+          4,
+          ""
+        ],
+        [
+          2,
+          "IF_VALID",
+          4,
+          "",
+          4,
+          ""
+        ],
+        [
+          3,
+          "IF_CHAR_EQ",
+          4,
+          "",
+          4,
+          ""
+        ],
+        [
+          4,
+          "INC_COUNT",
+          4,
+          "",
+          4,
+          ""
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          4,
+          "",
+          5,
+          ""
+        ],
+        [
+          2,
+          "IF_VALID",
+          5,
+          "",
+          5,
+          ""
+        ],
+        [
+          3,
+          "IF_CHAR_EQ",
+          5,
+          "",
+          5,
+          ""
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          5,
+          "",
+          5,
+          ""
+        ],
+        [
+          2,
+          "IF_VALID",
+          6,
+          "",
+          5,
+          ""
+        ],
+        [
+          6,
+          "EMIT_COUNT",
+          6,
+          "",
+          5,
+          ""
+        ],
+        [
+          7,
+          "HALT",
+          6,
+          "",
+          5,
+          "5"
+        ]
+      ]
+    },
+    "count_b": {
+      "program": "count[b]",
+      "nodes": {
+        "0": {
+          "op": "SET_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "SET_COUNT_ZERO",
+          "arg": null,
+          "next": 2,
+          "alt": null
+        },
+        "2": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 3,
+          "alt": 6
+        },
+        "3": {
+          "op": "IF_CHAR_EQ",
+          "arg": "b",
+          "next": 4,
+          "alt": 5
+        },
+        "4": {
+          "op": "INC_COUNT",
+          "arg": null,
+          "next": 5,
+          "alt": null
+        },
+        "5": {
+          "op": "MOVE_RIGHT",
+          "arg": null,
+          "next": 2,
+          "alt": null
+        },
+        "6": {
+          "op": "EMIT_COUNT",
+          "arg": null,
+          "next": 7,
+          "alt": null
+        },
+        "7": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      },
+      "trace_input": "aaaaac",
+      "trace": [
+        [
+          0,
+          "SET_LEFT",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          1,
+          "SET_COUNT_ZERO",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          2,
+          "IF_VALID",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          3,
+          "IF_CHAR_EQ",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          2,
+          "IF_VALID",
+          1,
+          "",
+          0,
+          ""
+        ],
+        [
+          3,
+          "IF_CHAR_EQ",
+          1,
+          "",
+          0,
+          ""
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          1,
+          "",
+          0,
+          ""
+        ],
+        [
+          2,
+          "IF_VALID",
+          2,
+          "",
+          0,
+          ""
+        ],
+        [
+          3,
+          "IF_CHAR_EQ",
+          2,
+          "",
+          0,
+          ""
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          2,
+          "",
+          0,
+          ""
+        ],
+        [
+          2,
+          "IF_VALID",
+          3,
+          "",
+          0,
+          ""
+        ],
+        [
+          3,
+          "IF_CHAR_EQ",
+          3,
+          "",
+          0,
+          ""
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          3,
+          "",
+          0,
+          ""
+        ],
+        [
+          2,
+          "IF_VALID",
+          4,
+          "",
+          0,
+          ""
+        ],
+        [
+          3,
+          "IF_CHAR_EQ",
+          4,
+          "",
+          0,
+          ""
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          4,
+          "",
+          0,
+          ""
+        ],
+        [
+          2,
+          "IF_VALID",
+          5,
+          "",
+          0,
+          ""
+        ],
+        [
+          3,
+          "IF_CHAR_EQ",
+          5,
+          "",
+          0,
+          ""
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          5,
+          "",
+          0,
+          ""
+        ],
+        [
+          2,
+          "IF_VALID",
+          6,
+          "",
+          0,
+          ""
+        ],
+        [
+          6,
+          "EMIT_COUNT",
+          6,
+          "",
+          0,
+          ""
+        ],
+        [
+          7,
+          "HALT",
+          6,
+          "",
+          0,
+          "0"
+        ]
+      ]
+    },
+    "copy_then_reverse": {
+      "program": "stack[copy_and_reverse]",
+      "nodes": {
+        "0": {
+          "op": "SET_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 2,
+          "alt": 6
+        },
+        "2": {
+          "op": "READ",
+          "arg": null,
+          "next": 3,
+          "alt": null
+        },
+        "3": {
+          "op": "EMIT_REG",
+          "arg": null,
+          "next": 4,
+          "alt": null
+        },
+        "4": {
+          "op": "PUSH_REG",
+          "arg": null,
+          "next": 5,
+          "alt": null
+        },
+        "5": {
+          "op": "MOVE_RIGHT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "6": {
+          "op": "IF_STACK",
+          "arg": null,
+          "next": 7,
+          "alt": 9
+        },
+        "7": {
+          "op": "POP_REG",
+          "arg": null,
+          "next": 8,
+          "alt": null
+        },
+        "8": {
+          "op": "EMIT_REG",
+          "arg": null,
+          "next": 6,
+          "alt": null
+        },
+        "9": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      },
+      "trace_input": "aaaaac",
+      "trace": [
+        [
+          0,
+          "SET_LEFT",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          1,
+          "IF_VALID",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          2,
+          "READ",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          3,
+          "EMIT_REG",
+          0,
+          "a",
+          0,
+          ""
+        ],
+        [
+          4,
+          "PUSH_REG",
+          0,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          0,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          1,
+          "IF_VALID",
+          1,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          2,
+          "READ",
+          1,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          3,
+          "EMIT_REG",
+          1,
+          "a",
+          0,
+          "a"
+        ],
+        [
+          4,
+          "PUSH_REG",
+          1,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          1,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          2,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          2,
+          "READ",
+          2,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          3,
+          "EMIT_REG",
+          2,
+          "a",
+          0,
+          "aa"
+        ],
+        [
+          4,
+          "PUSH_REG",
+          2,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          2,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          3,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          2,
+          "READ",
+          3,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          3,
+          "EMIT_REG",
+          3,
+          "a",
+          0,
+          "aaa"
+        ],
+        [
+          4,
+          "PUSH_REG",
+          3,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          3,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          4,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          2,
+          "READ",
+          4,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          3,
+          "EMIT_REG",
+          4,
+          "a",
+          0,
+          "aaaa"
+        ],
+        [
+          4,
+          "PUSH_REG",
+          4,
+          "a",
+          0,
+          "aaaaa"
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          4,
+          "a",
+          0,
+          "aaaaa"
+        ],
+        [
+          1,
+          "IF_VALID",
+          5,
+          "a",
+          0,
+          "aaaaa"
+        ],
+        [
+          2,
+          "READ",
+          5,
+          "a",
+          0,
+          "aaaaa"
+        ],
+        [
+          3,
+          "EMIT_REG",
+          5,
+          "c",
+          0,
+          "aaaaa"
+        ],
+        [
+          4,
+          "PUSH_REG",
+          5,
+          "c",
+          0,
+          "aaaaac"
+        ],
+        [
+          5,
+          "MOVE_RIGHT",
+          5,
+          "c",
+          0,
+          "aaaaac"
+        ],
+        [
+          1,
+          "IF_VALID",
+          6,
+          "c",
+          0,
+          "aaaaac"
+        ],
+        [
+          6,
+          "IF_STACK",
+          6,
+          "c",
+          0,
+          "aaaaac"
+        ],
+        [
+          7,
+          "POP_REG",
+          6,
+          "c",
+          0,
+          "aaaaac"
+        ],
+        [
+          8,
+          "EMIT_REG",
+          6,
+          "c",
+          0,
+          "aaaaac"
+        ],
+        [
+          6,
+          "IF_STACK",
+          6,
+          "c",
+          0,
+          "aaaaacc"
+        ],
+        [
+          7,
+          "POP_REG",
+          6,
+          "c",
+          0,
+          "aaaaacc"
+        ],
+        [
+          8,
+          "EMIT_REG",
+          6,
+          "a",
+          0,
+          "aaaaacc"
+        ],
+        [
+          6,
+          "IF_STACK",
+          6,
+          "a",
+          0,
+          "aaaaacca"
+        ],
+        [
+          7,
+          "POP_REG",
+          6,
+          "a",
+          0,
+          "aaaaacca"
+        ],
+        [
+          8,
+          "EMIT_REG",
+          6,
+          "a",
+          0,
+          "aaaaacca"
+        ],
+        [
+          6,
+          "IF_STACK",
+          6,
+          "a",
+          0,
+          "aaaaaccaa"
+        ],
+        [
+          7,
+          "POP_REG",
+          6,
+          "a",
+          0,
+          "aaaaaccaa"
+        ],
+        [
+          8,
+          "EMIT_REG",
+          6,
+          "a",
+          0,
+          "aaaaaccaa"
+        ],
+        [
+          6,
+          "IF_STACK",
+          6,
+          "a",
+          0,
+          "aaaaaccaaa"
+        ]
+      ]
+    },
+    "run_length_encode": {
+      "program": "rle[character_count]",
+      "nodes": {
+        "0": {
+          "op": "SET_LEFT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "1": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 2,
+          "alt": 11
+        },
+        "2": {
+          "op": "READ",
+          "arg": null,
+          "next": 3,
+          "alt": null
+        },
+        "3": {
+          "op": "SET_COUNT_ONE",
+          "arg": null,
+          "next": 4,
+          "alt": null
+        },
+        "4": {
+          "op": "MOVE_RIGHT",
+          "arg": null,
+          "next": 5,
+          "alt": null
+        },
+        "5": {
+          "op": "IF_VALID",
+          "arg": null,
+          "next": 6,
+          "alt": 8
+        },
+        "6": {
+          "op": "IF_REG_EQ_CHAR",
+          "arg": null,
+          "next": 7,
+          "alt": 8
+        },
+        "7": {
+          "op": "INC_COUNT",
+          "arg": null,
+          "next": 4,
+          "alt": null
+        },
+        "8": {
+          "op": "EMIT_REG",
+          "arg": null,
+          "next": 9,
+          "alt": null
+        },
+        "9": {
+          "op": "EMIT_COUNT",
+          "arg": null,
+          "next": 1,
+          "alt": null
+        },
+        "11": {
+          "op": "HALT",
+          "arg": null,
+          "next": null,
+          "alt": null
+        }
+      },
+      "trace_input": "aaaaac",
+      "trace": [
+        [
+          0,
+          "SET_LEFT",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          1,
+          "IF_VALID",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          2,
+          "READ",
+          0,
+          "",
+          0,
+          ""
+        ],
+        [
+          3,
+          "SET_COUNT_ONE",
+          0,
+          "a",
+          0,
+          ""
+        ],
+        [
+          4,
+          "MOVE_RIGHT",
+          0,
+          "a",
+          1,
+          ""
+        ],
+        [
+          5,
+          "IF_VALID",
+          1,
+          "a",
+          1,
+          ""
+        ],
+        [
+          6,
+          "IF_REG_EQ_CHAR",
+          1,
+          "a",
+          1,
+          ""
+        ],
+        [
+          7,
+          "INC_COUNT",
+          1,
+          "a",
+          1,
+          ""
+        ],
+        [
+          4,
+          "MOVE_RIGHT",
+          1,
+          "a",
+          2,
+          ""
+        ],
+        [
+          5,
+          "IF_VALID",
+          2,
+          "a",
+          2,
+          ""
+        ],
+        [
+          6,
+          "IF_REG_EQ_CHAR",
+          2,
+          "a",
+          2,
+          ""
+        ],
+        [
+          7,
+          "INC_COUNT",
+          2,
+          "a",
+          2,
+          ""
+        ],
+        [
+          4,
+          "MOVE_RIGHT",
+          2,
+          "a",
+          3,
+          ""
+        ],
+        [
+          5,
+          "IF_VALID",
+          3,
+          "a",
+          3,
+          ""
+        ],
+        [
+          6,
+          "IF_REG_EQ_CHAR",
+          3,
+          "a",
+          3,
+          ""
+        ],
+        [
+          7,
+          "INC_COUNT",
+          3,
+          "a",
+          3,
+          ""
+        ],
+        [
+          4,
+          "MOVE_RIGHT",
+          3,
+          "a",
+          4,
+          ""
+        ],
+        [
+          5,
+          "IF_VALID",
+          4,
+          "a",
+          4,
+          ""
+        ],
+        [
+          6,
+          "IF_REG_EQ_CHAR",
+          4,
+          "a",
+          4,
+          ""
+        ],
+        [
+          7,
+          "INC_COUNT",
+          4,
+          "a",
+          4,
+          ""
+        ],
+        [
+          4,
+          "MOVE_RIGHT",
+          4,
+          "a",
+          5,
+          ""
+        ],
+        [
+          5,
+          "IF_VALID",
+          5,
+          "a",
+          5,
+          ""
+        ],
+        [
+          6,
+          "IF_REG_EQ_CHAR",
+          5,
+          "a",
+          5,
+          ""
+        ],
+        [
+          8,
+          "EMIT_REG",
+          5,
+          "a",
+          5,
+          ""
+        ],
+        [
+          9,
+          "EMIT_COUNT",
+          5,
+          "a",
+          5,
+          "a"
+        ],
+        [
+          1,
+          "IF_VALID",
+          5,
+          "a",
+          5,
+          "a5"
+        ],
+        [
+          2,
+          "READ",
+          5,
+          "a",
+          5,
+          "a5"
+        ],
+        [
+          3,
+          "SET_COUNT_ONE",
+          5,
+          "c",
+          5,
+          "a5"
+        ],
+        [
+          4,
+          "MOVE_RIGHT",
+          5,
+          "c",
+          1,
+          "a5"
+        ],
+        [
+          5,
+          "IF_VALID",
+          6,
+          "c",
+          1,
+          "a5"
+        ],
+        [
+          8,
+          "EMIT_REG",
+          6,
+          "c",
+          1,
+          "a5"
+        ],
+        [
+          9,
+          "EMIT_COUNT",
+          6,
+          "c",
+          1,
+          "a5c"
+        ],
+        [
+          1,
+          "IF_VALID",
+          6,
+          "c",
+          1,
+          "a5c1"
+        ],
+        [
+          11,
+          "HALT",
+          6,
+          "c",
+          1,
+          "a5c1"
+        ]
+      ]
+    }
+  }
+}

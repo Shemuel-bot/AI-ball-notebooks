@@ -1,0 +1,44 @@
+{
+  "architecture": "stateful Ball Trap hybrid: hash-bucket embeddings plus a recurrent hidden state",
+  "generation": "free word-token sampling; no phrase or n-gram constraint",
+  "corpus": "2,400 cat/dog songs: 1,200 original base songs plus 1,200 expanded, varied lyric songs",
+  "train_songs": 1920,
+  "validation_songs": 240,
+  "test_songs": 240,
+  "context_tokens": 11,
+  "hash_radius": 10,
+  "direction_range": 1,
+  "hash_buckets": 512,
+  "hidden_size": 64,
+  "vocabulary_size": 583,
+  "epochs": 4,
+  "test_next_word_accuracy": 0.9006111423982646,
+  "test_loss": 0.2399656553829508,
+  "training_seconds": 378.718717273,
+  "epoch_log": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6715540779474536,
+      "validation_next_word_accuracy": 0.8977234823215477,
+      "validation_loss": 0.2590962292209615
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.24744236867298489,
+      "validation_next_word_accuracy": 0.8967228152101401,
+      "validation_loss": 0.2523602436720548
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.24179251632956927,
+      "validation_next_word_accuracy": 0.8957638425617078,
+      "validation_loss": 0.2484062762880077
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.2392962527718404,
+      "validation_next_word_accuracy": 0.8965768845897265,
+      "validation_loss": 0.2488244602803966
+    }
+  ]
+}

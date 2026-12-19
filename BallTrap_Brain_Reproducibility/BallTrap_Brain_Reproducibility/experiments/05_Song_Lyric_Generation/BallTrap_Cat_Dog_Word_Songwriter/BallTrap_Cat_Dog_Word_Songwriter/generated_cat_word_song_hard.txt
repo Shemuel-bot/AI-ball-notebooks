@@ -1,0 +1,15 @@
+[animal: cat]
+[theme: small cats]
+[style: folk]
+[title: Small Paws at Dawn]
+[verse]
+You chase a patch of moonlight slowly across the kitchen,
+Then pause to hear the old house settle in the night.
+Your purr becomes a small song under all the ticking clocks,
+And every shadow softens in the silver light.
+[chorus]
+Run, little shadow, chase the ribbon round the room,
+Rest, little heartbeat, let the afternoon be kind.
+A purring cat can make a wide and ordinary house
+Feel like the safest place a wandering heart can find.
+[end]

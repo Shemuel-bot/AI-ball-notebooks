@@ -1,0 +1,26 @@
+{
+  "stories": 100000,
+  "training_targets": 20706000,
+  "training_correct": 18516738,
+  "previous_additional_emitters": 13351292,
+  "minimum_additional_emitters": 9880697,
+  "frozen_root_emitters": 2048,
+  "heldout_targets": 15332,
+  "heldout_correct": 4490,
+  "setup_seconds": 9.904172508000556,
+  "fit_seconds": 20.24730683999951,
+  "checkpoint_bytes": 41089591,
+  "optional_emitters_by_depth": {
+    "2": 92662,
+    "3": 574080,
+    "4": 165905,
+    "5": 228123,
+    "6": 303413,
+    "8": 851331,
+    "10": 1271759,
+    "15": 4025266,
+    "20": 2070119,
+    "25": 282723,
+    "30": 15316
+  }
+}

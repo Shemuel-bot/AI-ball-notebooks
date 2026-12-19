@@ -1,0 +1,41 @@
+{
+  "task": "solve synthetic one-variable linear equations",
+  "templates": [
+    "a*x+b=c",
+    "b+a*x=c",
+    "a*x-d=c",
+    "d-a*x=c"
+  ],
+  "train_coefficients": "nonzero integers with |a| <= 4",
+  "ood_coefficients": [
+    -6,
+    -5,
+    5,
+    6
+  ],
+  "solution_range": [
+    -12,
+    12
+  ],
+  "deflectors": 1024,
+  "radius": 6,
+  "prompt_tokens": 7,
+  "answer_classes": 25,
+  "vocab_size": 215,
+  "train_n": 12000,
+  "validation_n": 2000,
+  "iid_test_n": 2000,
+  "ood_test_n": 2000,
+  "branches": [
+    1,
+    2,
+    3
+  ],
+  "seeds": [
+    66,
+    123,
+    456
+  ],
+  "gain_steps": 1000,
+  "direction_schedule": "100 warmup + 200 hard steps; then frozen"
+}

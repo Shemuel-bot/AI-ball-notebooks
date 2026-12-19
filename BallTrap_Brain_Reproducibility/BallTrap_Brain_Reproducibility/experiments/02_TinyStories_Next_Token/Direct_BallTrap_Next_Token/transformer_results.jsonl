@@ -1,0 +1,16 @@
+{"stage": "transformer_start", "parameters": 325152, "threads": 6, "layers": 2, "width": 96, "heads": 4, "steps_per_epoch": 871, "train_targets_per_epoch": 1067129}
+{"stage": "transformer_progress", "epoch": 1, "step": 200, "elapsed_seconds": 5, "mean_loss": 4.178692045211792}
+{"stage": "transformer_progress", "epoch": 1, "step": 400, "elapsed_seconds": 10, "mean_loss": 3.735758984684944}
+{"stage": "transformer_progress", "epoch": 1, "step": 600, "elapsed_seconds": 15, "mean_loss": 3.5007891607284547}
+{"stage": "transformer_progress", "epoch": 1, "step": 800, "elapsed_seconds": 22, "mean_loss": 3.3520267182588577}
+{"stage": "transformer_result", "epoch": 1, "train_seconds": 23.50351552699999, "scoring_seconds": 3.5355103230000395, "heldout_correct": 4539, "train_sample_correct": 7851, "mean_loss": 3.310814827920101}
+{"stage": "transformer_progress", "epoch": 2, "step": 200, "elapsed_seconds": 5, "mean_loss": 2.773155753612518}
+{"stage": "transformer_progress", "epoch": 2, "step": 400, "elapsed_seconds": 11, "mean_loss": 2.754707526564598}
+{"stage": "transformer_progress", "epoch": 2, "step": 600, "elapsed_seconds": 16, "mean_loss": 2.736089690128962}
+{"stage": "transformer_progress", "epoch": 2, "step": 800, "elapsed_seconds": 21, "mean_loss": 2.719024041891098}
+{"stage": "transformer_result", "epoch": 2, "train_seconds": 46.793738168999994, "scoring_seconds": 1.3764945579999903, "heldout_correct": 4987, "train_sample_correct": null, "mean_loss": 2.7115119152309974}
+{"stage": "transformer_progress", "epoch": 3, "step": 200, "elapsed_seconds": 6, "mean_loss": 2.5852725100517273}
+{"stage": "transformer_progress", "epoch": 3, "step": 400, "elapsed_seconds": 11, "mean_loss": 2.5777834475040438}
+{"stage": "transformer_progress", "epoch": 3, "step": 600, "elapsed_seconds": 17, "mean_loss": 2.573201153278351}
+{"stage": "transformer_progress", "epoch": 3, "step": 800, "elapsed_seconds": 23, "mean_loss": 2.568046399652958}
+{"stage": "transformer_result", "epoch": 3, "train_seconds": 71.39694909699995, "scoring_seconds": 3.8240636439999207, "heldout_correct": 5161, "train_sample_correct": 9054, "mean_loss": 2.5662624753849106}

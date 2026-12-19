@@ -1,0 +1,3 @@
+{"epoch": 1, "training_seconds": 8.96411315399996, "threads": 6, "parameters": 212144, "train_sample_correct": 8178, "train_sample_targets": 25000, "validation_correct": 4398, "validation_targets": 15332}
+{"epoch": 2, "training_seconds": 26.304202852999993, "threads": 6, "parameters": 212144, "train_sample_correct": 8550, "train_sample_targets": 25000, "validation_correct": 4531, "validation_targets": 15332}
+{"epoch": 3, "training_seconds": 40.53122806499994, "threads": 6, "parameters": 212144, "train_sample_correct": 8700, "train_sample_targets": 25000, "validation_correct": 4606, "validation_targets": 15332}

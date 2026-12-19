@@ -1,0 +1,70 @@
+{
+  "digits": {
+    "test_identical_to_train": 0,
+    "reference_recognizer_accuracy": 0.9277566539923955,
+    "results": {
+      "single_pass": {
+        "n": 600,
+        "recognized": 157,
+        "avg_best_iou": 0.4324811074137688,
+        "distinct": 600,
+        "exact_training_copies": 0
+      },
+      "prior": {
+        "n": 600,
+        "recognized": 550,
+        "avg_best_iou": 0.7174344144264857,
+        "distinct": 600,
+        "exact_training_copies": 0
+      },
+      "hard": {
+        "n": 600,
+        "recognized": 92,
+        "avg_best_iou": 0.306415067538619,
+        "distinct": 587,
+        "exact_training_copies": 0
+      },
+      "posterior": {
+        "n": 600,
+        "recognized": 336,
+        "avg_best_iou": 0.5702838893731436,
+        "distinct": 600,
+        "exact_training_copies": 0
+      }
+    }
+  },
+  "dogs": {
+    "test_identical_to_train": 0,
+    "reference_recognizer_accuracy": null,
+    "results": {
+      "single_pass": {
+        "n": 240,
+        "recognized": null,
+        "avg_best_iou": 0.2317657050366203,
+        "distinct": 240,
+        "exact_training_copies": 0
+      },
+      "prior": {
+        "n": 240,
+        "recognized": null,
+        "avg_best_iou": 0.2298611642792821,
+        "distinct": 240,
+        "exact_training_copies": 0
+      },
+      "hard": {
+        "n": 240,
+        "recognized": null,
+        "avg_best_iou": 0.18717252832526962,
+        "distinct": 240,
+        "exact_training_copies": 0
+      },
+      "posterior": {
+        "n": 240,
+        "recognized": null,
+        "avg_best_iou": 0.21108266754696767,
+        "distinct": 240,
+        "exact_training_copies": 0
+      }
+    }
+  }
+}

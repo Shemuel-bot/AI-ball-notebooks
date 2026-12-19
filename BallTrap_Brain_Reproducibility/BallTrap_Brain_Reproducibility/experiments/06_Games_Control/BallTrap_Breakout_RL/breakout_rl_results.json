@@ -1,0 +1,135 @@
+{
+  "training": "A2C policy-gradient updates through cubic-spline soft hash routing",
+  "reward": "+1 brick, +20 win, -5 lost life, -0.002/frame, plus 0.2 scaled potential difference",
+  "demonstration_states": 81600,
+  "rl_iterations": 15,
+  "demonstration_validation_states": 14400,
+  "test_seeds": 100,
+  "teacher_mean_bricks": 15.0,
+  "random_mean_bricks": 4.38,
+  "final_relaxed_mean_bricks": 6.95,
+  "final_relaxed_win_rate": 0.0,
+  "compiled_mean_bricks": 6.38,
+  "iterations": [
+    {
+      "iteration": 1,
+      "rollout_states": 3294,
+      "mean_return": -1.5137150797443955,
+      "test_mean_bricks": 5.94,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 2,
+      "rollout_states": 4406,
+      "mean_return": -1.24227035170973,
+      "test_mean_bricks": 5.73,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 3,
+      "rollout_states": 3956,
+      "mean_return": -1.3847716039709272,
+      "test_mean_bricks": 6.11,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 4,
+      "rollout_states": 4036,
+      "mean_return": -1.4131423331550108,
+      "test_mean_bricks": 6.26,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 5,
+      "rollout_states": 3374,
+      "mean_return": -1.6443641675580611,
+      "test_mean_bricks": 6.5,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 6,
+      "rollout_states": 3948,
+      "mean_return": -1.475823067369978,
+      "test_mean_bricks": 6.57,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 7,
+      "rollout_states": 4236,
+      "mean_return": -1.464768107973703,
+      "test_mean_bricks": 6.64,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 8,
+      "rollout_states": 4012,
+      "mean_return": -1.5336502327432129,
+      "test_mean_bricks": 6.53,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 9,
+      "rollout_states": 4974,
+      "mean_return": -1.3704406107504825,
+      "test_mean_bricks": 6.83,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 10,
+      "rollout_states": 4804,
+      "mean_return": -1.43743718459884,
+      "test_mean_bricks": 6.68,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 11,
+      "rollout_states": 5884,
+      "mean_return": -1.2702965613140556,
+      "test_mean_bricks": 6.82,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 12,
+      "rollout_states": 5252,
+      "mean_return": -1.404692185612158,
+      "test_mean_bricks": 6.87,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 13,
+      "rollout_states": 4800,
+      "mean_return": -1.5209503580524404,
+      "test_mean_bricks": 6.93,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 14,
+      "rollout_states": 5590,
+      "mean_return": -1.3732224544556275,
+      "test_mean_bricks": 6.72,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    },
+    {
+      "iteration": 15,
+      "rollout_states": 4902,
+      "mean_return": -1.5196791354236447,
+      "test_mean_bricks": 6.95,
+      "test_mean_lives": 0.0,
+      "test_win_rate": 0.0
+    }
+  ]
+}

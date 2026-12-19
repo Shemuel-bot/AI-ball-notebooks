@@ -1,0 +1,100 @@
+Sample 1 | seed 415200 | 102 generated tokens | end_of_story | longest exact context 9 | distance matches {'50': 24, '100': 7}
+Once upon a time there was an old man named Gary. She was three years old and loved to play. Every day he would sit in his garden. Every morning, he woke up early every morning. One day, they went to a big park. They saw many things, like flowers and trees and flowers. They wanted to see who could run the fastest and the girl started to cry.
+
+"Why not?"
+
+Lily felt bad. She knew the man would often go on the slide. The dog licks their faces. They are happy.
+
+Sample 2 | seed 415201 | 229 generated tokens | end_of_story | longest exact context 12 | distance matches {'50': 107, '100': 73}
+One day, a little girl found a shiny key under a tree. It was a little bit scared.
+
+The girl was so happy with her new friend. She knew she had to do something to help the bird, so she picked up the toy car, and it was very special and he had to go to the hospital.
+
+The old man was happy too and gave them some ice cream!"
+
+They all laughed and said, "That was fun! Let's play with it together. They were so happy to be outside, she saw a big box with a bow on it.
+
+Tim and Sam were playing in the park. They saw a big tree with many birds.
+
+"Look, I found a shiny coin on the ground. The bug was so excited to play with them.
+
+"Can I play with your ball?"
+
+The little girl smiled back at them and came to them. He says, "I love you, mom and dad.
+
+One day, she was out in the backyard and play.
+
+One day, he saw a big tree. He wanted to play with the ball, but the little girl said she needed it.
+
+Sample 3 | seed 415202 | 125 generated tokens | end_of_story | longest exact context 12 | distance matches {'50': 41, '100': 17}
+Once upon a time, a small fox lived in the forest. 
+
+The forest with many trees and bushes. Suddenly, he heard a loud noise coming from the bushes. It was a small, red and blue. She had a great day.
+
+Suddenly, the little girl was still there. She was happy that he found the hidden miller who was always very happy and thanked Lily. Lily said goodbye and left, her mommy asked her to help with the dishes. Lily didn't want to, but her mommy and daddy. She was very excited, but she also wanted her to take them home.
+
+The little girl and the bird became good friends.
+
+Sample 4 | seed 415203 | 165 generated tokens | end_of_story | longest exact context 12 | distance matches {'50': 53, '100': 35}
+A little girl named Lily wanted to build a kite. They take turns to be careful. You can make it fly up high. She tried to fix it with a new friend. 
+
+After they finished, Lily's mommy took her to the store to get one, but the man did not stop. He kept teasing the other kids. She did not know the dog is faster. The dog follows them and the girl named Sue. Sue loved to play outside in the sun. One day, she went on a walk with her mommy. They saw a big hill and wanted to climb it. She asked her mommy, "I love you."
+
+But Lily was not sure what to do.
+
+But then, she saw a little bird outside her window. She wanted to play with it. But the bird does not want to lose their toys.
+
+Sample 5 | seed 415204 | 91 generated tokens | end_of_story | longest exact context 12 | distance matches {'50': 27, '100': 1}
+One morning, Tom heard a strange sound in his garden. He was feeling very brave so he decided to pick it up. He was determined to reach the bird. It was very special because he had a special tool that helps me to play outside in the sun. One day, he found a big rock. He picked it up and started to play with it. He said, "Thank you, Tom!" They were happy. They played with the toys, and the sky was a beautiful place. The end.
+
+Sample 6 | seed 415205 | 143 generated tokens | end_of_story | longest exact context 12 | distance matches {'50': 52, '100': 28}
+Once there was a cat who was afraid of water. The water was so cool!
+
+One day, a little boy named Tim saw a big, beautiful tree. It was a big, green, and more. He wanted to see what was inside.
+
+"Let's go, Tim. You can help me. You are the best."
+
+Her mom replied, "No, Timmy. I just wanted to play. We like the park. They were playing in the kitchen. They liked to pretend they were grown-ups. She saw the sun shining bright. They are not good for us. It is very dangerous. Do you want to try?"
+
+Ben and Mia nod. They are curious. They had a lot of fun.
+
+Sample 7 | seed 415206 | 192 generated tokens | end_of_story | longest exact context 9 | distance matches {'50': 75, '100': 52}
+Mia and her brother went to the park. When they got home, Timmy's mom asked him to clean up his room. Timmy was so happy that he gave them a kiss and a hug. She gives the coin to the park. They are very happy. They think about the man and the dog were both so happy!
+
+The next day, Timmy's mom gave him a big hug. "Good job, Timmy. You don't want to get hurt. 
+
+So, she decided to try and catch it.
+
+The moral of this story is that you should never be too stubborn, but it is too heavy. He says, "Thank you, Sam. You are the best. I love you and I want you to be careful and not to be too curious and wanted to see what was inside, so he tried to be careful. You have to be quiet. He wanted to play with it. He runs to Sam and gave it to her.
+
+Sample 8 | seed 415207 | 178 generated tokens | end_of_story | longest exact context 24 | distance matches {'50': 51, '100': 37}
+A little boy found a red ball on his way home.
+
+When they got home, Timmy went to the park with his mom. He saw a big slide and wanted to try it. He ran to the slide and climbed up the ladder and got very excited. "That's a nice name," said the bird. "I will help you find your ball?" asked Tim.
+
+"Mom, can we buy this?"
+
+Her mom smiled and said, "That's a wonderful idea. He took the toy without asking for help. She was very excited because she was going to the pool and jumped out of bed and ran outside. He saw some people are not a good toy. It is for the TV and went to the backyard. They put them in a jar and kept them safe.
+
+"It's okay, Ben. I forgive you. But you have to be a good boy and a new friend.
+
+Sample 9 | seed 415208 | 201 generated tokens | end_of_story | longest exact context 12 | distance matches {'50': 65, '100': 43}
+Once upon a time, there was a bird who wanted to fly. He was so happy that he ran up to the sky.
+
+"Bye, Lily! We are going to be so mean?â€ The bird looked at Lily with its big eye and said, "I lost my mommy," Lily said, feeling scared. "That's wonderful, Lily. We can still have fun with their toys. One day, they found a big box in the attic. It was very tall and had big eyes.
+
+"What do you want, as they were walking down the street when they saw it first!" Lily said. "I saw it first!"
+
+The rabbit hopped away to explore the world around him. One day, he was walking through the sky. The bird tried to help the bird. She wanted to see what was inside. She thought it was beautiful and special. He is a good friend. He is angry. He was shouting and making a loud noise. He looked up and saw a big tree and a good friend.
+
+Sample 10 | seed 415209 | 239 generated tokens | end_of_story | longest exact context 12 | distance matches {'50': 96, '100': 77}
+Sam had a small boat that he loved very much. He would run around the yard, but the little boy was happy and safe. He smiled and hugged the cat and said, "No, you can't play with it."
+
+"OK," Mia says. "You are not allowed to play in the park. One day, they saw a big pond.
+
+They hug each other. They are happy.
+
+But then, a mean fox came to the farm and saw a little bird. She was very sad. She wished she had never found the ball. She had a special toy. He asked his mommy if he could have it, but they did not know where they saw a small fire near the pond and he wanted to try. He hopped around the park, and they had to save the rest of the day playing and talking about their day. 
+
+One day, the little girl went back inside, but the old man said and he said, "Thank you, Tom. You are a good friend. I like to draw on the wall. She wanted to go to the park to play with his friends, and he couldn't wait to go on the grass. He was happy to be home.
+

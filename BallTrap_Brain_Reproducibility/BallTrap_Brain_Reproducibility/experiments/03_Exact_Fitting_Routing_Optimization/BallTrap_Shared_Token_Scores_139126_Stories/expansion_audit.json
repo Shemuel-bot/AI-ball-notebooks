@@ -1,0 +1,16 @@
+{
+  "original_training_stories": 100000,
+  "added_stories": 39126,
+  "expanded_training_stories": 139126,
+  "added_by_source": {
+    "tiny_stories_next_40k.csv": 39126
+  },
+  "earlier_test_stories_excluded": 100,
+  "comparison_stories_excluded": 500,
+  "exclusions_while_scanning": {
+    "reserved_or_duplicate": 100850,
+    "short": 24
+  },
+  "original_corpus_tokens": 20606000,
+  "expanded_corpus_tokens": 28911538
+}

@@ -1,0 +1,28 @@
+{
+  "description": "30-token count model compiled to disk-backed BallTrap deflector paths",
+  "training_stories": 10900,
+  "training_targets": 2270384,
+  "context_limit": 30,
+  "context_entries": 55503840,
+  "start_buckets": 55503841,
+  "deflectors": 191614302,
+  "ball_energy": 129210713,
+  "train_top1_accuracy": 0.9019553520461737,
+  "train_correct": 2047785,
+  "train_total": 2270384,
+  "test_top1_accuracy": 0.32102791547091053,
+  "test_correct": 4922,
+  "test_total": 15332,
+  "diagnostic_test_top1_accuracy": 0.32102791547091053,
+  "predictions_identical_to_diagnostic": true,
+  "diagnostic_perplexity": 17.874634653159518,
+  "notes": [
+    "The diagnostic's probability table chooses each token; each chosen token was compiled into a deflector path.",
+    "Compiled output is top-1 token emission. The diagnostic's probability distribution is not emitted by a single deflector walk.",
+    "The lookup tables and deflectors are stored as NumPy files and loaded with mmap_mode='r' by the included predictor."
+  ],
+  "compiled_wrapper_verified": true,
+  "compiled_wrapper_test_correct": 4922,
+  "compiled_wrapper_test_total": 15332,
+  "compiled_wrapper_test_accuracy": 0.32102791547091053
+}

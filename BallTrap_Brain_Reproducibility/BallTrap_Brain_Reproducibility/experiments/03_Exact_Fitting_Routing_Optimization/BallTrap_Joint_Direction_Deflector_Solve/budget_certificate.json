@@ -1,0 +1,17 @@
+{
+  "direction_assignments": 4096,
+  "at_most_budget_scores": [
+    383,
+    437,
+    465,
+    477,
+    484,
+    487,
+    490,
+    492,
+    494
+  ],
+  "verification_seconds": 0.95992593699998,
+  "target_correct": 494,
+  "certified_minimum_emitters": 8
+}

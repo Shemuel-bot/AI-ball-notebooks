@@ -1,0 +1,31 @@
+# Consolidated DIRECT dependencies for CPython 3.12.
+# The first four pins are taken from six archived requirements.txt files.
+# Other versions are inferred compatible choices, not an original training-environment lock.
+# The full dependency set was not installed or validated together in this session.
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+threadpoolctl==3.6.0
+
+# Data, serialization, tokenization and evaluation
+pandas==2.2.3
+pyarrow==21.0.0
+datasets==4.4.1
+huggingface-hub==0.36.0
+tokenizers==0.22.1
+transformers==4.57.3
+tiktoken==0.12.0
+sentencepiece==0.2.1
+thrift==0.22.0
+rapidfuzz==3.14.3
+tqdm==4.67.1
+
+# Training, optimization, image processing and plotting
+torch==2.9.1
+torchvision==0.24.1
+numba==0.63.1
+ortools==9.14.6206
+chess==1.11.2
+Pillow==13.0.0
+matplotlib==3.10.8
+seaborn==0.13.2

@@ -1,0 +1,198 @@
+{
+  "coverage": [
+    {
+      "kind": "unknown_word",
+      "context": "the fox eats",
+      "rejected": true,
+      "error": "Unknown word in this closed-vocabulary demonstration"
+    },
+    {
+      "kind": "unknown_word",
+      "context": "the fox likes",
+      "rejected": true,
+      "error": "Unknown word in this closed-vocabulary demonstration"
+    },
+    {
+      "kind": "unknown_word",
+      "context": "the fox drinks",
+      "rejected": true,
+      "error": "Unknown word in this closed-vocabulary demonstration"
+    },
+    {
+      "kind": "unknown_word",
+      "context": "the bird eats",
+      "rejected": true,
+      "error": "Unknown word in this closed-vocabulary demonstration"
+    },
+    {
+      "kind": "unknown_word",
+      "context": "the bird likes",
+      "rejected": true,
+      "error": "Unknown word in this closed-vocabulary demonstration"
+    },
+    {
+      "kind": "unknown_word",
+      "context": "the bird drinks",
+      "rejected": true,
+      "error": "Unknown word in this closed-vocabulary demonstration"
+    },
+    {
+      "kind": "unknown_word",
+      "context": "the rabbit eats",
+      "rejected": true,
+      "error": "Unknown word in this closed-vocabulary demonstration"
+    },
+    {
+      "kind": "unknown_word",
+      "context": "the rabbit likes",
+      "rejected": true,
+      "error": "Unknown word in this closed-vocabulary demonstration"
+    },
+    {
+      "kind": "unknown_word",
+      "context": "the rabbit drinks",
+      "rejected": true,
+      "error": "Unknown word in this closed-vocabulary demonstration"
+    },
+    {
+      "kind": "unknown_word",
+      "context": "the horse eats",
+      "rejected": true,
+      "error": "Unknown word in this closed-vocabulary demonstration"
+    },
+    {
+      "kind": "unknown_word",
+      "context": "the horse likes",
+      "rejected": true,
+      "error": "Unknown word in this closed-vocabulary demonstration"
+    },
+    {
+      "kind": "unknown_word",
+      "context": "the horse drinks",
+      "rejected": true,
+      "error": "Unknown word in this closed-vocabulary demonstration"
+    },
+    {
+      "kind": "over_capacity",
+      "context": "today today today today today today today today today today cat eats",
+      "rejected": true,
+      "error": "Context exceeds the declared input capacity"
+    },
+    {
+      "kind": "over_capacity",
+      "context": "today today today today today today today today today today cat likes",
+      "rejected": true,
+      "error": "Context exceeds the declared input capacity"
+    },
+    {
+      "kind": "over_capacity",
+      "context": "today today today today today today today today today today cat drinks",
+      "rejected": true,
+      "error": "Context exceeds the declared input capacity"
+    },
+    {
+      "kind": "over_capacity",
+      "context": "today today today today today today today today today today dog eats",
+      "rejected": true,
+      "error": "Context exceeds the declared input capacity"
+    },
+    {
+      "kind": "over_capacity",
+      "context": "today today today today today today today today today today dog likes",
+      "rejected": true,
+      "error": "Context exceeds the declared input capacity"
+    },
+    {
+      "kind": "over_capacity",
+      "context": "today today today today today today today today today today dog drinks",
+      "rejected": true,
+      "error": "Context exceeds the declared input capacity"
+    },
+    {
+      "kind": "over_capacity",
+      "context": "today today today today today today today today today today boy eats",
+      "rejected": true,
+      "error": "Context exceeds the declared input capacity"
+    },
+    {
+      "kind": "over_capacity",
+      "context": "today today today today today today today today today today boy likes",
+      "rejected": true,
+      "error": "Context exceeds the declared input capacity"
+    },
+    {
+      "kind": "over_capacity",
+      "context": "today today today today today today today today today today boy drinks",
+      "rejected": true,
+      "error": "Context exceeds the declared input capacity"
+    },
+    {
+      "kind": "over_capacity",
+      "context": "today today today today today today today today today today girl eats",
+      "rejected": true,
+      "error": "Context exceeds the declared input capacity"
+    },
+    {
+      "kind": "over_capacity",
+      "context": "today today today today today today today today today today girl likes",
+      "rejected": true,
+      "error": "Context exceeds the declared input capacity"
+    },
+    {
+      "kind": "over_capacity",
+      "context": "today today today today today today today today today today girl drinks",
+      "rejected": true,
+      "error": "Context exceeds the declared input capacity"
+    }
+  ],
+  "word_order": [
+    {
+      "context": "the eats cat",
+      "prediction": ""
+    },
+    {
+      "context": "the likes cat",
+      "prediction": ""
+    },
+    {
+      "context": "the drinks cat",
+      "prediction": ""
+    },
+    {
+      "context": "the eats dog",
+      "prediction": ""
+    },
+    {
+      "context": "the likes dog",
+      "prediction": ""
+    },
+    {
+      "context": "the drinks dog",
+      "prediction": ""
+    },
+    {
+      "context": "the eats boy",
+      "prediction": ""
+    },
+    {
+      "context": "the likes boy",
+      "prediction": ""
+    },
+    {
+      "context": "the drinks boy",
+      "prediction": ""
+    },
+    {
+      "context": "the eats girl",
+      "prediction": ""
+    },
+    {
+      "context": "the likes girl",
+      "prediction": ""
+    },
+    {
+      "context": "the drinks girl",
+      "prediction": ""
+    }
+  ]
+}

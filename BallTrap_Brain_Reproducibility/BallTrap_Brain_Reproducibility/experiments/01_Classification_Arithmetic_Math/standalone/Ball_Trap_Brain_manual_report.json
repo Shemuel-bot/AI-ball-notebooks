@@ -1,0 +1,195 @@
+{
+  "original_notebook": "Ball_Trap_Brain(10).ipynb",
+  "dataset": "short_prompt_responses_20000(2).csv",
+  "train_rows": 20000,
+  "training_correct": 20000,
+  "training_accuracy": 1.0,
+  "full_verification_seconds": 22.65,
+  "failure_examples": [],
+  "n_deflectors": 50825,
+  "n_tokens": 10538,
+  "n_holes": 50134,
+  "n_exact_prompt_tokens": 10080,
+  "n_arithmetic_examples_handled_compositionally": 9920,
+  "arithmetic_domain": {
+    "left_min": 0,
+    "left_max": 99,
+    "right_min": 0,
+    "right_max": 199,
+    "operations": [
+      "+",
+      "times"
+    ]
+  },
+  "challenge": [
+    {
+      "prompt": "Compute 52 + 101",
+      "expected": "153.",
+      "predicted": "153.",
+      "category": "arithmetic",
+      "passed": true
+    },
+    {
+      "prompt": "Calculate 82 times 147",
+      "expected": "12054.",
+      "predicted": "12054.",
+      "category": "arithmetic",
+      "passed": true
+    },
+    {
+      "prompt": "Please solve 97 + 199",
+      "expected": "296.",
+      "predicted": "296.",
+      "category": "arithmetic",
+      "passed": true
+    },
+    {
+      "prompt": "Evaluate 93 times 198",
+      "expected": "18414.",
+      "predicted": "18414.",
+      "category": "arithmetic",
+      "passed": true
+    },
+    {
+      "prompt": "What would 0 + 150 be?",
+      "expected": "150.",
+      "predicted": "150.",
+      "category": "arithmetic",
+      "passed": true
+    },
+    {
+      "prompt": "Could you find 0 times 101?",
+      "expected": "0.",
+      "predicted": "0.",
+      "category": "arithmetic",
+      "passed": true
+    },
+    {
+      "prompt": "Give me 75 + 130",
+      "expected": "205.",
+      "predicted": "205.",
+      "category": "arithmetic",
+      "passed": true
+    },
+    {
+      "prompt": "Solve 15 times 185",
+      "expected": "2775.",
+      "predicted": "2775.",
+      "category": "arithmetic",
+      "passed": true
+    },
+    {
+      "prompt": "Could you tell me France's capital?",
+      "expected": "Paris.",
+      "predicted": "Paris.",
+      "category": "fact-composition",
+      "passed": true
+    },
+    {
+      "prompt": "Capital city of Mexico, please.",
+      "expected": "Mexico City.",
+      "predicted": "Mexico City.",
+      "category": "fact-composition",
+      "passed": true
+    },
+    {
+      "prompt": "What currency does Japan use?",
+      "expected": "Japanese yen.",
+      "predicted": "Japanese yen.",
+      "category": "fact-composition",
+      "passed": true
+    },
+    {
+      "prompt": "Name Australia's capital.",
+      "expected": "Canberra.",
+      "predicted": "Canberra.",
+      "category": "fact-composition",
+      "passed": true
+    },
+    {
+      "prompt": "What's the capital of Brazil?",
+      "expected": "Brasília.",
+      "predicted": "Brasília.",
+      "category": "fact-composition",
+      "passed": true
+    },
+    {
+      "prompt": "Can you give me the currency of Argentina?",
+      "expected": "Argentine peso.",
+      "predicted": "Argentine peso.",
+      "category": "fact-composition",
+      "passed": true
+    },
+    {
+      "prompt": "Please tell me the capital in South Korea.",
+      "expected": "Seoul.",
+      "predicted": "Seoul.",
+      "category": "fact-composition",
+      "passed": true
+    },
+    {
+      "prompt": "I need to know the currency in Egypt.",
+      "expected": "Egyptian pound.",
+      "predicted": "Egyptian pound.",
+      "category": "fact-composition",
+      "passed": true
+    },
+    {
+      "prompt": "Who painted the Mona Lisa, please?",
+      "expected": "Leonardo da Vinci.",
+      "predicted": "Leonardo da Vinci.",
+      "category": "fact-phrase",
+      "passed": true
+    },
+    {
+      "prompt": "What's the freezing point of water?",
+      "expected": "0 degrees Celsius.",
+      "predicted": "0 degrees Celsius.",
+      "category": "fact-phrase",
+      "passed": true
+    },
+    {
+      "prompt": "Which world is known as the Red Planet?",
+      "expected": "Mars.",
+      "predicted": "Mars.",
+      "category": "fact-phrase",
+      "passed": true
+    },
+    {
+      "prompt": "Which one is the largest ocean?",
+      "expected": "The Pacific Ocean.",
+      "predicted": "The Pacific Ocean.",
+      "category": "fact-phrase",
+      "passed": true
+    },
+    {
+      "prompt": "Can you explain the powerhouse of the cell?",
+      "expected": "The mitochondrion.",
+      "predicted": "The mitochondrion.",
+      "category": "fact-phrase",
+      "passed": true
+    },
+    {
+      "prompt": "Do you know how many hours are in a day?",
+      "expected": "24 hours.",
+      "predicted": "24 hours.",
+      "category": "fact-phrase",
+      "passed": true
+    },
+    {
+      "prompt": "What are the limits of your number range: 110 + 210?",
+      "expected": "",
+      "predicted": "",
+      "category": "out-of-domain",
+      "passed": true
+    }
+  ],
+  "challenge_correct": 23,
+  "challenge_total": 23,
+  "positive_unseen_correct": 22,
+  "positive_unseen_total": 22,
+  "boundary_probe_correct": 1,
+  "boundary_probe_total": 1,
+  "method": "Direct deterministic hand-designed parameter setting; no optimizer, no Mutate, no next-token prediction. Arithmetic results encoded as finite table; one-off trivia mostly exact-match memory.",
+  "limitations": "Training accuracy is NOT a generalization score. Compositional arithmetic is a finite pre-filled lookup surface; out-of-range arithmetic and paraphrases lacking matching substrings are unsupported."
+}

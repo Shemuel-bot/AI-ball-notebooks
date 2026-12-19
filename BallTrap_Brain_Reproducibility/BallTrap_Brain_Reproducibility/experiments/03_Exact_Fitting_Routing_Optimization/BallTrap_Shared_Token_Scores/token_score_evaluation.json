@@ -1,0 +1,35 @@
+{
+  "test_stories": 500,
+  "lexical_targets": 93960,
+  "native_probes": 1024,
+  "token_only": {
+    "lexical_correct": 29037,
+    "first_correct": 164,
+    "eos_correct": 260,
+    "exact": 0,
+    "mean_rouge_l": 0.11481829176012506,
+    "ended": 306,
+    "loops": 194,
+    "mean_tokens": 157.32,
+    "gary_output": "he was very excited and he wanted to explore the world . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his eyes . he was so excited that he could never seen anything like it before . he was so excited that he couldn't believe his",
+    "gary_ended": false,
+    "gary_loop": true
+  },
+  "token_and_pair": {
+    "lexical_correct": 30095,
+    "first_correct": 166,
+    "eos_correct": 268,
+    "exact": 0,
+    "mean_rouge_l": 0.11232992734184614,
+    "ended": 384,
+    "loops": 116,
+    "mean_tokens": 111.9,
+    "gary_output": "he was very excited and he wanted to show his friends .",
+    "gary_ended": true,
+    "gary_loop": false
+  },
+  "baselines": {
+    "whole_story_mean_rouge_l": 0.20243790712129914,
+    "address_mean_rouge_l": 0.16093716054311863
+  }
+}

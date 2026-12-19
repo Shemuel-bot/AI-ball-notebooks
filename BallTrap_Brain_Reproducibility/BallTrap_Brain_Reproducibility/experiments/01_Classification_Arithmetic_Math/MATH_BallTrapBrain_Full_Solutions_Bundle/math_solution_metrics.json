@@ -1,0 +1,68 @@
+{
+  "target_column": "solution",
+  "train_unique_questions": 11999,
+  "train_unique_exact_count": 11999,
+  "train_original_rows": 12000,
+  "train_original_row_exact_count": 11999,
+  "conflicting_duplicate_rows": 1,
+  "maximum_possible_training_row_exact_count": 11999,
+  "test_rows": 500,
+  "test_exact_count": 0,
+  "test_exact_fraction": 0.0,
+  "tokenizer": "SentencePiece BPE trained on train problems and solutions only",
+  "vocab_size": 2048,
+  "input_tokens": 868814,
+  "solution_tokens": 2325582,
+  "cap": 80,
+  "hash_radius": 40,
+  "local_D": 1099511627776,
+  "occupied_deflectors": 2325583,
+  "virtual_deflector_slots": 1504131909088261,
+  "hash_collisions": 8663,
+  "elapsed_seconds": 29.43,
+  "train_errors": [],
+  "test_samples": [
+    {
+      "index": 0,
+      "expected": "We have that $r = \\sqrt{0^2 + 3^2} = 3.$  Also, if we draw the line connecting the origin and $(0,3),$ this line makes an angle of $\\frac{\\pi}{2}$ with the positive $x$-axis.\n\n[asy]\nunitsize(0.8 cm);\n\ndraw((-0.5,0)--(3.5,0));\ndraw((0,-0.5)--(0,3.5));\ndraw(arc((0,0),3,0,90),red,Arrow(6));\n\ndot((0,3),",
+      "predicted": ""
+    },
+    {
+      "index": 1,
+      "expected": "We count the number of times $\\frac{1}{n^3}$ appears in the sum\n\\[\\sum_{j = 1}^\\infty \\sum_{k = 1}^\\infty \\frac{1}{(j + k)^3},\\]where $n$ is a fixed positive integer.  (In other words, we are conditioning the sum on $j + k$.)  We get a term of $\\frac{1}{n^3}$ each time $j + k = n.$  The pairs $(j,k)",
+      "predicted": ""
+    },
+    {
+      "index": 2,
+      "expected": "$f(-2)+f(-1)+f(0)=\\frac{3(-2)-2}{-2-2}+\\frac{3(-1)-2}{-1-2}+\\frac{3(0)-2}{0-2}=\\frac{-8}{-4}+\\frac{-5}{-3}+\\frac{-2}{-2}=2+\\frac{5}{3}+1=\\boxed{\\frac{14}{3}}$",
+      "predicted": ""
+    },
+    {
+      "index": 3,
+      "expected": "First prime factorize $196=2^2\\cdot7^2$.  The prime factorization of any divisor of 196 cannot include any primes other than 2 and 7.  We are free to choose either 0, 1, or 2 as the exponent of 2 in the prime factorization of a divisor of 196.  Similarly, we may choose 0, 1, or 2 as the exponent of ",
+      "predicted": ""
+    },
+    {
+      "index": 4,
+      "expected": "Evelyn covered more distance in less time than Briana, Debra and Angela, so her average speed is greater than any of their average speeds. Evelyn went almost as far as Carla in less than half the time that it took Carla, so Evelyn's average speed is also greater than Carla's. Therefore, $\\boxed{\\tex",
+      "predicted": ""
+    },
+    {
+      "index": 5,
+      "expected": "The side length of the hexagon is equal to the side length of one of the equilateral triangles.  Since the hexagon has six sides and the triangle has three sides, the perimeter of the hexagon is twice as large as the perimeter of a triangle.  Therefore, the perimeter of the hexagon is $2(21\\text{ in",
+      "predicted": ""
+    },
+    {
+      "index": 6,
+      "expected": "The sum of three consecutive integers takes the form $(k-1)+(k)+(k+1)=3k$ and hence is a multiple of 3.  Conversely, if a number $n$ is a multiple of 3, then $n/3-1$, $n/3$, and $n/3+1$ are three consecutive integers that sum to give $n$.  Therefore, a number is a sum of three consecutive integers i",
+      "predicted": ""
+    },
+    {
+      "index": 7,
+      "expected": "For the first line, let $t = 2x = 3y = -z.$  Then\n\\[\\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = \\begin{pmatrix} t/2 \\\\ t/3 \\\\ -t \\end{pmatrix} = \\frac{t}{6} \\begin{pmatrix} 3 \\\\ 2 \\\\ -6 \\end{pmatrix}.\\]Thus, the direction vector of the first line is $\\begin{pmatrix} 3 \\\\ 2 \\\\ -6 \\end{pmatrix}.$\n\nFor",
+      "predicted": ""
+    }
+  ],
+  "objective": "Complete-sequence exact training fit via original single-stage hash+deflector simulation; no next-token prediction.",
+  "generalization_caveat": "Sparse hash addresses memorize the training solution strings; unseen MATH test accuracy independently measures generalization, not proof understanding."
+}

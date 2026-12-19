@@ -1,0 +1,14 @@
+{
+  "stories": 100000,
+  "total_training_targets": 17706000,
+  "trained_terms": 16116955,
+  "smoothing_mass": 20.0,
+  "lag_half_life": 4.0,
+  "observed_position_features": 30690,
+  "observed_pair_features": 148381,
+  "observed_position_coefficients": 15806118,
+  "observed_pair_coefficients": 1176296,
+  "count_fit_seconds": 8.000391954999941,
+  "fit_and_save_seconds": 15.02462789099991,
+  "checkpoint_bytes": 23742100
+}

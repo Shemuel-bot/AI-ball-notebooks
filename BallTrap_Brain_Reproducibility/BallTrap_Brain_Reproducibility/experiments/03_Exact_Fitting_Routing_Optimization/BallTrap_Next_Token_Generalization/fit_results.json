@@ -1,0 +1,26 @@
+{
+  "stories": 100000,
+  "trained_terms": 16116955,
+  "total_training_targets": 17706000,
+  "train_correct": 16111123,
+  "learned_routes": 9190346,
+  "stored_emitting_deflectors": 9191371,
+  "routes_by_depth": {
+    "1": 1023,
+    "2": 83018,
+    "3": 551419,
+    "4": 159057,
+    "5": 218415,
+    "6": 289365,
+    "8": 809575,
+    "10": 1197958,
+    "15": 3736686,
+    "20": 1881482,
+    "25": 249015,
+    "30": 13333
+  },
+  "preparation_seconds": 6.476881582000715,
+  "exact_fit_seconds": 42.075734278999334,
+  "compile_and_train_verification_seconds": 56.95799552599965,
+  "fallback_token": "."
+}

@@ -1,0 +1,32 @@
+{
+  "actual_trainer": "BudgetedTrainer from BallTrap_Trainer_and_Compiler.ipynb",
+  "counts": {
+    "training_known": 1000,
+    "retained": 994,
+    "training_sample": 1024
+  },
+  "configuration": {
+    "window": 100,
+    "hash_radius": 100,
+    "buckets_per_position": 8192,
+    "direction_range": 40,
+    "sweeps": 1
+  },
+  "initial_retained_train_exact": 0.9366197183098591,
+  "fitted_retained_train_exact": 1.0,
+  "compiled_train": {
+    "targets": 1024,
+    "correct": 994,
+    "accuracy": 0.970703125,
+    "unknown": 24
+  },
+  "compiled_validation": {
+    "targets": 4096,
+    "correct": 84,
+    "accuracy": 0.0205078125,
+    "unknown": 42
+  },
+  "scoring_method": "Full compiled BallTrap output must match the target token. Out-of-vocabulary target counts as a miss.",
+  "fit_seconds": 74.8004569980003,
+  "total_seconds": 81.82875311499993
+}

@@ -1,0 +1,15 @@
+[animal: dog]
+[theme: loyal dogs]
+[style: folk]
+[title: The Long Way Home]
+[verse]
+You found me in a season when I thought the road was over,
+You waited while I learned to trust the open door.
+Now every bowl and blanket is a promise kept between us,
+And every step says you are safe once more.
+[chorus]
+Four paws on the path and your heart set free,
+Every mile is better with you next to me.
+Through the rain and the years, wherever we roam,
+You make the road back home.
+[end]

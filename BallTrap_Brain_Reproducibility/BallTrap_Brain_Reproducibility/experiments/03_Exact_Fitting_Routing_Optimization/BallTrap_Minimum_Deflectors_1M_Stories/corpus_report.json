@@ -1,0 +1,25 @@
+{
+  "stories": 1000000,
+  "baseline_stories": 100000,
+  "targets": 210128027,
+  "skipped_duplicates": 179058,
+  "skipped_short": 89,
+  "sources": [
+    {
+      "shard": "0000.parquet",
+      "scanned": 529930,
+      "accepted": 410473
+    },
+    {
+      "shard": "0001.parquet",
+      "scanned": 529930,
+      "accepted": 472590
+    },
+    {
+      "shard": "0002.parquet",
+      "scanned": 19287,
+      "accepted": 16937
+    }
+  ],
+  "data_preparation_seconds": 97.93809396199867
+}

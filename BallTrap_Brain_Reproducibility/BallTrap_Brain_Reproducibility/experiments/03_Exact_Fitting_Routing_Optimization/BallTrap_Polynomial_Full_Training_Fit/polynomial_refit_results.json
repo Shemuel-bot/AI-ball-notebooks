@@ -1,0 +1,150 @@
+{
+  "best": {
+    "epoch": 10,
+    "stories": 139126,
+    "correct": 9576463,
+    "all_targets": 24876884,
+    "known_targets": 22654702,
+    "end_targets": 139126,
+    "correct_end_targets": 72112,
+    "training_accuracy": 0.384204219315267,
+    "fit_target_accuracy": 0.42271414561091997,
+    "elapsed_seconds": 702.4869848939998
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "stories": 139126,
+      "correct": 8241361,
+      "all_targets": 24876884,
+      "known_targets": 22654702,
+      "end_targets": 139126,
+      "correct_end_targets": 75477,
+      "training_accuracy": 0.3300979822019441,
+      "fit_target_accuracy": 0.3637814790059918,
+      "elapsed_seconds": 63.85953134600004
+    },
+    {
+      "epoch": 1,
+      "stories": 139126,
+      "correct": 9299675,
+      "all_targets": 24876884,
+      "known_targets": 22654702,
+      "end_targets": 139126,
+      "correct_end_targets": 73324,
+      "training_accuracy": 0.3729663375314772,
+      "fit_target_accuracy": 0.4104964611761391,
+      "elapsed_seconds": 121.68908132199977
+    },
+    {
+      "epoch": 2,
+      "stories": 139126,
+      "correct": 9507855,
+      "all_targets": 24876884,
+      "known_targets": 22654702,
+      "end_targets": 139126,
+      "correct_end_targets": 72545,
+      "training_accuracy": 0.38141330350147334,
+      "fit_target_accuracy": 0.4196857235200004,
+      "elapsed_seconds": 179.49044561799974
+    },
+    {
+      "epoch": 3,
+      "stories": 139126,
+      "correct": 9551182,
+      "all_targets": 24876884,
+      "known_targets": 22654702,
+      "end_targets": 139126,
+      "correct_end_targets": 72345,
+      "training_accuracy": 0.3831728404813403,
+      "fit_target_accuracy": 0.42159821833012856,
+      "elapsed_seconds": 240.66129327599992
+    },
+    {
+      "epoch": 4,
+      "stories": 139126,
+      "correct": 9562048,
+      "all_targets": 24876884,
+      "known_targets": 22654702,
+      "end_targets": 139126,
+      "correct_end_targets": 72389,
+      "training_accuracy": 0.38361030939020424,
+      "fit_target_accuracy": 0.42207785386009494,
+      "elapsed_seconds": 304.19705574499994
+    },
+    {
+      "epoch": 5,
+      "stories": 139126,
+      "correct": 9567831,
+      "all_targets": 24876884,
+      "known_targets": 22654702,
+      "end_targets": 139126,
+      "correct_end_targets": 72444,
+      "training_accuracy": 0.3838418582637925,
+      "fit_target_accuracy": 0.4223331209565237,
+      "elapsed_seconds": 400.539220655
+    },
+    {
+      "epoch": 6,
+      "stories": 139126,
+      "correct": 9571087,
+      "all_targets": 24876884,
+      "known_targets": 22654702,
+      "end_targets": 139126,
+      "correct_end_targets": 72246,
+      "training_accuracy": 0.38398148288135087,
+      "fit_target_accuracy": 0.4224768438799151,
+      "elapsed_seconds": 461.4132693669999
+    },
+    {
+      "epoch": 7,
+      "stories": 139126,
+      "correct": 9573358,
+      "all_targets": 24876884,
+      "known_targets": 22654702,
+      "end_targets": 139126,
+      "correct_end_targets": 72256,
+      "training_accuracy": 0.3840728816249233,
+      "fit_target_accuracy": 0.42257708797052373,
+      "elapsed_seconds": 520.7776827719999
+    },
+    {
+      "epoch": 8,
+      "stories": 139126,
+      "correct": 9574808,
+      "all_targets": 24876884,
+      "known_targets": 22654702,
+      "end_targets": 139126,
+      "correct_end_targets": 72250,
+      "training_accuracy": 0.38413173902016506,
+      "fit_target_accuracy": 0.42264109234365566,
+      "elapsed_seconds": 582.992768741
+    },
+    {
+      "epoch": 9,
+      "stories": 139126,
+      "correct": 9575729,
+      "all_targets": 24876884,
+      "known_targets": 22654702,
+      "end_targets": 139126,
+      "correct_end_targets": 72314,
+      "training_accuracy": 0.38416638241832585,
+      "fit_target_accuracy": 0.42268174615583115,
+      "elapsed_seconds": 644.884511876
+    },
+    {
+      "epoch": 10,
+      "stories": 139126,
+      "correct": 9576463,
+      "all_targets": 24876884,
+      "known_targets": 22654702,
+      "end_targets": 139126,
+      "correct_end_targets": 72112,
+      "training_accuracy": 0.384204219315267,
+      "fit_target_accuracy": 0.42271414561091997,
+      "elapsed_seconds": 702.4869848939998
+    }
+  ],
+  "learned_position_deflectors": 30690,
+  "learned_phrase_deflectors": 164593
+}

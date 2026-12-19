@@ -1,0 +1,15 @@
+[animal: dog]
+[theme: loyal dogs]
+[style: folk]
+[title: The Long Way Home]
+[verse]
+The rain begins to tap the brim of every passing gutter,
+You shake the silver drops and ask me out once more.
+We follow all the sidewalks where the evening gathers slowly,
+Then leave our little footprints shining by the door.
+[chorus]
+Four paws on the path and your heart set free,
+Every mile is better with you next to me.
+Through the rain and the years, wherever we roam,
+You make the road back home.
+[end]

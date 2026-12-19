@@ -1,0 +1,10 @@
+task,ablation,seed,train_accuracy,heldout_accuracy,program
+drop_b_collapse,no_saved_state,0,0.75,0.5875,"Spec(passes=(Pass(direction='forward', default=('REG',), rules=(Rule(condition='CHAR:b', action=()), Rule(condition='EQUAL_PREV', action=())), count_mode=False),))"
+drop_b_collapse,no_saved_state,1,0.8214285714285714,0.54375,"Spec(passes=(Pass(direction='forward', default=('REG',), rules=(Rule(condition='CHAR:b', action=()), Rule(condition='EQUAL_PREV', action=())), count_mode=False),))"
+drop_b_collapse,no_saved_state,2,0.75,0.56875,"Spec(passes=(Pass(direction='forward', default=('REG',), rules=(Rule(condition='CHAR:b', action=()), Rule(condition='EQUAL_PREV', action=())), count_mode=False),))"
+copy_then_reverse,no_two_pass,0,0.0,0.0,"Spec(passes=(Pass(direction='backward', default=('REG', 'REG'), rules=(Rule(condition='AT_START', action=('REG',)), Rule(condition='CHAR:b', action=('REG',))), count_mode=False),))"
+copy_then_reverse,no_two_pass,1,0.0,0.0,"Spec(passes=(Pass(direction='backward', default=('REG',), rules=(Rule(condition='EQUAL_PREV', action=('REG', 'REG')), Rule(condition='EQUAL_SAVED', action=('REG', 'REG'))), count_mode=False),))"
+copy_then_reverse,no_two_pass,2,0.0,0.0,"Spec(passes=(Pass(direction='backward', default=('REG',), rules=(Rule(condition='EQUAL_PREV', action=('REG', 'REG')), Rule(condition='PREV:c', action=('REG', 'REG'))), count_mode=False),))"
+count_a,no_count,0,0.0,0.0,"Spec(passes=(Pass(direction='backward', default=(), rules=(), count_mode=False),))"
+count_a,no_count,1,0.0,0.0,"Spec(passes=(Pass(direction='backward', default=(), rules=(), count_mode=False),))"
+count_a,no_count,2,0.0,0.0,"Spec(passes=(Pass(direction='backward', default=(), rules=(), count_mode=False),))"
