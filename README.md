@@ -97,15 +97,15 @@ notebooks, reports, small fixtures, and machine-readable inventory metadata.
 
 The collection is organized by experiment area under
 [`BallTrap_Brain_Reproducibility/experiments/`](BallTrap_Brain_Reproducibility/experiments/).
-Start with its root [`README`](BallTrap_Brain_Reproducibility/BallTrap_Brain_Reproducibility/README.md),
+Start with its root [`README`](BallTrap_Brain_Reproducibility/README.md),
 which describes what is preserved, what is omitted, and how to verify the package.
-The [`experiment catalogue`](BallTrap_Brain_Reproducibility/BallTrap_Brain_Reproducibility/EXPERIMENT_CATALOGUE.md)
+The [`experiment catalogue`](BallTrap_Brain_Reproducibility/EXPERIMENT_CATALOGUE.md)
 summarizes the recorded results and makes clear when a score is training fit,
 memorization, or held-out performance.
 
 Large datasets and binary checkpoints are not embedded. See
-[`DATASETS.md`](BallTrap_Brain_Reproducibility/BallTrap_Brain_Reproducibility/DATASETS.md)
-and [`MANIFEST.json`](BallTrap_Brain_Reproducibility/BallTrap_Brain_Reproducibility/MANIFEST.json)
+[`DATASETS.md`](BallTrap_Brain_Reproducibility/DATASETS.md)
+and [`MANIFEST.json`](BallTrap_Brain_Reproducibility/MANIFEST.json)
 for public data sources, omitted artifacts, original source links, and exact
 file hashes. The collection includes helper scripts for downloading public data,
 restoring omitted artifacts, and verifying retained files.
@@ -131,8 +131,8 @@ jupyter lab
 ```
 
 Open a notebook in JupyterLab and run the cells from top to bottom. Install packages
-only as prompted by a notebook; these experiments are not currently exposed through
-a shared `requirements.txt`.
+only as prompted by a notebook unless you are using the reproducibility collection
+described above.
 
 The required dependencies vary by notebook. Common packages include:
 
@@ -149,6 +149,27 @@ The required dependencies vary by notebook. Common packages include:
 
 Some notebooks install dependencies themselves, while others assume a Colab or
 Kaggle environment is already prepared.
+
+### Set up the reproducibility collection
+
+The archived experiments have a consolidated Python 3.12 dependency file at
+[`BallTrap_Brain_Reproducibility/requirements.txt`](BallTrap_Brain_Reproducibility/requirements.txt).
+For experiment-local notebooks that contain their own `requirements.txt`, prefer
+that file because it records dependencies for the original package.
+
+```bash
+cd BallTrap_Brain_Reproducibility
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -U pip
+python -m pip install -r requirements.txt
+python tools/verify_collection.py
+```
+
+The consolidated pins are a compatibility environment for the collection, not an
+exact lock for every historical experiment. Read
+[`DATASETS.md`](BallTrap_Brain_Reproducibility/DATASETS.md) before running a script:
+some datasets, checkpoints, and compiled artifacts are intentionally omitted.
 
 ## Common Training Pattern
 
